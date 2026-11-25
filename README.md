@@ -9,7 +9,7 @@
 
 Uniflow is a comprehensive university coordination platform featuring a dual-interface model: a multi-tenant administration web portal for institutions, and a real-time mobile application built for students and lecturers to streamline daily campus scheduling and resources.
 
-[Live Demo Website](https://uniflowapp.xyz) • [GitHub Issues](https://github.com/Emann-Code-01/Uniflow/issues) • [Project Bible](./Project%20Bible/README.md)
+[Live Demo Website](https://uniflowapp.xyz) • [GitHub Issues](https://github.com/Emann-Code-01/Uniflow/issues) • [System Architecture](./docs/system-architecture.md)
 
 </div>
 
@@ -51,7 +51,9 @@ Higher education coordination is often plagued by communication gaps. Class time
 **Uniflow** bridges this coordination gap by linking:
 1. **Uniflow Super Admin**: Platform operators onboard and manage universities.
 2. **University Admin Portal**: Institutional admins manage faculties, departments, courses, timetables, and user directories under custom subdomain hosts.
-3. **Mobile Application**: Students and lecturers view personalized timetables, exchange learning resources, and report/verify live class status changes.
+3. **Mobile Application**: Students and lecturers view role-appropriate timetables and class information; lecturers and appointed Class Reps/Assistant Class Reps may report status, while students view updates only.
+
+**Implementation note:** The target workflows above are not fully supported by the current repository. In particular, delegated Dean/HOD/Level Advisor web scopes, student-selected course enrollment, and class-status reporter permissions/history remain implementation gaps. See [the workflow review](docs/workflow-review.md) and [system architecture](docs/system-architecture.md) for the approved target and code evidence.
 
 ---
 
@@ -61,13 +63,13 @@ Higher education coordination is often plagued by communication gaps. Class time
 * **University Onboarding**: Streamlined Super Admin portal to approve and set up new institutions, triggering automated subdomain creation and onboarding emails.
 * **Academic Directory CRUD**: Full setup of Faculties, Departments, and Courses. Supports assigning Deans to Faculties and HODs to Departments.
 * **Combined Timetable & Course Offerings Scheduler**: Import a single, structured CSV sheet containing courses, lecturers, times, and classrooms. The backend automatically populates catalog items, links lecturer assignments, and creates weekly schedules.
-* **Auto-Enrollments Engine**: Instantly registers students to course offerings matching their department, level, and current semester bounds.
+* **Student Course Selection (target workflow)**: HOD publishes offerings for each level; students choose which courses they are taking before the exam-week cutoff. Automatic enrollment into every level offering is not the target workflow.
 * **Roster Management**: Manage lecturer and student directories, execute bulk CSV uploads, and trigger password reset links.
 
 ### 📱 Student & Lecturer Mobile App
 * **Today's Classes & Schedules**: Fast, real-time timetable dashboard showing current day slots and upcoming weekly calendars.
 * **Live Class Updates**: Lecturers can broadcast class delays (specifying minutes), relocations, or cancellations.
-* **Crowdsourced Reports & Upvoting**: Students can submit live updates (e.g., "Lecturer not in class"), which enrolled peers can upvote to verify and prevent spam.
+* **Class Status (target workflow)**: Lecturers, Class Reps, and Assistant Class Reps can report status; students view updates and cannot report, confirm, or upvote. The current app still exposes some student status actions and needs alignment.
 * **Resource Sharing**: Lecturers upload PDF/image study guides directly to course offering folders, and students download them in-app.
 * **Smart Session Filtering**: All timetables, courses, and resources automatically filter according to the active academic session (e.g., `2025/2026`) and semester (e.g., `1` or `2`).
 
@@ -107,7 +109,7 @@ Uniflow is organized as a monorepo leveraging a shared Supabase Postgres instanc
 | `lecturer`         | ❌ Blocked                    | ✅ `(lecturer)` Scope | Viewing teaching calendars, resource uploads, class status alerts. |
 | `dean`             | ❌ Blocked                    | ✅ `(lecturer)` Scope | Faculty representation, shares lecturer UI.                        |
 | `hod`              | ❌ Blocked                    | ✅ `(lecturer)` Scope | Department representation, shares lecturer UI.                     |
-| `student`          | ❌ Blocked                    | ✅ `(student)` Scope  | Accessing timetables, downloading resources, upvoting reports.     |
+| `student`          | ❌ Blocked                    | ✅ `(student)` Scope  | Viewing timetables, resources, and class-status updates.           |
 
 ---
 
@@ -117,7 +119,6 @@ Uniflow is organized as a monorepo leveraging a shared Supabase Postgres instanc
 uniflow/
 ├── design/                 # Pencil UI design canvas files (*.pen)
 ├── docs/                   # General platform guides & architectural redesigns
-├── Project Bible/          # Standard developer documentation chapters
 ├── uniflow-app/            # Expo / React Native mobile app client
 │   ├── app/                # File-based navigation routes
 │   ├── components/         # Reusable UI widgets
@@ -212,10 +213,10 @@ eas build --platform all
 ## 📖 Developer Resources
 
 For a deeper dive into the system logic:
-* **[Uniflow Feature Specification](./full_on_feature.md)**: Deep dive into architecture, domain logic, and databases.
-* **[Project Bible Index](./Project%20Bible/README.md)**: Absolute local sitemap indexing all chapters (Vision, Features, API, UI systems).
-* **[Uniflow Workflow Blueprint](./docs/uniflow-workflow.md)**: Detailed trace of user onboarding and subdomain rewriting middleware.
-* **[AI Continuation Guide](./docs/CONTINUATION.md)**: Essential context and current priorities for incoming developers or AI pairs.
+* **[System Architecture](./docs/system-architecture.md)**: Current code evidence, target workflows, route inventory, backend boundaries, UML views, and unresolved gaps.
+* **[Workflow Review](./docs/workflow-review.md)**: Reviewed target journeys and implementation gaps.
+* **[System Architecture UML Guide](./docs/system-architecture-uml-guide.md)**: Diagram purpose and notation.
+* **[Brand Foundation Proposal](./docs/brand-foundation-proposal.md)** and **[Design System Plan](./docs/design-system-plan.md)**: Design work in progress; proposals are not approved decisions.
 
 ---
 

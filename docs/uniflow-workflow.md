@@ -1,5 +1,7 @@
 # Uniflow Platform Workflow
 
+> **Superseded as the canonical backend/workflow reference.** This file is retained as historical product documentation and may contain stale route or behavior claims. Use [system-architecture.md](system-architecture.md) for current repository-backed workflows, UML views, API inventory, backend boundaries, and unresolved gaps. Update that canonical document when backend or system behavior changes.
+
 End-to-end guide to how **Uniflow Admin**, **University Admin**, and the **mobile app** connect — from a university registering on the marketing site to a student or lecturer using the app on campus.
 
 ---
@@ -73,7 +75,7 @@ flowchart TB
 1. A university **registers** on the public site.
 2. A **Uniflow Admin** reviews and **approves** the application.
 3. The university gets a **dedicated admin portal** (`{shortname}-admin.uniflowapp.xyz`).
-4. The **University Admin** sets up faculties, departments, courses, timetables, and creates **staff/student accounts**.
+4. **Current code:** the University Admin sets up faculties, departments, courses, timetables, and creates staff/student accounts. **Target:** University Admin assigns one active Dean per faculty. A Dean maintains faculty HOD officers, creates departments, and assigns one active HOD per department, with each lecturer limited to one HOD department; replacement ends the prior leadership assignment, while the outgoing person remains a Lecturer in the faculty pool. Both Dean and HOD assignments use the same lecturer account in the pool with the scoped title; no duplicate account is created. A lecturer may hold only one special title among Dean, HOD, and Level Advisor at a time. Dean creates accounts for other lecturers in the faculty pool. Lecturers may teach across departments. HOD creates levels, selects a Level Advisor from the faculty lecturer pool, owns department course offerings/timetables, and manages department-wide teaching assignments. The Level Advisor has assigned-level teaching-assignment access, creates student accounts from the details entered, adds students to that level, and appoints its Class Rep and Assistant Class Rep. Students select offerings published for their level and may add/drop during the window HOD opens; it closes at the start of exam week on the university-wide calendar set by University Admin, and the cutoff moves if that date changes. Exact officer/lecturer/student information fields are deferred.
 5. Staff and students receive a **set-password email**, install the app, and sign in.
 6. The app routes them into **student** or **lecturer** experiences based on role (dean and HOD use the lecturer experience).
 
@@ -119,20 +121,24 @@ The Next.js **proxy** (`uniflow-web/src/proxy.ts`) handles:
 
 ## 3. Roles and access matrix
 
-| Role               | Uniflow Admin web | University Admin web | Mobile app              | Created by               |
-| ------------------ | ----------------- | -------------------- | ----------------------- | ------------------------ |
-| `uniflow_admin`    | ✅                | ❌                   | ❌                      | Manual / seed            |
-| `university_admin` | ❌                | ✅                   | ❌                      | University approval flow |
-| `lecturer`         | ❌                | ❌                   | ✅ → `(lecturer)` group | University Admin         |
-| `dean`             | ❌                | ❌                   | ✅ → `(lecturer)` group | University Admin         |
-| `hod`              | ❌                | ❌                   | ✅ → `(lecturer)` group | University Admin         |
-| `student`          | ❌                | ❌                   | ✅ → `(student)` group  | University Admin         |
+| Role / capability | Current code | Target access | Target assigned/created by |
+| --- | --- | --- | --- |
+| `uniflow_admin` | Platform web only | Platform web only | Manual / seed |
+| `university_admin` | University web only | University web; creates faculties and assigns Dean | University approval flow |
+| Lecturer | Mobile lecturer app; current creation by University Admin | Mobile lecturer app; included in the faculty-wide pool when created/assigned by University Admin if this person is the Dean; other lecturer accounts are created by Dean's office; may teach across departments | Dean |
+| Dean title | Existing `dean` profile role routes to mobile; no scoped web admin | Lecturer mobile + faculty-scoped web; maintains HOD officer list, creates departments, and assigns HODs | University Admin maintains Dean officer list and assigns Dean to faculty |
+| HOD title | Existing `hod` profile role routes to mobile; no scoped web admin | Lecturer mobile + department-scoped web; creates levels, selects Level Advisors from faculty lecturer pool, and owns offerings/timetables | Dean maintains HOD officer list and assigns HOD to department |
+| Level Advisor title | Not modeled | Lecturer mobile + assigned-level web; creates student accounts, adds students, and appoints reps | HOD selects a lecturer for each department level |
+| Student | Mobile student app; current creation by University Admin | Mobile student account created when Level Advisor adds student to a department level | Level Advisor |
+| Class Rep / Assistant appointment | Not modeled | Student mobile capability; equal status-report permissions | Level Advisor appoints students in that level |
 
 **Key rules**
 
-- **Web admins** (`uniflow_admin`, `university_admin`) are blocked from the mobile app at sign-in.
-- **Mobile users** (`student`, `lecturer`, `dean`, `hod`) use the app only — no web admin portal access.
-- **Dean** and **HOD** are staff roles with extra metadata (faculty/department leadership); they share the **lecturer** app UI, not a separate shell.
+- **Target hierarchy:** University Admin maintains Dean officers and assigns one active Dean per faculty, ending the previous faculty assignment on replacement; Dean maintains faculty HOD officers, creates departments, and assigns one active HOD per department, with each lecturer limited to one HOD department (automatically including that lecturer identity in the faculty pool with HOD title and ending a replaced leadership assignment while retaining lecturer identity and pool membership), and creates accounts for other lecturers in the pool; HOD creates levels, selects a Level Advisor from that pool for each level, and owns department offerings/timetables; Level Advisor creates student accounts when adding students to the assigned level and appoints its Class Rep and Assistant Class Rep. A lecturer may teach across departments.
+- **Role identity:** Dean, HOD, and Level Advisor are lecturers with additional scoped titles/assignments. A lecturer may hold only one of these special roles at a time. They retain the mobile lecturer experience; web administration scopes add permissions rather than replacing the lecturer identity.
+- **Inherited read access:** each administrator can view academic information throughout their descendant scopes, but inherited access is read-only. Dean can view departments and their lecturers, students, Level Advisors, and Class Reps; HOD can view student and rep lists without editing them. HOD and the Level Advisor share editable lecturer teaching assignments within the department/assigned-level boundary. HOD owns department course offerings and timetables, and publishes course choices to levels. University Admin can view all university-wide academic information; write access remains limited to its direct setup responsibilities.
+- **Representative appointments:** each level has one Class Rep and one Assistant Class Rep, appointed by its Level Advisor. Appointments continue until replaced rather than expiring at the end of an academic session; a student may hold a representative role for one department level only.
+- **Current implementation differs:** only University Admin has web authorization; Dean/HOD already route into mobile lecturer UI, but have no scoped web access. Faculty lecturer-pool management, Level Advisor, level creation/assignment, and advisor student/representative management are not implemented.
 - Inactive accounts (`is_active: false`) cannot sign into the app.
 
 ---
@@ -141,11 +147,16 @@ The Next.js **proxy** (`uniflow-web/src/proxy.ts`) handles:
 
 **Where:** `https://uniflowapp.xyz/register`
 
-**What happens**
+**Target workflow (product-confirmed; not implemented in current code)**
 
-1. A university representative fills the registration form.
-2. A row is inserted into `university_registrations` with `status: 'pending'`.
-3. A confirmation email is sent via `/api/send-registration-email`.
+1. A university representative enters their email and requests a one-time code.
+2. They can continue filling the registration form while the code arrives.
+3. Before final submission, they enter the code; the server validates that it is valid, unused, unexpired, and bound to the exact email on the application.
+4. Invalid or expired codes block submission while preserving the completed form. A valid code is consumed once, then a pending row is inserted into `university_registrations`.
+5. Uniflow Admin is alerted after the pending registration is successfully created.
+6. After the record is saved, send a separate application-received email. If the email fails, keep the application submitted, show the failure, and offer an email-only retry; do not create a duplicate application or require another OTP.
+
+**Current implementation differs:** it inserts the pending row first and then calls `/api/send-registration-email`; it has no pre-submit email-code verification.
 
 **Typical fields**
 
@@ -163,10 +174,23 @@ sequenceDiagram
   participant DB as Supabase
   participant Email as Resend
 
-  Rep->>Web: Submit /register
-  Web->>DB: Insert university_registrations (pending)
-  Web->>Email: Registration received email
-  Web-->>Rep: Success — review within 48h
+  Rep->>Web: Request email verification code
+  Web->>Email: Send one-time code
+  Note over Rep,Web: Applicant continues completing form while code arrives
+  Rep->>Web: Submit form with code
+  Web->>Web: Validate code for exact email; consume once
+  alt Invalid or expired code
+    Web-->>Rep: Preserve form and allow retry/resend
+  else Valid code
+    Web->>DB: Insert university_registrations (pending)
+    DB-->>Web: Saved; notify Uniflow Admin
+    Web->>Email: Send separate application-received email
+    alt Receipt email fails
+      Web-->>Rep: Submitted; receipt failed; offer email-only retry
+    else Receipt email succeeds
+      Web-->>Rep: Application submitted; receipt sent
+    end
+  end
 ```
 
 ---
@@ -311,16 +335,39 @@ sequenceDiagram
 
 ```mermaid
 flowchart TD
-  A[University Admin signs in] --> B[Create faculties]
-  B --> C[Create departments]
-  C --> D[Create lecturers and leadership profiles]
-  D --> E[Create students with department and level]
-  E --> F[Import combined course and timetable CSV]
-  F --> G[Review preview and fix errors]
-  G --> H[Commit courses, offerings, and scheduled slots]
-  H --> I[Auto-enroll matching active students]
-  I --> J[Users set password and sign in to mobile app]
+  A[University Admin signs in] --> B[Create faculties and departments]
+  B --> C[Create lecturers, students and leadership profiles]
+  C --> D[Assign department, faculty and level]
+  D --> E[Import combined course and timetable CSV]
+  E --> F[Review preview and fix errors]
+  F --> G[Commit courses, offerings, and scheduled slots]
+  G --> H[Auto-enroll matching active students]
+  H --> I[Users set password and sign in to mobile app]
 ```
+
+This chart documents the current flat University Admin workflow. The target delegated chain is described above and in `docs/system-architecture.md`; do not treat this current flow as the approved target authorization model.
+
+### Target setup and supervision order
+
+```mermaid
+flowchart TD
+  UA[University Admin creates faculty and assigns one active Dean from officer list] --> D[Dean creates department and assigns one active HOD from faculty officer list]
+  UA --> P[Same Dean lecturer identity enters faculty lecturer pool]
+  P --> O[Dean office adds other faculty lecturer accounts]
+  D --> H[HOD owns department setup]
+  H --> L[HOD creates department levels]
+  L --> A[HOD selects one Level Advisor per level from lecturer pool]
+  H --> X[HOD has department-wide assignment access]
+  A --> Y[Advisor has assigned-level access]
+  X --> T
+  Y --> T
+  A --> S[Level Advisor creates student account and adds student to assigned level]
+  S --> R[Level Advisor appoints Class Rep and Assistant Class Rep]
+  T --> C[Lecturers teach assigned courses and report class status]
+  C --> S
+```
+
+Dean, HOD, and Level Advisor are lecturer identities with additional scoped titles and permissions; a lecturer may hold only one special role at a time. When University Admin assigns a Dean, that same lecturer identity is automatically included in the faculty-wide pool and tagged Dean; when a Dean assigns an HOD, that same lecturer identity is included in the pool and tagged HOD; each lecturer may be HOD for only one department; the Dean's office creates accounts for other lecturers only, never a duplicate account for the Dean. HOD selects Level Advisors from that pool, owns department offerings and timetables, and has department-wide access to teaching assignments; the Level Advisor has access to assignments within the assigned level and creates student accounts when adding students. Students select courses offered to their level in the app, and selected offerings define their enrollment. HOD chooses when course selection opens; students may add/drop until the window closes at the start of exam week on the University Admin-published university-wide academic calendar. This target flow is not implemented by the current flat University Admin authorization model. Required officer, lecturer, and student profile fields remain for a later product discussion.
 
 #### Academic setup: combined import and remaining manual paths
 
@@ -372,8 +419,8 @@ confirm which migrations have run in any deployed environment.
 ### University Admin capabilities
 
 - Full CRUD on organizational structure (faculties → departments → courses).
-- Create staff with roles: `lecturer`, `dean`, `hod`.
-- Create students with academic level (100–500).
+- Current code creates staff profiles with roles `lecturer`, `dean`, `hod`; target treats Dean/HOD as lecturers with separate scoped assignments and adds Level Advisor.
+- Current code creates students with academic level (100–500); target HOD creates department levels and the assigned Level Advisor creates student accounts and adds them to a level. Required profile fields are deferred for later product discussion.
 - Deactivate or delete staff/students.
 - **Reset passwords** for staff/students via `/api/reset-password` (sends email).
 - Change own password in Settings (current + new + confirm).
@@ -400,8 +447,9 @@ confirm which migrations have run in any deployed environment.
 | ---------- | -------------- | ------------------------------------------------------------------ |
 | `student`  | Yes (100–500)  | `(student)` tab group                                              |
 | `lecturer` | No             | `(lecturer)` tab group                                             |
-| `dean`     | No             | `(lecturer)` tab group; faculty linked via `faculties.dean_id`     |
-| `hod`      | No             | `(lecturer)` tab group; department linked via `departments.hod_id` |
+| `dean`     | No             | `(lecturer)` tab group; target is lecturer identity + faculty-scoped title (`faculties.dean_id`) |
+| `hod`      | No             | `(lecturer)` tab group; target is lecturer identity + department-scoped title (`departments.hod_id`) |
+| Level Advisor | No          | `(lecturer)` tab group; target is lecturer identity + department-level assignment |
 
 ### First-time user path to the app
 
@@ -457,7 +505,7 @@ Blocked users see: _“This app is for lecturers, students, deans, and HODs only
 | Role is `lecturer`, `dean`, or `hod` | `/(lecturer)/*` |
 | Role is `student`                    | `/(student)/*`  |
 
-There is **no separate dean/HOD app shell** — leadership roles use the lecturer navigation and screens. Role label in the UI may show “Dean” or “HOD” via `getMobileRoleLabel()`.
+Current app code has **no separate Dean/HOD app shell** — both roles use lecturer navigation and screens, with role labels surfaced by `getMobileRoleLabel()`. This is consistent with the product rule that Dean/HOD are lecturers. Their additional faculty/department web scopes and the Level Advisor role are not implemented.
 
 ### App structure
 
@@ -480,13 +528,14 @@ Both `(student)` and `(lecturer)` groups share the same tab layout:
 4. User opens the link in a browser and completes the recovery flow on web `/reset-password`.
 5. User returns to app and signs in.
 
-### Dean and HOD in practice
+### Dean, HOD, and Level Advisor in practice
 
 | Role       | Data enrichment                               | App experience              |
 | ---------- | --------------------------------------------- | --------------------------- |
 | `lecturer` | Department/faculty from profile               | Lecturer tabs               |
 | `dean`     | Faculty resolved from `faculties.dean_id`     | Lecturer tabs, label “Dean” |
 | `hod`      | Department resolved from `departments.hod_id` | Lecturer tabs, label “HOD”  |
+| Level Advisor | Target: assigned department level | Lecturer tabs plus level-scoped admin access (not implemented) |
 | `student`  | Level, department, enrollments                | Student tabs                |
 
 ```mermaid
@@ -608,6 +657,6 @@ university_registrations  →  (approve)  →  universities + university_admin p
 | Approve       | Uniflow Admin                   | Dashboard                      | Live portal + university_admin account       |
 | Configure     | University Admin                | `{short}-admin.uniflowapp.xyz` | Faculties, staff, students, timetables       |
 | Onboard users | University Admin                | Web API                        | Staff/students receive set-password emails   |
-| Daily use     | Student / Lecturer / Dean / HOD | Mobile app                     | Timetable, courses, resources, notifications |
+| Daily use     | Student / Lecturer | Mobile app                     | Timetable, courses, resources, notifications |
 
-Uniflow Admin **governs the platform and onboards universities**. University Admin **runs the institution**. The mobile app **serves the academic community** — with dean and HOD included in the lecturer experience, and platform admins deliberately kept off mobile for security.
+Uniflow Admin **governs the platform and onboards universities**. University Admin maintains Dean officers and assigns Deans; that assignment also includes the same Dean lecturer identity in the faculty lecturer pool with the Dean title. Dean maintains faculty HOD officers, creates departments, assigns HODs (each lecturer may lead only one department; each same HOD lecturer identity enters the faculty pool with HOD title), and creates accounts for other faculty-wide lecturers only; the Dean is not added a second time. HOD creates levels, selects Level Advisors from the lecturer pool, owns department offerings/timetables, publishes course choices, and has department-wide access to teaching assignments. The Level Advisor accesses assignments for that level, creates student accounts from supplied information, adds students, and appoints its Class Rep and Assistant Class Rep. Students select which published offerings they take in the app. HOD chooses when course selection opens; the window closes automatically at the start of exam week on the University Admin-published university-wide academic calendar, and the cutoff moves if the date changes. Dean, HOD, and Level Advisor are lecturer identities with additional scoped titles; a lecturer may hold only one of those special roles at a time. The mobile app serves students and lecturers. Current code routes Dean/HOD into lecturer screens, but delegated web scopes and Level Advisor/level workflows are not implemented. Exact account information fields remain deferred.
