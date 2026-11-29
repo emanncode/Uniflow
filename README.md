@@ -9,7 +9,7 @@
 
 Uniflow is a comprehensive university coordination platform featuring a dual-interface model: a multi-tenant administration web portal for institutions, and a real-time mobile application built for students and lecturers to streamline daily campus scheduling and resources.
 
-[Live Demo Website](https://uniflowapp.xyz) • [GitHub Issues](https://github.com/Emann-Code-01/Uniflow/issues) • [System Architecture](./docs/system-architecture.md)
+[Live Demo Website](https://uniflowapp.xyz) • [GitHub Issues](https://github.com/Emann-Code-01/Uniflow/issues) • [System Architecture](https://app.notion.com/p/423062dc049a81ca988bffddf45f00da)
 
 </div>
 
@@ -53,7 +53,7 @@ Higher education coordination is often plagued by communication gaps. Class time
 2. **University Admin Portal**: Institutional admins manage faculties, departments, courses, timetables, and user directories under custom subdomain hosts.
 3. **Mobile Application**: Students and lecturers view role-appropriate timetables and class information; lecturers and appointed Class Reps/Assistant Class Reps may report status, while students view updates only.
 
-**Implementation note:** The target workflows above are not fully supported by the current repository. In particular, delegated Dean/HOD/Level Advisor web scopes, student-selected course enrollment, and class-status reporter permissions/history remain implementation gaps. See [the workflow review](docs/workflow-review.md) and [system architecture](docs/system-architecture.md) for the approved target and code evidence.
+**Implementation note:** The target workflows above are not fully supported by the current repository. In particular, delegated Dean/HOD/Level Advisor web scopes, student-selected course enrollment, and class-status reporter permissions/history remain implementation gaps. See the [workflow review](https://app.notion.com/p/423062dc049a814e9d2ec237ddf05ace) and [system architecture](https://app.notion.com/p/423062dc049a81ca988bffddf45f00da) for the approved target and code evidence.
 
 ---
 
@@ -213,10 +213,10 @@ eas build --platform all
 ## 📖 Developer Resources
 
 For a deeper dive into the system logic:
-* **[System Architecture](./docs/system-architecture.md)**: Current code evidence, target workflows, route inventory, backend boundaries, UML views, and unresolved gaps.
-* **[Workflow Review](./docs/workflow-review.md)**: Reviewed target journeys and implementation gaps.
-* **[System Architecture UML Guide](./docs/system-architecture-uml-guide.md)**: Diagram purpose and notation.
-* **[Brand Foundation Proposal](./docs/brand-foundation-proposal.md)** and **[Design System Plan](./docs/design-system-plan.md)**: Design work in progress; proposals are not approved decisions.
+* **[System Architecture](https://app.notion.com/p/423062dc049a81ca988bffddf45f00da)**: Current code evidence, target workflows, route inventory, backend boundaries, UML views, and unresolved gaps.
+* **[Workflow Review](https://app.notion.com/p/423062dc049a814e9d2ec237ddf05ace)**: Reviewed target journeys and implementation gaps.
+* **[System Architecture UML Guide](https://app.notion.com/p/423062dc049a8161a9c5dc0b47318f5e)**: Diagram purpose and notation.
+* **[Brand Foundation Proposal](https://app.notion.com/p/423062dc049a8115aba5c9173e6045fe)** and **[Design System Plan](https://app.notion.com/p/423062dc049a81d59b20d0974b5141f3)**: Design work in progress; proposals are not approved decisions.
 
 ---
 
