@@ -1,31 +1,29 @@
 ---
 name: system-workflow-architecture
-description: Review or define a product's end-to-end workflows and turn confirmed decisions into an evidence-labeled system architecture reference with fit-for-purpose UML diagrams, API boundaries, authorization rules, and explanatory text. Use before backend or API design when workflows are incomplete or need a canonical reference.
+description: UniFlow-specific supplement to the shared system-workflow-architecture skill. Use for UniFlow's canonical architecture sources, authorization constraints, and product-specific handoff details.
 ---
 
-# System Workflow Architecture
+# UniFlow System Workflow Architecture — Project Supplement
 
-This UniFlow specialization adds project-specific links and backend-boundary detail to the shared [system-workflow-architecture skill](../../../../.agents/skills/system-workflow-architecture/SKILL.md). Follow the shared workflow for mode selection, evidence labels, canonical documents, and diagram accuracy; use the local references below for UniFlow-specific context. Keep UniFlow decisions and routes out of the shared skill.
+The shared [`system-workflow-architecture`](../../../../.agents/skills/system-workflow-architecture/SKILL.md) skill owns the reusable review and documentation method. The shared [`end-to-end-project-workflow`](../../../../.agents/skills/end-to-end-project-workflow/SKILL.md) owns lifecycle coordination. This file adds only UniFlow-specific source locations and engineering constraints; do not copy the shared lifecycle, generic diagram guidance, or reusable prompt here.
 
-Use this skill when the task is to understand, define, review, or document how a product works across actors, applications, APIs, data, permissions, integrations, and lifecycle states.
+## Canonical UniFlow sources
 
-## Workflow
+- [UniFlow Product & System Knowledge](https://app.notion.com/p/423062dc049a81b586aaf74fc21d22f1)
+- [Workflow Review & Product Decisions](https://app.notion.com/p/423062dc049a814e9d2ec237ddf05ace)
+- [System Architecture & Workflow Reference](https://app.notion.com/p/423062dc049a81ca988bffddf45f00da)
+- [UML Guide & Architecture Reading Guide](https://app.notion.com/p/423062dc049a8161a9c5dc0b47318f5e)
 
-1. For substantial, multi-step definition work, first state a concise plan in native planning mode when available and keep the task in planning until approved or directly authorized. A request to continue already-agreed work is authorization; do not add redundant confirmation steps. If native planning is unavailable, state the plan before acting.
-2. Read the applicable `AGENTS.md`, README, product workflow docs, current architecture docs, and relevant source/configuration. Preserve unrelated work. Treat code as evidence of current behavior, not automatic proof of intended product behavior.
-3. Separate **confirmed product rules**, **inferences/assumptions**, **unresolved decisions**, **implemented behavior**, **unsupported behavior**, and **runtime/deployment evidence not checked**. Keep product intent distinct from repository and production facts.
-4. Walk the end-to-end journeys by actor and system boundary. Identify missing handoffs, role ownership, authorization scope, data changes, notifications, external effects, retries, and failure outcomes. Resolve clear inconsistencies from available evidence; ask the user only for material product choices that cannot be inferred safely.
-5. Before designing APIs or implementing backend work, record the workflow decision and its state changes. Do not encode unresolved product policy silently in an endpoint or database schema.
-6. Maintain one canonical architecture/workflow reference in the project. Update diagrams and explanatory text together whenever an approved decision or implemented contract changes. Preserve history and mark superseded decisions clearly.
-7. Choose diagram views because they answer distinct questions; do not create a diagram merely to maximize diagram count. Mermaid may approximate UML concepts. Label flowcharts accurately instead of claiming strict UML notation where the syntax is not UML.
-8. Explain each diagram in plain language, including actors, boundaries, relationship/cardinality, trust assumptions, and what is current versus proposed. Include route/API and authorization tables where they clarify implementation responsibilities.
-9. Derive acceptance scenarios for material requirements, including success, denial, boundaries, lifecycle transitions, retries/idempotency, and external failure paths. Label them as unexecuted plans until implementation checks actually run.
-10. Verify internal consistency: terminology, workflow steps, diagram edges, role/action matrices, API catalog, and known gaps must agree. Report checks actually performed; do not imply runtime/deployment validation from a static review.
+The Notion pages are the durable product/system record. Repository code, checked-in migrations, and runtime checks are separate evidence. The current workflow decisions and architecture status must be read from those pages rather than inferred from old screens or a past review snapshot.
 
-## Reusable references
+## UniFlow-specific architecture constraints
 
-- For a copyable prompt and its operating modes, read [`docs/prompts/system-workflow-architecture-prompt.md`](../../../docs/prompts/system-workflow-architecture-prompt.md).
-- For explanations of the UML and UML-aligned views used in this project, read [`docs/system-architecture-uml-guide.md`](../../../docs/system-architecture-uml-guide.md).
-- In UniFlow, the canonical current architecture reference is [`docs/system-architecture.md`](../../../docs/system-architecture.md); the role-by-role audit is [`docs/workflow-review.md`](../../../docs/workflow-review.md).
+- Before changing an API, backend service, database model, RLS/Storage policy, integration, authorization boundary, or system route, read the canonical System Architecture & Workflow Reference and relevant workflow decisions.
+- Keep role permissions and tenant/scope checks at the API or database authorization boundary. A route, page, proxy, or UI guard alone does not authorize a privileged operation.
+- For any privileged service-role operation, document caller authentication, role and tenant authorization, input validation, state effects, failure handling, and idempotency before implementation.
+- If repository SQL, deployed schema, migration history, or production policy cannot be checked, state that limit; do not claim production security or deployment conformance from static documentation.
+- When owner-approved workflow changes, update the canonical Notion workflow and architecture references together. Keep project-local files limited to code-coupled setup, runbooks, or implementation notes that need to live beside code; link to Notion rather than restoring full duplicate product documents.
 
-These paths are relative to this skill file. When copying the skill to another project, update the project-specific links to that project's canonical files; do not copy UniFlow product decisions as generic rules.
+## Shared reusable method
+
+Use the prompt and diagram guidance in the shared skill's `references/` directory. The former UniFlow-local copies under `docs/prompts/` and `docs/` were migrated out of the repository; do not recreate them as project-local workflow copies.
