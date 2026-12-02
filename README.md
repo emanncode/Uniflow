@@ -102,14 +102,18 @@ Uniflow is organized as a monorepo leveraging a shared Supabase Postgres instanc
 
 ## 👥 User Roles & Access
 
-| Role               | Web Access                   | Mobile Access        | Scope / Navigation                                                 |
-| ------------------ | ---------------------------- | -------------------- | ------------------------------------------------------------------ |
-| `uniflow_admin`    | ✅ Super Dashboard            | ❌ Blocked            | Platform operations and tenant onboarding.                         |
-| `university_admin` | ✅ `{tenant}-admin` Subdomain | ❌ Blocked            | University setup, directories, and schedules.                      |
-| `lecturer`         | ❌ Blocked                    | ✅ `(lecturer)` Scope | Viewing teaching calendars, resource uploads, class status alerts. |
-| `dean`             | ❌ Blocked                    | ✅ `(lecturer)` Scope | Faculty representation, shares lecturer UI.                        |
-| `hod`              | ❌ Blocked                    | ✅ `(lecturer)` Scope | Department representation, shares lecturer UI.                     |
-| `student`          | ❌ Blocked                    | ✅ `(student)` Scope  | Viewing timetables, resources, and class-status updates.           |
+The table describes the **approved target workflow**, not a claim that every scope is implemented. Dean, HOD, and Level Advisor are lecturer identities with additional administrative scope; Class Rep and Assistant Class Rep are student appointments. See the [workflow decisions](https://app.notion.com/p/423062dc049a814e9d2ec237ddf05ace) and [system architecture](https://app.notion.com/p/423062dc049a81ca988bffddf45f00da) for full permissions and implementation evidence.
+
+| Role / appointment | Intended web access | Intended mobile access | Current implementation note |
+| ------------------ | ------------------- | ---------------------- | --------------------------- |
+| Uniflow Admin | Platform-wide administration | None | Implemented platform role and portal; verify individual flows in the architecture reference. |
+| University Admin | University-wide administration | None | Implemented base role; delegated descendant read-only visibility is not complete. |
+| Dean | Assigned-faculty administration | Lecturer experience | Dean identity exists; scoped web administration is not implemented. |
+| HOD | Assigned-department administration | Lecturer experience | HOD identity exists; scoped web administration and shared teaching-assignment permissions are not implemented. |
+| Level Advisor | Assigned-level student and representative administration | Lecturer experience | Not implemented. |
+| Lecturer | None | Assigned teaching, resources, and class-status reporting | Mobile lecturer experience exists; compare its actions with the approved target. |
+| Student | None | Timetable, enrolled courses, resources, and class information | Mobile student experience exists; class status is view-only in the target. |
+| Class Rep / Assistant Class Rep | None | Student experience plus class-status reporting for the appointed level | Appointments and reporting permissions are not implemented. Both roles have equal, always-available capability. |
 
 ---
 
