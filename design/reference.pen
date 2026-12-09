@@ -7615,8 +7615,8 @@
         {
           "type": "frame",
           "id": "h1Rs3c",
-          "x": 91,
-          "y": 5760,
+          "x": 2601,
+          "y": -100,
           "name": "Gate 4 · References — in review",
           "width": 1600,
           "fill": "#FFFFFF",
@@ -9282,8 +9282,8 @@
         {
           "type": "frame",
           "id": "gr9T2",
-          "x": 91,
-          "y": 7737,
+          "x": 4361,
+          "y": -100,
           "name": "Gate 4 · Foundations — in review",
           "width": 2200,
           "fill": "$surface-canvas",
@@ -12988,8 +12988,8 @@
         {
           "type": "frame",
           "id": "Uk1Jx",
-          "x": 91,
-          "y": 10591,
+          "x": 4361,
+          "y": 2754,
           "name": "Gate 4 · Mobile components — in review",
           "width": 2200,
           "fill": "$surface-canvas",
@@ -15720,8 +15720,8 @@
         {
           "type": "frame",
           "id": "mKR4Z",
-          "x": 91,
-          "y": 12806,
+          "x": 4361,
+          "y": 4969,
           "name": "Gate 4 · Verification — in review",
           "width": 2200,
           "fill": "$surface-canvas",
@@ -18176,8 +18176,8 @@
         {
           "type": "frame",
           "id": "Cx9x9",
-          "x": 91,
-          "y": 14996,
+          "x": 6721,
+          "y": -100,
           "name": "Gate 4 · Applications — in review",
           "width": 1000,
           "fill": "$surface-canvas",
@@ -19597,8 +19597,8 @@
         {
           "type": "frame",
           "id": "pLlk8",
-          "x": 91,
-          "y": 16335,
+          "x": 6721,
+          "y": 1239,
           "name": "Gate 4 · Admin pilot setup — in review",
           "width": 1552,
           "fill": "$surface-canvas",
@@ -21932,8 +21932,8 @@
         {
           "type": "frame",
           "id": "q0mma",
-          "x": 91,
-          "y": 18122,
+          "x": 6721,
+          "y": 3026,
           "name": "Gate 4 · Viewport checks — in review",
           "width": 1100,
           "fill": "$surface-canvas",
@@ -23424,6 +23424,58 @@
               ]
             }
           ]
+        },
+        {
+          "type": "text",
+          "id": "wpNaf",
+          "x": 91,
+          "y": -152,
+          "name": "Column label direction",
+          "fill": "$text-secondary",
+          "content": "01 · DIRECTION",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "700",
+          "letterSpacing": 0.9
+        },
+        {
+          "type": "text",
+          "id": "cKXhO",
+          "x": 2601,
+          "y": -152,
+          "name": "Column label evidence",
+          "fill": "$text-secondary",
+          "content": "02 · EXTERNAL EVIDENCE",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "700",
+          "letterSpacing": 0.9
+        },
+        {
+          "type": "text",
+          "id": "Usul6",
+          "x": 4361,
+          "y": -152,
+          "name": "Column label system",
+          "fill": "$text-secondary",
+          "content": "03 · SYSTEM",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "700",
+          "letterSpacing": 0.9
+        },
+        {
+          "type": "text",
+          "id": "OfN8W",
+          "x": 6721,
+          "y": -152,
+          "name": "Column label applications",
+          "fill": "$text-secondary",
+          "content": "04 · APPLICATIONS",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "700",
+          "letterSpacing": 0.9
         }
       ]
     }
