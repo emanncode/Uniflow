@@ -25,6 +25,10 @@ SEO-CHECKLIST.md
 # Agent-generated design tooling (keep design/*.pen locally)
 design/build-uniflow-pen.py
 
+# Third-party reference captures: local review evidence only, not redistributed.
+# Source product, vendor, and URL for each file are recorded in Notion.
+design/assets/refs/
+
 # --- Dependencies & build output ---
 node_modules/
 .next/
