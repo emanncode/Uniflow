@@ -7628,7 +7628,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "RHBn6",
+              "id": "PjX2k",
               "name": "Reference header",
               "width": "fill_container",
               "layout": "vertical",
@@ -7636,9 +7636,9 @@
               "children": [
                 {
                   "type": "text",
-                  "id": "B7rfPi",
+                  "id": "a8hac",
                   "name": "Reference eyebrow",
-                  "fill": "#315DEB",
+                  "fill": "$brand-primary",
                   "content": "UNIFLOW  /  GATE 4 · REFERENCE STUDY — IN REVIEW",
                   "fontFamily": "Inter",
                   "fontSize": 12,
@@ -7647,69 +7647,148 @@
                 },
                 {
                   "type": "text",
-                  "id": "Tjkbw",
+                  "id": "VHTv5",
                   "name": "Reference title",
-                  "fill": "#182230",
-                  "content": "What similar products do",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "What similar products do, read across five decisions",
                   "fontFamily": "Inter",
-                  "fontSize": 36,
+                  "fontSize": 40,
                   "fontWeight": "700"
                 },
                 {
                   "type": "text",
-                  "id": "MVPcS",
+                  "id": "Y6eMXL",
                   "name": "Reference summary",
-                  "fill": "#475467",
+                  "fill": "$text-secondary-strong",
                   "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "Real iOS timetabling apps, captured from their public App Store listings on 2026-12-09. These are pattern references, not UniFlow screens and not approved templates. Dribbble and Pinterest were not reachable from this environment, so the study uses official app-store screenshots and platform guidance.",
+                  "content": "Three iOS timetabling apps captured from their public App Store listings on 2026-12-09. Each column is one product; each row is one decision UniFlow has to make, so a theme reads straight across products. These are pattern references, not UniFlow screens and not approved templates. Dribbble and Pinterest were unreachable from this environment.",
                   "lineHeight": 1.5,
                   "fontFamily": "Inter",
-                  "fontSize": 15,
+                  "fontSize": 16,
                   "fontWeight": "normal"
                 },
                 {
                   "type": "frame",
-                  "id": "lmqq2",
-                  "name": "Reference meta",
+                  "id": "Fjgs6",
+                  "name": "Verdict key",
                   "width": "fill_container",
-                  "gap": 12,
+                  "gap": 20,
                   "alignItems": "center",
                   "children": [
                     {
+                      "type": "text",
+                      "id": "WKy3h",
+                      "name": "Verdict key label",
+                      "fill": "$text-secondary",
+                      "content": "VERDICT KEY",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "700",
+                      "letterSpacing": 0.6
+                    },
+                    {
                       "type": "frame",
-                      "id": "kFnmb",
-                      "name": "Reference pill",
-                      "fill": "#F5F8FF",
-                      "cornerRadius": 999,
-                      "stroke": "#D9E3FF",
-                      "strokeWidth": 1,
-                      "padding": [
-                        6,
-                        10
-                      ],
+                      "id": "e6xDe",
+                      "name": "TAKE key chip",
+                      "gap": 6,
+                      "alignItems": "center",
                       "children": [
                         {
+                          "type": "icon",
+                          "id": "nIj07",
+                          "name": "TAKE key icon",
+                          "width": 13,
+                          "height": 13,
+                          "icon": "check",
+                          "library": "lucide",
+                          "fill": "$status-ongoing"
+                        },
+                        {
                           "type": "text",
-                          "id": "pDHWy",
-                          "name": "Reference pill label",
-                          "fill": "#315DEB",
-                          "content": "EXTERNAL EVIDENCE · NOT APPROVED",
+                          "id": "mq7kc",
+                          "name": "TAKE key text",
+                          "fill": "$status-ongoing",
+                          "content": "TAKE",
                           "fontFamily": "Inter",
-                          "fontSize": 10,
+                          "fontSize": 11,
                           "fontWeight": "700",
-                          "letterSpacing": 0.6
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CbCKS",
+                      "name": "PARTLY key chip",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "FmfSY",
+                          "name": "PARTLY key icon",
+                          "width": 13,
+                          "height": 13,
+                          "icon": "minus",
+                          "library": "lucide",
+                          "fill": "$status-delayed"
+                        },
+                        {
+                          "type": "text",
+                          "id": "peahY",
+                          "name": "PARTLY key text",
+                          "fill": "$status-delayed",
+                          "content": "PARTLY",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QbamI",
+                      "name": "REJECT key chip",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "JDWl7",
+                          "name": "REJECT key icon",
+                          "width": 13,
+                          "height": 13,
+                          "icon": "x",
+                          "library": "lucide",
+                          "fill": "$status-canceled"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ppbq4",
+                          "name": "REJECT key text",
+                          "fill": "$status-canceled",
+                          "content": "REJECT",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.5
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "id": "qxDxW",
-                      "name": "Reference meta note",
-                      "fill": "#475467",
-                      "content": "Accessed 2026-12-09 · App Store listings · iOS",
+                      "id": "BvBkp",
+                      "name": "Verdict key note",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": 640,
+                      "content": "These colours are review verdicts, not product status roles.",
                       "fontFamily": "Inter",
-                      "fontSize": 12,
+                      "fontSize": 11,
                       "fontWeight": "normal"
                     }
                   ]
@@ -7718,79 +7797,85 @@
             },
             {
               "type": "frame",
-              "id": "lPvvM",
-              "name": "Class Timetable – Schedule App reference row",
+              "id": "gmF2n",
+              "name": "Reference top spacer",
               "width": "fill_container",
-              "gap": 36,
+              "height": 36,
+              "layout": "vertical"
+            },
+            {
+              "type": "frame",
+              "id": "zgSFC",
+              "name": "Reference matrix",
+              "width": "fill_container",
+              "layout": "vertical",
               "children": [
                 {
                   "type": "frame",
-                  "id": "ZHqFt",
-                  "name": "Class Timetable – Schedule App screenshot column",
-                  "width": 300,
-                  "layout": "vertical",
-                  "gap": 8,
-                  "children": [
-                    {
-                      "type": "rectangle",
-                      "cornerRadius": 8,
-                      "id": "U8Fat",
-                      "name": "Class Timetable – Schedule App screenshot",
-                      "fill": {
-                        "type": "image",
-                        "enabled": true,
-                        "url": "assets/refs/class-timetable-1.png",
-                        "mode": "stretch"
-                      },
-                      "width": 300,
-                      "height": 533,
-                      "stroke": "#E6EAF0",
-                      "strokeWidth": 1
-                    },
-                    {
-                      "type": "text",
-                      "id": "Uno3k",
-                      "name": "Class Timetable – Schedule App screenshot caption",
-                      "fill": "#667085",
-                      "content": "CLASS TIMETABLE – SCHEDULE APP · APP STORE SCREENSHOT",
-                      "fontFamily": "Inter",
-                      "fontSize": 10,
-                      "fontWeight": "700",
-                      "letterSpacing": 0.5
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "BmDbs",
-                  "name": "Class Timetable – Schedule App note column",
+                  "id": "ID97A",
+                  "name": "Product header row",
                   "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 12,
+                  "gap": 24,
                   "children": [
                     {
                       "type": "frame",
-                      "id": "KVpuX",
-                      "name": "Class Timetable – Schedule App heading block",
-                      "width": "fill_container",
+                      "id": "tRuxa",
+                      "name": "Product gutter",
+                      "width": 220,
                       "layout": "vertical",
-                      "gap": 2,
+                      "gap": 8,
                       "children": [
                         {
                           "type": "text",
-                          "id": "oIHRn",
-                          "name": "Class Timetable – Schedule App product",
-                          "fill": "#182230",
-                          "content": "Class Timetable – Schedule App",
+                          "id": "WwfIZ",
+                          "name": "Product gutter label",
+                          "fill": "$text-secondary",
+                          "content": "PRODUCT",
                           "fontFamily": "Inter",
-                          "fontSize": 20,
-                          "fontWeight": "700"
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.7
                         },
                         {
                           "type": "text",
-                          "id": "EiZUo",
+                          "id": "x9avh",
+                          "name": "Product gutter note",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 220,
+                          "content": "Three apps, one column each. Captures are the first App Store screenshot.",
+                          "lineHeight": 1.45,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "H4HBl",
+                      "name": "Class Timetable – Schedule App column",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "v1Cjfz",
+                          "name": "Class Timetable – Schedule App name",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "Class Timetable – Schedule App",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "g9r6rX",
                           "name": "Class Timetable – Schedule App vendor",
-                          "fill": "#667085",
+                          "fill": "$text-secondary",
                           "content": "Class Timetable LLC · iOS · App Store",
                           "fontFamily": "Inter",
                           "fontSize": 12,
@@ -7798,292 +7883,68 @@
                         },
                         {
                           "type": "text",
-                          "id": "IDITZ",
+                          "id": "UOm4y",
                           "name": "Class Timetable – Schedule App url",
-                          "fill": "#475467",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
                           "content": "https://apps.apple.com/us/app/class-timetable-schedule-app/id425121147",
+                          "lineHeight": 1.35,
                           "fontFamily": "Inter",
-                          "fontSize": 10,
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 8,
+                          "id": "YGaSZ",
+                          "name": "Class Timetable – Schedule App screenshot",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "assets/refs/class-timetable-1.png",
+                            "mode": "stretch"
+                          },
+                          "width": 300,
+                          "height": 533
+                        },
+                        {
+                          "type": "text",
+                          "id": "G9fNn",
+                          "name": "Class Timetable – Schedule App caption",
+                          "fill": "$text-secondary",
+                          "content": "App Store listing image · right edge cropped in the listing",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
                           "fontWeight": "normal"
                         }
                       ]
                     },
                     {
-                      "type": "text",
-                      "id": "a2C8kc",
-                      "name": "Class Timetable – Schedule App screen",
-                      "fill": "#475467",
-                      "textGrowth": "fixed-width",
-                      "width": "fill_container",
-                      "content": "Solid color-coded timetable with a weekday strip and a small Now pill.",
-                      "lineHeight": 1.45,
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    },
-                    {
                       "type": "frame",
-                      "id": "t0c80",
-                      "name": "Class Timetable – Schedule App analysis columns",
-                      "width": "fill_container",
-                      "gap": 28,
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "rUHnI",
-                          "name": "Class Timetable – Schedule App OBSERVED column",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "gap": 4,
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "tOXWj",
-                              "name": "Class Timetable – Schedule App OBSERVED label",
-                              "fill": "#667085",
-                              "content": "OBSERVED",
-                              "fontFamily": "Inter",
-                              "fontSize": 9,
-                              "fontWeight": "700",
-                              "letterSpacing": 0.5
-                            },
-                            {
-                              "type": "text",
-                              "id": "t3ubrk",
-                              "name": "Class Timetable – Schedule App OBSERVED line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Speed comes from solid color blocks and a persistent weekday strip.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "OOVZB",
-                              "name": "Class Timetable – Schedule App OBSERVED line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "The Now pill is small, white, and explicit; it does not recolor the row.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "e4sXfm",
-                              "name": "Class Timetable – Schedule App OBSERVED line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Time and subject share one line; venue is absent from the row.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "CeKsl",
-                          "name": "Class Timetable – Schedule App FITS UNIFLOW column",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "gap": 4,
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "O7pJe",
-                              "name": "Class Timetable – Schedule App FITS UNIFLOW label",
-                              "fill": "#667085",
-                              "content": "FITS UNIFLOW",
-                              "fontFamily": "Inter",
-                              "fontSize": 9,
-                              "fontWeight": "700",
-                              "letterSpacing": 0.5
-                            },
-                            {
-                              "type": "text",
-                              "id": "uPke6",
-                              "name": "Class Timetable – Schedule App FITS UNIFLOW line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "The Now pill as a compact cue that does not compete with the class name.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "Y098c0",
-                              "name": "Class Timetable – Schedule App FITS UNIFLOW line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Time first, then course, is the right reading order.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "TEziI",
-                          "name": "Class Timetable – Schedule App DOES NOT FIT column",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "gap": 4,
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "zgyvA",
-                              "name": "Class Timetable – Schedule App DOES NOT FIT label",
-                              "fill": "#667085",
-                              "content": "DOES NOT FIT",
-                              "fontFamily": "Inter",
-                              "fontSize": 9,
-                              "fontWeight": "700",
-                              "letterSpacing": 0.5
-                            },
-                            {
-                              "type": "text",
-                              "id": "lOFLR",
-                              "name": "Class Timetable – Schedule App DOES NOT FIT line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "A different hue per subject would collide with UniFlow's semantic status colors.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "ubUlh",
-                              "name": "Class Timetable – Schedule App DOES NOT FIT line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "White text on yellow fails contrast; the row is not robust across hues.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "yx743",
-                              "name": "Class Timetable – Schedule App DOES NOT FIT line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "No venue means the row cannot answer where to go.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "W4vrVM",
-              "name": "Class Timetable – Schedule App reference divider",
-              "fill": "#E6EAF0",
-              "width": "fill_container",
-              "height": 1
-            },
-            {
-              "type": "frame",
-              "id": "Jz07T",
-              "name": "My Timetable: Class Schedule reference row",
-              "width": "fill_container",
-              "gap": 36,
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "swodV",
-                  "name": "My Timetable: Class Schedule screenshot column",
-                  "width": 300,
-                  "layout": "vertical",
-                  "gap": 8,
-                  "children": [
-                    {
-                      "type": "rectangle",
-                      "cornerRadius": 8,
-                      "id": "W7k1Jx",
-                      "name": "My Timetable: Class Schedule screenshot",
-                      "fill": {
-                        "type": "image",
-                        "enabled": true,
-                        "url": "assets/refs/my-timetable-1.png",
-                        "mode": "stretch"
-                      },
-                      "width": 300,
-                      "height": 533,
-                      "stroke": "#E6EAF0",
-                      "strokeWidth": 1
-                    },
-                    {
-                      "type": "text",
-                      "id": "gz7Pe",
-                      "name": "My Timetable: Class Schedule screenshot caption",
-                      "fill": "#667085",
-                      "content": "MY TIMETABLE: CLASS SCHEDULE · APP STORE SCREENSHOT",
-                      "fontFamily": "Inter",
-                      "fontSize": 10,
-                      "fontWeight": "700",
-                      "letterSpacing": 0.5
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "WizZB",
-                  "name": "My Timetable: Class Schedule note column",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 12,
-                  "children": [
-                    {
-                      "type": "frame",
-                      "id": "qOyNg",
-                      "name": "My Timetable: Class Schedule heading block",
-                      "width": "fill_container",
+                      "id": "B3ec1G",
+                      "name": "My Timetable: Class Schedule column",
+                      "width": 400,
                       "layout": "vertical",
-                      "gap": 2,
+                      "gap": 6,
                       "children": [
                         {
                           "type": "text",
-                          "id": "fPTQf",
-                          "name": "My Timetable: Class Schedule product",
-                          "fill": "#182230",
+                          "id": "CF3f0",
+                          "name": "My Timetable: Class Schedule name",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
                           "content": "My Timetable: Class Schedule",
                           "fontFamily": "Inter",
-                          "fontSize": 20,
-                          "fontWeight": "700"
+                          "fontSize": 16,
+                          "fontWeight": "600"
                         },
                         {
                           "type": "text",
-                          "id": "ED8oA",
+                          "id": "BgbxO",
                           "name": "My Timetable: Class Schedule vendor",
-                          "fill": "#667085",
+                          "fill": "$text-secondary",
                           "content": "Kodeon, Inc. · iOS · App Store",
                           "fontFamily": "Inter",
                           "fontSize": 12,
@@ -8091,292 +7952,68 @@
                         },
                         {
                           "type": "text",
-                          "id": "z6MC9k",
+                          "id": "M7rve",
                           "name": "My Timetable: Class Schedule url",
-                          "fill": "#475467",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
                           "content": "https://apps.apple.com/us/app/my-timetable-class-schedule/id1498484092",
+                          "lineHeight": 1.35,
                           "fontFamily": "Inter",
-                          "fontSize": 10,
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 8,
+                          "id": "tE4bU",
+                          "name": "My Timetable: Class Schedule screenshot",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "assets/refs/my-timetable-1.png",
+                            "mode": "stretch"
+                          },
+                          "width": 300,
+                          "height": 533
+                        },
+                        {
+                          "type": "text",
+                          "id": "y38ERb",
+                          "name": "My Timetable: Class Schedule caption",
+                          "fill": "$text-secondary",
+                          "content": "App Store screenshot · complete screen",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
                           "fontWeight": "normal"
                         }
                       ]
                     },
                     {
-                      "type": "text",
-                      "id": "I7tnBV",
-                      "name": "My Timetable: Class Schedule screen",
-                      "fill": "#475467",
-                      "textGrowth": "fixed-width",
-                      "width": "fill_container",
-                      "content": "Week grid of pastel subject blocks with time labels inside each block.",
-                      "lineHeight": 1.45,
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    },
-                    {
                       "type": "frame",
-                      "id": "ixzly",
-                      "name": "My Timetable: Class Schedule analysis columns",
-                      "width": "fill_container",
-                      "gap": 28,
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "pc21i",
-                          "name": "My Timetable: Class Schedule OBSERVED column",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "gap": 4,
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "xjbWg",
-                              "name": "My Timetable: Class Schedule OBSERVED label",
-                              "fill": "#667085",
-                              "content": "OBSERVED",
-                              "fontFamily": "Inter",
-                              "fontSize": 9,
-                              "fontWeight": "700",
-                              "letterSpacing": 0.5
-                            },
-                            {
-                              "type": "text",
-                              "id": "hkLYr",
-                              "name": "My Timetable: Class Schedule OBSERVED line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "The week grid answers what the whole week looks like, not what is next.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "bNIeW",
-                              "name": "My Timetable: Class Schedule OBSERVED line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Pastel blocks carry subject identity; state is not represented.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "Rb801",
-                              "name": "My Timetable: Class Schedule OBSERVED line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Small time labels inside blocks are fragile at compact widths.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "P5Ymrs",
-                          "name": "My Timetable: Class Schedule FITS UNIFLOW column",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "gap": 4,
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "mo4PH",
-                              "name": "My Timetable: Class Schedule FITS UNIFLOW label",
-                              "fill": "#667085",
-                              "content": "FITS UNIFLOW",
-                              "fontFamily": "Inter",
-                              "fontSize": 9,
-                              "fontWeight": "700",
-                              "letterSpacing": 0.5
-                            },
-                            {
-                              "type": "text",
-                              "id": "XmQdf",
-                              "name": "My Timetable: Class Schedule FITS UNIFLOW line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Pastel tints can work for subject identity on a schedule view.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "mvKNP",
-                              "name": "My Timetable: Class Schedule FITS UNIFLOW line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Two time labels in one block make start and end explicit.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "cUr34",
-                          "name": "My Timetable: Class Schedule DOES NOT FIT column",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "gap": 4,
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "K7swE",
-                              "name": "My Timetable: Class Schedule DOES NOT FIT label",
-                              "fill": "#667085",
-                              "content": "DOES NOT FIT",
-                              "fontFamily": "Inter",
-                              "fontSize": 9,
-                              "fontWeight": "700",
-                              "letterSpacing": 0.5
-                            },
-                            {
-                              "type": "text",
-                              "id": "hQltF",
-                              "name": "My Timetable: Class Schedule DOES NOT FIT line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Pastel-on-pastel reduces hierarchy; status has no place in this scheme.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "dnTgc",
-                              "name": "My Timetable: Class Schedule DOES NOT FIT line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Dense grid is a schedule pattern, not a Today pattern.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "xT017",
-                              "name": "My Timetable: Class Schedule DOES NOT FIT line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Small in-block labels would fail our 14 pt supporting minimum.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "n5QlEq",
-              "name": "My Timetable: Class Schedule reference divider",
-              "fill": "#E6EAF0",
-              "width": "fill_container",
-              "height": 1
-            },
-            {
-              "type": "frame",
-              "id": "roEHl",
-              "name": "Weeklie: Class Timetable reference row",
-              "width": "fill_container",
-              "gap": 36,
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "EjRwA",
-                  "name": "Weeklie: Class Timetable screenshot column",
-                  "width": 300,
-                  "layout": "vertical",
-                  "gap": 8,
-                  "children": [
-                    {
-                      "type": "rectangle",
-                      "cornerRadius": 8,
-                      "id": "Jkeyx",
-                      "name": "Weeklie: Class Timetable screenshot",
-                      "fill": {
-                        "type": "image",
-                        "enabled": true,
-                        "url": "assets/refs/weeklie-1.png",
-                        "mode": "stretch"
-                      },
-                      "width": 300,
-                      "height": 652,
-                      "stroke": "#E6EAF0",
-                      "strokeWidth": 1
-                    },
-                    {
-                      "type": "text",
-                      "id": "wvMDF",
-                      "name": "Weeklie: Class Timetable screenshot caption",
-                      "fill": "#667085",
-                      "content": "WEEKLIE: CLASS TIMETABLE · APP STORE SCREENSHOT",
-                      "fontFamily": "Inter",
-                      "fontSize": 10,
-                      "fontWeight": "700",
-                      "letterSpacing": 0.5
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "KX4Xd",
-                  "name": "Weeklie: Class Timetable note column",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 12,
-                  "children": [
-                    {
-                      "type": "frame",
-                      "id": "LqAsy",
-                      "name": "Weeklie: Class Timetable heading block",
-                      "width": "fill_container",
+                      "id": "vlt2J",
+                      "name": "Weeklie: Class Timetable column",
+                      "width": 400,
                       "layout": "vertical",
-                      "gap": 2,
+                      "gap": 6,
                       "children": [
                         {
                           "type": "text",
-                          "id": "CVA0l",
-                          "name": "Weeklie: Class Timetable product",
-                          "fill": "#182230",
+                          "id": "hkRHt",
+                          "name": "Weeklie: Class Timetable name",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
                           "content": "Weeklie: Class Timetable",
                           "fontFamily": "Inter",
-                          "fontSize": 20,
-                          "fontWeight": "700"
+                          "fontSize": 16,
+                          "fontWeight": "600"
                         },
                         {
                           "type": "text",
-                          "id": "xD7lN",
+                          "id": "Smjxv",
                           "name": "Weeklie: Class Timetable vendor",
-                          "fill": "#667085",
+                          "fill": "$text-secondary",
                           "content": "Proper Bits Ltd · iOS · App Store",
                           "fontFamily": "Inter",
                           "fontSize": 12,
@@ -8384,189 +8021,1175 @@
                         },
                         {
                           "type": "text",
-                          "id": "flCx7",
+                          "id": "xBwiy",
                           "name": "Weeklie: Class Timetable url",
-                          "fill": "#475467",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
                           "content": "https://apps.apple.com/us/app/weeklie-class-timetable/id916497066",
+                          "lineHeight": 1.35,
                           "fontFamily": "Inter",
-                          "fontSize": 10,
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 8,
+                          "id": "j7fCC",
+                          "name": "Weeklie: Class Timetable screenshot",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "assets/refs/weeklie-1.png",
+                            "mode": "stretch"
+                          },
+                          "width": 300,
+                          "height": 533
+                        },
+                        {
+                          "type": "text",
+                          "id": "ygOXi",
+                          "name": "Weeklie: Class Timetable caption",
+                          "fill": "$text-secondary",
+                          "content": "App Store listing image · right edge cropped in the listing",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "dEepM",
+                  "name": "DAY AND WEEK STRUCTURE divider",
+                  "fill": "$border-subtle",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "zgJNI",
+                  "name": "DAY AND WEEK STRUCTURE row",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xliJJ",
+                      "name": "DAY AND WEEK STRUCTURE gutter",
+                      "width": 220,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "b5HI3",
+                          "name": "DAY AND WEEK STRUCTURE number",
+                          "fill": "$brand-primary",
+                          "content": "01",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "l1mTmN",
+                          "name": "DAY AND WEEK STRUCTURE label",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 220,
+                          "content": "DAY AND WEEK STRUCTURE",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.4
+                        },
+                        {
+                          "type": "text",
+                          "id": "iBE1x",
+                          "name": "DAY AND WEEK STRUCTURE question",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 220,
+                          "content": "How does the student know which day, and what does the week look like?",
+                          "lineHeight": 1.45,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
                           "fontWeight": "normal"
                         }
                       ]
                     },
                     {
-                      "type": "text",
-                      "id": "d1qs2Z",
-                      "name": "Weeklie: Class Timetable screen",
-                      "fill": "#475467",
-                      "textGrowth": "fixed-width",
-                      "width": "fill_container",
-                      "content": "Quiet list with a narrow time rule, large day headers, and light chrome.",
-                      "lineHeight": 1.45,
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    },
-                    {
                       "type": "frame",
-                      "id": "SuFbL",
-                      "name": "Weeklie: Class Timetable analysis columns",
-                      "width": "fill_container",
-                      "gap": 28,
+                      "id": "L2V1n",
+                      "name": "DAY AND WEEK STRUCTURE TAKE cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
                       "children": [
                         {
                           "type": "frame",
-                          "id": "JPiKX",
-                          "name": "Weeklie: Class Timetable OBSERVED column",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "gap": 4,
+                          "id": "RhFvF",
+                          "name": "DAY AND WEEK STRUCTURE TAKE verdict",
+                          "gap": 6,
+                          "alignItems": "center",
                           "children": [
                             {
+                              "type": "icon",
+                              "id": "k4u5h",
+                              "name": "DAY AND WEEK STRUCTURE TAKE icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "check",
+                              "library": "lucide",
+                              "fill": "$status-ongoing"
+                            },
+                            {
                               "type": "text",
-                              "id": "F6lDQ",
-                              "name": "Weeklie: Class Timetable OBSERVED label",
-                              "fill": "#667085",
-                              "content": "OBSERVED",
+                              "id": "OSdB3",
+                              "name": "DAY AND WEEK STRUCTURE TAKE label",
+                              "fill": "$status-ongoing",
+                              "content": "TAKE",
                               "fontFamily": "Inter",
-                              "fontSize": 9,
+                              "fontSize": 10,
                               "fontWeight": "700",
-                              "letterSpacing": 0.5
-                            },
-                            {
-                              "type": "text",
-                              "id": "xkuBP",
-                              "name": "Weeklie: Class Timetable OBSERVED line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "A 3 px colored time rule separates classes without cards or shadows.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "S18LnI",
-                              "name": "Weeklie: Class Timetable OBSERVED line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Course name leads; venue sits beneath in secondary text.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "VjGuv",
-                              "name": "Weeklie: Class Timetable OBSERVED line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Separate start and end times stack in a narrow left column.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
+                              "letterSpacing": 0.6
                             }
                           ]
                         },
                         {
+                          "type": "text",
+                          "id": "qwo0r",
+                          "name": "DAY AND WEEK STRUCTURE TAKE text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "A persistent weekday strip stays visible while the day scrolls, so the day is never lost.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ulym5",
+                      "name": "DAY AND WEEK STRUCTURE PARTLY cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
                           "type": "frame",
-                          "id": "Oy4mM",
-                          "name": "Weeklie: Class Timetable FITS UNIFLOW column",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "gap": 4,
+                          "id": "MvmAq",
+                          "name": "DAY AND WEEK STRUCTURE PARTLY verdict",
+                          "gap": 6,
+                          "alignItems": "center",
                           "children": [
                             {
+                              "type": "icon",
+                              "id": "Y9Xut",
+                              "name": "DAY AND WEEK STRUCTURE PARTLY icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "minus",
+                              "library": "lucide",
+                              "fill": "$status-delayed"
+                            },
+                            {
                               "type": "text",
-                              "id": "R8YmRQ",
-                              "name": "Weeklie: Class Timetable FITS UNIFLOW label",
-                              "fill": "#667085",
-                              "content": "FITS UNIFLOW",
+                              "id": "LJgIY",
+                              "name": "DAY AND WEEK STRUCTURE PARTLY label",
+                              "fill": "$status-delayed",
+                              "content": "PARTLY",
                               "fontFamily": "Inter",
-                              "fontSize": 9,
+                              "fontSize": 10,
                               "fontWeight": "700",
-                              "letterSpacing": 0.5
-                            },
-                            {
-                              "type": "text",
-                              "id": "Y8KYD",
-                              "name": "Weeklie: Class Timetable FITS UNIFLOW line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "The narrow time rule and the type-led hierarchy suit a calm student surface.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "X7fiz",
-                              "name": "Weeklie: Class Timetable FITS UNIFLOW line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Day headers can group a longer timetable without cards.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
+                              "letterSpacing": 0.6
                             }
                           ]
                         },
                         {
+                          "type": "text",
+                          "id": "JAvKq",
+                          "name": "DAY AND WEEK STRUCTURE PARTLY text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "A full week grid answers “what does my week look like”, not “what is next”. Right pattern for the schedule, wrong surface for Today.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QTAyp",
+                      "name": "DAY AND WEEK STRUCTURE TAKE cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
                           "type": "frame",
-                          "id": "xTBmw",
-                          "name": "Weeklie: Class Timetable DOES NOT FIT column",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "gap": 4,
+                          "id": "bi1B9",
+                          "name": "DAY AND WEEK STRUCTURE TAKE verdict",
+                          "gap": 6,
+                          "alignItems": "center",
                           "children": [
                             {
+                              "type": "icon",
+                              "id": "FwtNR",
+                              "name": "DAY AND WEEK STRUCTURE TAKE icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "check",
+                              "library": "lucide",
+                              "fill": "$status-ongoing"
+                            },
+                            {
                               "type": "text",
-                              "id": "cYJ5H",
-                              "name": "Weeklie: Class Timetable DOES NOT FIT label",
-                              "fill": "#667085",
-                              "content": "DOES NOT FIT",
+                              "id": "kE4Ge",
+                              "name": "DAY AND WEEK STRUCTURE TAKE label",
+                              "fill": "$status-ongoing",
+                              "content": "TAKE",
                               "fontFamily": "Inter",
-                              "fontSize": 9,
+                              "fontSize": 10,
                               "fontWeight": "700",
-                              "letterSpacing": 0.5
-                            },
-                            {
-                              "type": "text",
-                              "id": "rHpwj",
-                              "name": "Weeklie: Class Timetable DOES NOT FIT line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "A rule per subject reintroduces subject color; UniFlow needs one status accent.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "k7dDF8",
-                              "name": "Weeklie: Class Timetable DOES NOT FIT line",
-                              "fill": "#475467",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "Stacked start/end times take width from the course name on small screens.",
-                              "lineHeight": 1.45,
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
+                              "letterSpacing": 0.6
                             }
                           ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "kDDfa",
+                          "name": "DAY AND WEEK STRUCTURE TAKE text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "Large day headers group a long list without cards. Quiet enough for a schedule.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "JAR3E",
+                  "name": "TIME TREATMENT divider",
+                  "fill": "$border-subtle",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "qnZ2q",
+                  "name": "TIME TREATMENT row",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "HN7vK",
+                      "name": "TIME TREATMENT gutter",
+                      "width": 220,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jHDpk",
+                          "name": "TIME TREATMENT number",
+                          "fill": "$brand-primary",
+                          "content": "02",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "W92dZq",
+                          "name": "TIME TREATMENT label",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 220,
+                          "content": "TIME TREATMENT",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.4
+                        },
+                        {
+                          "type": "text",
+                          "id": "K2ixi",
+                          "name": "TIME TREATMENT question",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 220,
+                          "content": "How are start and end shown inside one row?",
+                          "lineHeight": 1.45,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Pn5PV",
+                      "name": "TIME TREATMENT PARTLY cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Ny3za",
+                          "name": "TIME TREATMENT PARTLY verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "zZCnr",
+                              "name": "TIME TREATMENT PARTLY icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "minus",
+                              "library": "lucide",
+                              "fill": "$status-delayed"
+                            },
+                            {
+                              "type": "text",
+                              "id": "rvVUI",
+                              "name": "TIME TREATMENT PARTLY label",
+                              "fill": "$status-delayed",
+                              "content": "PARTLY",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "D4x98",
+                          "name": "TIME TREATMENT PARTLY text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "Start time and course share one line and the block implies the end. Compact, but a single line cannot show a range.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iTqYS",
+                      "name": "TIME TREATMENT REJECT cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wAlsA",
+                          "name": "TIME TREATMENT REJECT verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "cidQV",
+                              "name": "TIME TREATMENT REJECT icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "x",
+                              "library": "lucide",
+                              "fill": "$status-canceled"
+                            },
+                            {
+                              "type": "text",
+                              "id": "EQACm",
+                              "name": "TIME TREATMENT REJECT label",
+                              "fill": "$status-canceled",
+                              "content": "REJECT",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "b0s9u",
+                          "name": "TIME TREATMENT REJECT text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "Both times sit inside the block, which is explicit but needs 9–11 pt type that fails our 14 pt supporting minimum.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "weDXn",
+                      "name": "TIME TREATMENT PARTLY cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bpKav",
+                          "name": "TIME TREATMENT PARTLY verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "YcI40",
+                              "name": "TIME TREATMENT PARTLY icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "minus",
+                              "library": "lucide",
+                              "fill": "$status-delayed"
+                            },
+                            {
+                              "type": "text",
+                              "id": "XvxSe",
+                              "name": "TIME TREATMENT PARTLY label",
+                              "fill": "$status-delayed",
+                              "content": "PARTLY",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "FvwyN",
+                          "name": "TIME TREATMENT PARTLY text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "Start and end stack in a narrow left column. Explicit, but it takes width from the course name at 331 pt.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "GiHz3",
+                  "name": "CLASS IDENTITY AND COLOUR divider",
+                  "fill": "$border-subtle",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "Vb7ON",
+                  "name": "CLASS IDENTITY AND COLOUR row",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GGAfx",
+                      "name": "CLASS IDENTITY AND COLOUR gutter",
+                      "width": 220,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Arulh",
+                          "name": "CLASS IDENTITY AND COLOUR number",
+                          "fill": "$brand-primary",
+                          "content": "03",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "TZOfB",
+                          "name": "CLASS IDENTITY AND COLOUR label",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 220,
+                          "content": "CLASS IDENTITY AND COLOUR",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.4
+                        },
+                        {
+                          "type": "text",
+                          "id": "Yx3ZX",
+                          "name": "CLASS IDENTITY AND COLOUR question",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 220,
+                          "content": "How is a class distinguished from another class?",
+                          "lineHeight": 1.45,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Pamze",
+                      "name": "CLASS IDENTITY AND COLOUR REJECT cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OLBE1",
+                          "name": "CLASS IDENTITY AND COLOUR REJECT verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "C0oL11",
+                              "name": "CLASS IDENTITY AND COLOUR REJECT icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "x",
+                              "library": "lucide",
+                              "fill": "$status-canceled"
+                            },
+                            {
+                              "type": "text",
+                              "id": "pisaT",
+                              "name": "CLASS IDENTITY AND COLOUR REJECT label",
+                              "fill": "$status-canceled",
+                              "content": "REJECT",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "q3CAXe",
+                          "name": "CLASS IDENTITY AND COLOUR REJECT text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "One hue per subject scans fast, but it collides with UniFlow’s semantic status colours, and white on yellow fails contrast.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mHN1c",
+                      "name": "CLASS IDENTITY AND COLOUR PARTLY cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "tPOQL",
+                          "name": "CLASS IDENTITY AND COLOUR PARTLY verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "xmMeR",
+                              "name": "CLASS IDENTITY AND COLOUR PARTLY icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "minus",
+                              "library": "lucide",
+                              "fill": "$status-delayed"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ErxZi",
+                              "name": "CLASS IDENTITY AND COLOUR PARTLY label",
+                              "fill": "$status-delayed",
+                              "content": "PARTLY",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "MJnvx",
+                          "name": "CLASS IDENTITY AND COLOUR PARTLY text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "Pastel blocks carry subject identity at low contrast; state is not represented at all.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CcokZ",
+                      "name": "CLASS IDENTITY AND COLOUR REJECT cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "KgdG0",
+                          "name": "CLASS IDENTITY AND COLOUR REJECT verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "Zjszt",
+                              "name": "CLASS IDENTITY AND COLOUR REJECT icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "x",
+                              "library": "lucide",
+                              "fill": "$status-canceled"
+                            },
+                            {
+                              "type": "text",
+                              "id": "n2eDuy",
+                              "name": "CLASS IDENTITY AND COLOUR REJECT label",
+                              "fill": "$status-canceled",
+                              "content": "REJECT",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "mxAMx",
+                          "name": "CLASS IDENTITY AND COLOUR REJECT text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "A coloured rule per class is elegant, but it reintroduces subject colour where UniFlow needs one status accent.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "TZHRn",
+                  "name": "STATUS AND THE CURRENT CLASS divider",
+                  "fill": "$border-subtle",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "suQlS",
+                  "name": "STATUS AND THE CURRENT CLASS row",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "EgIsm",
+                      "name": "STATUS AND THE CURRENT CLASS gutter",
+                      "width": 220,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "TwAyh",
+                          "name": "STATUS AND THE CURRENT CLASS number",
+                          "fill": "$brand-primary",
+                          "content": "04",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "SGuM1",
+                          "name": "STATUS AND THE CURRENT CLASS label",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 220,
+                          "content": "STATUS AND THE CURRENT CLASS",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.4
+                        },
+                        {
+                          "type": "text",
+                          "id": "L8bCEj",
+                          "name": "STATUS AND THE CURRENT CLASS question",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 220,
+                          "content": "How does the app say this class is happening, moved, or cancelled?",
+                          "lineHeight": 1.45,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Mfh3j",
+                      "name": "STATUS AND THE CURRENT CLASS TAKE cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qLfb8",
+                          "name": "STATUS AND THE CURRENT CLASS TAKE verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "jhcdb",
+                              "name": "STATUS AND THE CURRENT CLASS TAKE icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "check",
+                              "library": "lucide",
+                              "fill": "$status-ongoing"
+                            },
+                            {
+                              "type": "text",
+                              "id": "EHaaD",
+                              "name": "STATUS AND THE CURRENT CLASS TAKE label",
+                              "fill": "$status-ongoing",
+                              "content": "TAKE",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "APF0H",
+                          "name": "STATUS AND THE CURRENT CLASS TAKE text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "A small Now pill marks the live class without recolouring the row. Closest match to the chosen model.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "U40qBy",
+                      "name": "STATUS AND THE CURRENT CLASS REJECT cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Revrm",
+                          "name": "STATUS AND THE CURRENT CLASS REJECT verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "d903p",
+                              "name": "STATUS AND THE CURRENT CLASS REJECT icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "x",
+                              "library": "lucide",
+                              "fill": "$status-canceled"
+                            },
+                            {
+                              "type": "text",
+                              "id": "SPKN5",
+                              "name": "STATUS AND THE CURRENT CLASS REJECT label",
+                              "fill": "$status-canceled",
+                              "content": "REJECT",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "h8bkWX",
+                          "name": "STATUS AND THE CURRENT CLASS REJECT text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "No running, moved, or cancelled state. A timetable without status cannot answer “is this still happening”.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YTmlL",
+                      "name": "STATUS AND THE CURRENT CLASS REJECT cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Nktzf",
+                          "name": "STATUS AND THE CURRENT CLASS REJECT verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "YSTCf",
+                              "name": "STATUS AND THE CURRENT CLASS REJECT icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "x",
+                              "library": "lucide",
+                              "fill": "$status-canceled"
+                            },
+                            {
+                              "type": "text",
+                              "id": "t5nAH5",
+                              "name": "STATUS AND THE CURRENT CLASS REJECT label",
+                              "fill": "$status-canceled",
+                              "content": "REJECT",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "W5agy",
+                          "name": "STATUS AND THE CURRENT CLASS REJECT text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "No status at all; the rule only separates classes.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "QmAv6",
+                  "name": "VENUE AND SUPPORTING TEXT divider",
+                  "fill": "$border-subtle",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "J7hJ2",
+                  "name": "VENUE AND SUPPORTING TEXT row",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JebHQ",
+                      "name": "VENUE AND SUPPORTING TEXT gutter",
+                      "width": 220,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "z8XROp",
+                          "name": "VENUE AND SUPPORTING TEXT number",
+                          "fill": "$brand-primary",
+                          "content": "05",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "FZHHc",
+                          "name": "VENUE AND SUPPORTING TEXT label",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 220,
+                          "content": "VENUE AND SUPPORTING TEXT",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "letterSpacing": 0.4
+                        },
+                        {
+                          "type": "text",
+                          "id": "kI162",
+                          "name": "VENUE AND SUPPORTING TEXT question",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 220,
+                          "content": "Does the row answer where to go, and at what size?",
+                          "lineHeight": 1.45,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rjhDT",
+                      "name": "VENUE AND SUPPORTING TEXT REJECT cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "DmPS2",
+                          "name": "VENUE AND SUPPORTING TEXT REJECT verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "k7Xau",
+                              "name": "VENUE AND SUPPORTING TEXT REJECT icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "x",
+                              "library": "lucide",
+                              "fill": "$status-canceled"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Ic3xI",
+                              "name": "VENUE AND SUPPORTING TEXT REJECT label",
+                              "fill": "$status-canceled",
+                              "content": "REJECT",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "lTrv2",
+                          "name": "VENUE AND SUPPORTING TEXT REJECT text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "No venue. The row cannot answer where to go, which is the student’s second question.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WbjV0",
+                      "name": "VENUE AND SUPPORTING TEXT REJECT cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "lEgpE",
+                          "name": "VENUE AND SUPPORTING TEXT REJECT verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "A4Jh3",
+                              "name": "VENUE AND SUPPORTING TEXT REJECT icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "x",
+                              "library": "lucide",
+                              "fill": "$status-canceled"
+                            },
+                            {
+                              "type": "text",
+                              "id": "nog6d",
+                              "name": "VENUE AND SUPPORTING TEXT REJECT label",
+                              "fill": "$status-canceled",
+                              "content": "REJECT",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "A0yft",
+                          "name": "VENUE AND SUPPORTING TEXT REJECT text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "Venue is absent; the grid prioritises the shape of the week over the room.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DoX1e",
+                      "name": "VENUE AND SUPPORTING TEXT TAKE cell",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "cMWyz",
+                          "name": "VENUE AND SUPPORTING TEXT TAKE verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "B8m2ge",
+                              "name": "VENUE AND SUPPORTING TEXT TAKE icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "check",
+                              "library": "lucide",
+                              "fill": "$status-ongoing"
+                            },
+                            {
+                              "type": "text",
+                              "id": "xAS9l",
+                              "name": "VENUE AND SUPPORTING TEXT TAKE label",
+                              "fill": "$status-ongoing",
+                              "content": "TAKE",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "G1DVno",
+                          "name": "VENUE AND SUPPORTING TEXT TAKE text",
+                          "fill": "$text-secondary-strong",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "Course name leads and the venue sits beneath in secondary text at a size that stays readable.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
                         }
                       ]
                     }
@@ -8575,82 +9198,81 @@
               ]
             },
             {
-              "type": "rectangle",
-              "id": "JoJ04",
-              "name": "Weeklie: Class Timetable reference divider",
-              "fill": "#E6EAF0",
+              "type": "frame",
+              "id": "ZeJvm",
+              "name": "Reference bottom spacer",
               "width": "fill_container",
-              "height": 1
+              "height": 36,
+              "layout": "vertical"
             },
             {
               "type": "frame",
-              "id": "m7xOu",
+              "id": "FDWF1",
               "name": "Reference conclusions",
               "width": "fill_container",
               "layout": "vertical",
-              "gap": 8,
+              "gap": 12,
               "children": [
                 {
                   "type": "text",
-                  "id": "okM35",
-                  "name": "Reference conclusions eyebrow",
-                  "fill": "#315DEB",
-                  "content": "WHAT CARRIES INTO THE EXPLORATION",
+                  "id": "V8Ahb7",
+                  "name": "Conclusions heading",
+                  "fill": "$text-primary",
+                  "content": "What carries into the exploration",
                   "fontFamily": "Inter",
-                  "fontSize": 10,
-                  "fontWeight": "700",
-                  "letterSpacing": 0.6
+                  "fontSize": 22,
+                  "fontWeight": "700"
                 },
                 {
                   "type": "text",
-                  "id": "aWfce",
-                  "name": "Reference conclusion",
-                  "fill": "#182230",
+                  "id": "g4P6LW",
+                  "name": "Conclusion line",
+                  "fill": "$text-secondary-strong",
                   "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "Lead each row with time, then course, then venue. One reading order across Now, Next, and the schedule.",
+                  "content": "—  Lead each row with time, then course, then venue. One reading order across Now, Next, and the schedule.",
                   "lineHeight": 1.5,
                   "fontFamily": "Inter",
-                  "fontSize": 13,
+                  "fontSize": 14,
                   "fontWeight": "normal"
                 },
                 {
                   "type": "text",
-                  "id": "fnvou",
-                  "name": "Reference conclusion",
-                  "fill": "#182230",
+                  "id": "vCh71",
+                  "name": "Conclusion line",
+                  "fill": "$text-secondary-strong",
                   "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "Use one semantic accent for the current class, plus a small Now cue. Do not give subjects their own hues; status must stay legible as status.",
+                  "content": "—  Use one semantic accent for the current class, plus a small Now cue. Subjects do not get their own hues.",
                   "lineHeight": 1.5,
                   "fontFamily": "Inter",
-                  "fontSize": 13,
+                  "fontSize": 14,
                   "fontWeight": "normal"
                 },
                 {
                   "type": "text",
-                  "id": "hscdk",
-                  "name": "Reference conclusion",
-                  "fill": "#182230",
+                  "id": "WBxq0",
+                  "name": "Conclusion line",
+                  "fill": "$text-secondary-strong",
                   "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "Prefer a narrow left rule and type hierarchy over cards, shadows, and filled blocks.",
+                  "content": "—  Prefer a narrow left rule and type hierarchy over cards, shadows, and filled blocks.",
                   "lineHeight": 1.5,
                   "fontFamily": "Inter",
-                  "fontSize": 13,
+                  "fontSize": 14,
                   "fontWeight": "normal"
                 },
                 {
                   "type": "text",
-                  "id": "Gyy6u",
-                  "name": "Reference conclusion",
-                  "fill": "#182230",
+                  "id": "bwzsM",
+                  "name": "Conclusion line",
+                  "fill": "$text-secondary-strong",
                   "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "Keep supporting text at 14 pt or above on mobile; the references show how quickly 9–11 pt time labels fail.",
+                  "content": "—  Keep supporting text at 14 pt or above on mobile; the references show how quickly 9–11 pt labels fail.",
                   "lineHeight": 1.5,
                   "fontFamily": "Inter",
-                  "fontSize": 13,
+                  "fontSize": 14,
                   "fontWeight": "normal"
                 }
               ]
@@ -8661,7 +9283,7 @@
           "type": "frame",
           "id": "gr9T2",
           "x": 91,
-          "y": 8292,
+          "y": 7737,
           "name": "Gate 4 · Foundations — in review",
           "width": 2200,
           "fill": "$surface-canvas",
@@ -12367,7 +12989,7 @@
           "type": "frame",
           "id": "Uk1Jx",
           "x": 91,
-          "y": 11146,
+          "y": 10591,
           "name": "Gate 4 · Mobile components — in review",
           "width": 2200,
           "fill": "$surface-canvas",
@@ -15099,7 +15721,7 @@
           "type": "frame",
           "id": "mKR4Z",
           "x": 91,
-          "y": 13361,
+          "y": 12806,
           "name": "Gate 4 · Verification — in review",
           "width": 2200,
           "fill": "$surface-canvas",
@@ -17555,7 +18177,7 @@
           "type": "frame",
           "id": "Cx9x9",
           "x": 91,
-          "y": 15551,
+          "y": 14996,
           "name": "Gate 4 · Applications — in review",
           "width": 1000,
           "fill": "$surface-canvas",
@@ -18976,7 +19598,7 @@
           "type": "frame",
           "id": "pLlk8",
           "x": 91,
-          "y": 16890,
+          "y": 16335,
           "name": "Gate 4 · Admin pilot setup — in review",
           "width": 1552,
           "fill": "$surface-canvas",
@@ -21311,7 +21933,7 @@
           "type": "frame",
           "id": "q0mma",
           "x": 91,
-          "y": 18677,
+          "y": 18122,
           "name": "Gate 4 · Viewport checks — in review",
           "width": 1100,
           "fill": "$surface-canvas",
