@@ -7664,7 +7664,7 @@
                   "fill": "$text-secondary-strong",
                   "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "Three iOS timetabling apps captured from their public App Store listings on 2026-12-09. Each column is one product; each row is one decision UniFlow has to make, so a theme reads straight across products. These are pattern references, not UniFlow screens and not approved templates. Dribbble and Pinterest were unreachable from this environment.",
+                  "content": "Three iOS timetabling apps from their public App Store listings, plus one cross-category calendar app from Pixlpin, all opened 2026-12-09. Each column is one product; each row is one decision UniFlow has to make, so a theme reads straight across products. Apple Calendar is cross-category evidence for row anatomy and states only. These are pattern references, not UniFlow screens and not approved templates.",
                   "lineHeight": 1.5,
                   "fontFamily": "Inter",
                   "fontSize": 16,
@@ -7843,7 +7843,7 @@
                           "fill": "$text-secondary",
                           "textGrowth": "fixed-width",
                           "width": 220,
-                          "content": "Three apps, one column each. Captures are the first App Store screenshot.",
+                          "content": "Three timetabling apps, one column each. Captures are the first App Store screenshot.",
                           "lineHeight": 1.45,
                           "fontFamily": "Inter",
                           "fontSize": 12,
@@ -12061,7 +12061,8 @@
                           "content": "Statistics 302",
                           "lineHeight": 1.5,
                           "fontFamily": "Inter",
-                          "fontSize": 16
+                          "fontSize": 16,
+                          "fontWeight": "normal"
                         }
                       ]
                     },
@@ -12144,7 +12145,8 @@
                           "content": "Statistics 302",
                           "lineHeight": 1.43,
                           "fontFamily": "Inter",
-                          "fontSize": 14
+                          "fontSize": 14,
+                          "fontWeight": "normal"
                         }
                       ]
                     },
@@ -14758,7 +14760,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Timetable",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -14790,7 +14793,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Notices",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -14822,7 +14826,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Profile",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             }
@@ -15566,7 +15571,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Timetable",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -15598,7 +15604,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Notices",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -15630,7 +15637,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Profile",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             }
@@ -18846,7 +18854,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Timetable",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -18878,7 +18887,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Notices",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -18910,7 +18920,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Profile",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             }
@@ -19495,7 +19506,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Classes",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -19527,7 +19539,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Notices",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -19559,7 +19572,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Profile",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             }
@@ -19763,7 +19777,8 @@
                               "fill": "$text-secondary-strong",
                               "content": "Overview",
                               "fontFamily": "Inter",
-                              "fontSize": 14
+                              "fontSize": 14,
+                              "fontWeight": "normal"
                             }
                           ]
                         },
@@ -19836,7 +19851,8 @@
                               "fill": "$text-secondary-strong",
                               "content": "People",
                               "fontFamily": "Inter",
-                              "fontSize": 14
+                              "fontSize": 14,
+                              "fontWeight": "normal"
                             }
                           ]
                         },
@@ -19872,7 +19888,8 @@
                               "fill": "$text-secondary-strong",
                               "content": "Faculties",
                               "fontFamily": "Inter",
-                              "fontSize": 14
+                              "fontSize": 14,
+                              "fontWeight": "normal"
                             }
                           ]
                         },
@@ -19908,7 +19925,8 @@
                               "fill": "$text-secondary-strong",
                               "content": "Departments",
                               "fontFamily": "Inter",
-                              "fontSize": 14
+                              "fontSize": 14,
+                              "fontWeight": "normal"
                             }
                           ]
                         },
@@ -19944,7 +19962,8 @@
                               "fill": "$text-secondary-strong",
                               "content": "Courses",
                               "fontFamily": "Inter",
-                              "fontSize": 14
+                              "fontSize": 14,
+                              "fontWeight": "normal"
                             }
                           ]
                         },
@@ -19980,7 +19999,8 @@
                               "fill": "$text-secondary-strong",
                               "content": "Timetables",
                               "fontFamily": "Inter",
-                              "fontSize": 14
+                              "fontSize": 14,
+                              "fontWeight": "normal"
                             }
                           ]
                         },
@@ -20016,7 +20036,8 @@
                               "fill": "$text-secondary-strong",
                               "content": "Settings",
                               "fontFamily": "Inter",
-                              "fontSize": 14
+                              "fontSize": 14,
+                              "fontWeight": "normal"
                             }
                           ]
                         }
@@ -20366,7 +20387,8 @@
                                   "fill": "$text-secondary-strong",
                                   "content": "Institution details",
                                   "fontFamily": "Inter",
-                                  "fontSize": 13
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -20465,7 +20487,8 @@
                                   "fill": "$text-secondary-strong",
                                   "content": "Invite admins",
                                   "fontFamily": "Inter",
-                                  "fontSize": 13
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             }
@@ -22595,7 +22618,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Timetable",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -22627,7 +22651,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Notices",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -22659,7 +22684,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Profile",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             }
@@ -23267,7 +23293,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Timetable",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -23299,7 +23326,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Notices",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             },
@@ -23331,7 +23359,8 @@
                                   "fill": "$text-secondary",
                                   "content": "Profile",
                                   "fontFamily": "Inter",
-                                  "fontSize": 11
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             }
@@ -23524,6 +23553,488 @@
           "fontFamily": "Inter",
           "fontSize": 12,
           "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "liCBh",
+          "x": 2601,
+          "y": 2201,
+          "name": "02B · Apple Calendar — cross-category evidence — in review",
+          "width": 1600,
+          "fill": "#FFFFFF",
+          "stroke": "#E6EAF0",
+          "strokeWidth": 1,
+          "layout": "vertical",
+          "gap": 36,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "S1b06",
+              "name": "Apple Calendar eyebrow",
+              "fill": "$brand-primary",
+              "content": "UNIFLOW  /  GATE 4 · CROSS-CATEGORY EVIDENCE — IN REVIEW",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "700",
+              "letterSpacing": 0.8
+            },
+            {
+              "type": "text",
+              "id": "rwxvP",
+              "name": "Apple Calendar title",
+              "fill": "$text-primary",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Apple Calendar, read for row anatomy and states",
+              "fontFamily": "Inter",
+              "fontSize": 40,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "vBPVx",
+              "name": "Apple Calendar provenance",
+              "fill": "$text-secondary",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Apple Calendar on iOS, captured from its app page on Pixlpin and opened 2026-12-09: https://pixlpin.com/apps/apple-calendar. Six screens. The black footer bar and “Apple Calendar” label are Pixlpin’s capture service, not the app. Cross-category reference: it says nothing about timetabling behaviour, and is used only for row anatomy, grouping and separators, the selected and today treatment, destructive action, menu, and empty state.",
+              "lineHeight": 1.5,
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "dkamT",
+              "name": "Apple Calendar captures",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CritM",
+                  "name": "Apple Calendar row 1",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "aIndG",
+                      "name": "Apple Calendar Day view with event card",
+                      "width": 300,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 8,
+                          "id": "OfbSG",
+                          "name": "Apple Calendar Day view with event screenshot",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "assets/refs/pixlpin/apple-calendar-day-with-event-lg.png",
+                            "mode": "stretch"
+                          },
+                          "width": 300,
+                          "height": 675
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vnHTu",
+                          "name": "Apple Calendar Day view with event verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "H3Ilur",
+                              "name": "Apple Calendar Day view with event icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "check",
+                              "library": "lucide",
+                              "fill": "$status-ongoing"
+                            },
+                            {
+                              "type": "text",
+                              "id": "aMJie",
+                              "name": "Apple Calendar Day view with event label",
+                              "fill": "$status-ongoing",
+                              "content": "TAKE",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "QHbJA",
+                          "name": "Apple Calendar Day view with event caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 300,
+                          "content": "Weekday strip stays put; the selected day is a filled circle and today is red. Hour rows are hairlines, and the event is a pale tint with a narrow left rule and its time range inside.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mRfQj",
+                      "name": "Apple Calendar Event detail card",
+                      "width": 300,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 8,
+                          "id": "j8sJbQ",
+                          "name": "Apple Calendar Event detail screenshot",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "assets/refs/pixlpin/apple-calendar-event-detail-lg.png",
+                            "mode": "stretch"
+                          },
+                          "width": 300,
+                          "height": 675
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dNP5e",
+                          "name": "Apple Calendar Event detail verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "cvtUS",
+                              "name": "Apple Calendar Event detail icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "check",
+                              "library": "lucide",
+                              "fill": "$status-ongoing"
+                            },
+                            {
+                              "type": "text",
+                              "id": "eH4wa",
+                              "name": "Apple Calendar Event detail label",
+                              "fill": "$status-ongoing",
+                              "content": "TAKE",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "O107c",
+                          "name": "Apple Calendar Event detail caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 300,
+                          "content": "Title leads, date and time sit beneath. Options group into flat cards split by hairlines, and Delete Event is red text on a plain pill, not a red fill.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "c1UiPc",
+                      "name": "Apple Calendar Event sheet with alert menu card",
+                      "width": 300,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 8,
+                          "id": "jknQh",
+                          "name": "Apple Calendar Event sheet with alert menu screenshot",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "assets/refs/pixlpin/apple-calendar-event-options-lg.png",
+                            "mode": "stretch"
+                          },
+                          "width": 300,
+                          "height": 675
+                        },
+                        {
+                          "type": "frame",
+                          "id": "yqMXJ",
+                          "name": "Apple Calendar Event sheet with alert menu verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "GzEu3",
+                              "name": "Apple Calendar Event sheet with alert menu icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "minus",
+                              "library": "lucide",
+                              "fill": "$status-delayed"
+                            },
+                            {
+                              "type": "text",
+                              "id": "xN0eg",
+                              "name": "Apple Calendar Event sheet with alert menu label",
+                              "fill": "$status-delayed",
+                              "content": "PARTLY",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "MgG0N",
+                          "name": "Apple Calendar Event sheet with alert menu caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 300,
+                          "content": "The alert menu marks the current value with a checkmark and plain rows, and elevation appears only on the menu. The sheet behind it is a dense form.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "szwU0",
+                  "name": "Apple Calendar row 2",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "y91IGj",
+                      "name": "Apple Calendar Month grid and empty state card",
+                      "width": 300,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 8,
+                          "id": "dhEvJ",
+                          "name": "Apple Calendar Month grid and empty state screenshot",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "assets/refs/pixlpin/apple-calendar-list-view-lg.png",
+                            "mode": "stretch"
+                          },
+                          "width": 300,
+                          "height": 675
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lBJs1",
+                          "name": "Apple Calendar Month grid and empty state verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "F6oW2v",
+                              "name": "Apple Calendar Month grid and empty state icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "check",
+                              "library": "lucide",
+                              "fill": "$status-ongoing"
+                            },
+                            {
+                              "type": "text",
+                              "id": "rDV8v",
+                              "name": "Apple Calendar Month grid and empty state label",
+                              "fill": "$status-ongoing",
+                              "content": "TAKE",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "CI9b6",
+                          "name": "Apple Calendar Month grid and empty state caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 300,
+                          "content": "Month grid with today in red and the selected day filled black. The empty state is one quiet centred line rather than an illustration.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Fm3u3",
+                      "name": "Apple Calendar Calendar list card",
+                      "width": 300,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 8,
+                          "id": "mKtj5",
+                          "name": "Apple Calendar Calendar list screenshot",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "assets/refs/pixlpin/apple-calendar-calendars-lg.png",
+                            "mode": "stretch"
+                          },
+                          "width": 300,
+                          "height": 675
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n5Ik7",
+                          "name": "Apple Calendar Calendar list verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "b9KW7",
+                              "name": "Apple Calendar Calendar list icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "minus",
+                              "library": "lucide",
+                              "fill": "$status-delayed"
+                            },
+                            {
+                              "type": "text",
+                              "id": "lMKcU",
+                              "name": "Apple Calendar Calendar list label",
+                              "fill": "$status-delayed",
+                              "content": "PARTLY",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Les2h",
+                          "name": "Apple Calendar Calendar list caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 300,
+                          "content": "Source list with coloured checkmarks and section chevrons. Colour identifies a calendar here, which does not transfer to UniFlow subjects.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KtYbw",
+                      "name": "Apple Calendar Edit sheet card",
+                      "width": 300,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 8,
+                          "id": "UGLQ8",
+                          "name": "Apple Calendar Edit sheet screenshot",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "assets/refs/pixlpin/apple-calendar-alert-menu-lg.png",
+                            "mode": "stretch"
+                          },
+                          "width": 300,
+                          "height": 675
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eui3c",
+                          "name": "Apple Calendar Edit sheet verdict",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "yXn3q",
+                              "name": "Apple Calendar Edit sheet icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "minus",
+                              "library": "lucide",
+                              "fill": "$status-delayed"
+                            },
+                            {
+                              "type": "text",
+                              "id": "HGEbg",
+                              "name": "Apple Calendar Edit sheet label",
+                              "fill": "$status-delayed",
+                              "content": "PARTLY",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Bp4DA",
+                          "name": "Apple Calendar Edit sheet caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 300,
+                          "content": "Event and Reminder as a segmented control, fields as white pills on a pale surface, grouped under labelled sections. Close and confirm are icons, which our touch targets do not allow.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
