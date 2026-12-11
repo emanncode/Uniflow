@@ -10231,9 +10231,9 @@
             {
               "type": "frame",
               "id": "kicFn",
-              "x": 4300,
-              "y": 3250,
-              "name": "07 · Components — status chip (in review)",
+              "x": 5900,
+              "y": 200,
+              "name": "Superseded 2026-12-11 · chip board v1",
               "width": 1500,
               "height": 1000,
               "fill": "#FFFFFF",
@@ -11209,9 +11209,9 @@
             {
               "type": "frame",
               "id": "mq1IP",
-              "x": 4300,
-              "y": 4300,
-              "name": "08 · Components — button set (in review)",
+              "x": 5900,
+              "y": 1200,
+              "name": "Superseded 2026-12-11 · button board v1",
               "width": 1500,
               "height": 1120,
               "fill": "#FFFFFF",
@@ -12520,6 +12520,3443 @@
                   "textGrowth": "fixed-width",
                   "width": 1400,
                   "content": "In review on the reference canvas. On approval this set enters uniflow-components.pen and the sign-in, activation, selection and confirmation screens are assembled from it.",
+                  "fontFamily": "Inter",
+                  "fontSize": 12
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "nsaJT",
+              "x": 5900,
+              "y": 130,
+              "name": "Superseded note",
+              "fill": "#667085",
+              "textGrowth": "fixed-width",
+              "width": 900,
+              "content": "Superseded 2026-12-11 · first chip and button boards. Rebuilt the same day because they were not reviewable: hand-positioned text, mismatched panel heights, and a debug-style contrast table. Kept for provenance, not for use.",
+              "fontFamily": "Inter",
+              "fontSize": 14
+            },
+            {
+              "type": "frame",
+              "id": "ifyHd",
+              "x": 4300,
+              "y": 4300,
+              "name": "08 · Components — button set (in review)",
+              "width": 1480,
+              "fill": "#FFFFFF",
+              "cornerRadius": 20,
+              "stroke": "#DDE2EA",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 44,
+              "padding": 56,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eKbhX",
+                  "name": "Button header",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "cjIpm",
+                      "name": "Button eyebrow",
+                      "fill": "#315DEB",
+                      "content": "COMPONENT 08 · ACTIONS",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AxP8S",
+                      "name": "Button title",
+                      "fill": "#182230",
+                      "content": "Button set",
+                      "fontFamily": "Inter",
+                      "fontSize": 34,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kWVkI",
+                      "name": "Button lede",
+                      "fill": "#475467",
+                      "textGrowth": "fixed-width",
+                      "width": 720,
+                      "content": "Primary, secondary and destructive actions, with the press, disabled and loading states the pilot screens actually reach.",
+                      "fontFamily": "Inter",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "text",
+                      "id": "KQHsT",
+                      "name": "Button meta",
+                      "fill": "#667085",
+                      "content": "Decided 2026-12-11 · Apple HIG Buttons, Material 3 Buttons, Jira, GitHub Docs · every pair computed with WCAG",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qXR2l",
+                  "name": "Button modes",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "WX6J2",
+                      "name": "Panel light",
+                      "width": "fill_container",
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 16,
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "hJbPl",
+                          "name": "Panel light head",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Envpz",
+                              "name": "Panel light title",
+                              "fill": "#182230",
+                              "content": "Light",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "hknDL",
+                              "name": "Panel light sub",
+                              "fill": "#667085",
+                              "content": "Card surface #FFFFFF",
+                              "fontFamily": "Inter",
+                              "fontSize": 12
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Jumpy",
+                          "name": "Specimen Primary",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "enY2q",
+                              "name": "Specimen label Primary",
+                              "fill": "#667085",
+                              "content": "Primary",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "SANVa",
+                              "name": "Button Primary",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#315DEB",
+                              "cornerRadius": 12,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "tX0gk",
+                                  "name": "Button Primary label",
+                                  "fill": "#FFFFFF",
+                                  "content": "Sign in",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "k5Jdz",
+                          "name": "Specimen Pressed",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZbYip",
+                              "name": "Specimen label Pressed",
+                              "fill": "#667085",
+                              "content": "Pressed",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "nYKIB",
+                              "name": "Button Pressed",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#2749BC",
+                              "cornerRadius": 12,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "OtlcX",
+                                  "name": "Button Pressed label",
+                                  "fill": "#FFFFFF",
+                                  "content": "Sign in",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "w85GD",
+                          "name": "Specimen Secondary",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vo6af",
+                              "name": "Specimen label Secondary",
+                              "fill": "#667085",
+                              "content": "Secondary",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "a4TO5",
+                              "name": "Button Secondary",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 12,
+                              "stroke": "#7D8798",
+                              "strokeWidth": 1,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "iz8rz",
+                                  "name": "Button Secondary label",
+                                  "fill": "#111827",
+                                  "content": "Use another account",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "au2qL",
+                          "name": "Specimen Text button",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "o0EbE",
+                              "name": "Specimen label Text button",
+                              "fill": "#667085",
+                              "content": "Text button",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "nq74d",
+                              "name": "Button Text button",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#00000000",
+                              "cornerRadius": 12,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "RK9Ia",
+                                  "name": "Button Text button label",
+                                  "fill": "#B42318",
+                                  "content": "Remove course",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "f7JsO",
+                          "name": "Specimen Destructive",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Xjyzr",
+                              "name": "Specimen label Destructive",
+                              "fill": "#667085",
+                              "content": "Destructive",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "EVK2v",
+                              "name": "Button Destructive",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#B42318",
+                              "cornerRadius": 12,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "he7u5",
+                                  "name": "Button Destructive label",
+                                  "fill": "#FFFFFF",
+                                  "content": "Delete",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "NgoqC",
+                          "name": "Specimen Disabled",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "OxEVE",
+                              "name": "Specimen label Disabled",
+                              "fill": "#667085",
+                              "content": "Disabled",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "oyjjv",
+                              "name": "Button Disabled",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#E6EAF0",
+                              "cornerRadius": 12,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "xkaTn",
+                                  "name": "Button Disabled label",
+                                  "fill": "#5B6472",
+                                  "content": "Continue",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tRazE",
+                          "name": "Specimen Loading",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vHyl0",
+                              "name": "Specimen label Loading",
+                              "fill": "#667085",
+                              "content": "Loading",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ZJmVv",
+                              "name": "Button Loading",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#315DEB",
+                              "cornerRadius": 12,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "NWXkv",
+                                  "name": "Button Loading label",
+                                  "fill": "#FFFFFF",
+                                  "content": "Signing in…",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sKC2W",
+                          "name": "Specimen Small inline",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "donPd",
+                              "name": "Specimen label Small inline",
+                              "fill": "#667085",
+                              "content": "Small inline",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Jegdu",
+                              "name": "Small row Small inline",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "f9ozdt",
+                                  "name": "Small outlined",
+                                  "height": 32,
+                                  "fill": "#00000000",
+                                  "cornerRadius": 8,
+                                  "stroke": "#7D8798",
+                                  "strokeWidth": 1,
+                                  "padding": [
+                                    0,
+                                    16
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "C9onG",
+                                      "name": "Small outlined label",
+                                      "fill": "#111827",
+                                      "content": "Change",
+                                      "textAlign": "center",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 15,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Rp49T",
+                                  "name": "Small text",
+                                  "height": 32,
+                                  "fill": "#00000000",
+                                  "cornerRadius": 8,
+                                  "padding": [
+                                    0,
+                                    8
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "ate2O",
+                                      "name": "Small text label",
+                                      "fill": "#B42318",
+                                      "content": "Remove",
+                                      "textAlign": "center",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 15,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IGpP8",
+                      "name": "Panel dark",
+                      "width": "fill_container",
+                      "fill": "#1C1C1E",
+                      "cornerRadius": 16,
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ywlws",
+                          "name": "Panel dark head",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Z4ldIA",
+                              "name": "Panel dark title",
+                              "fill": "#F2F4F7",
+                              "content": "Dark",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "mjLqz",
+                              "name": "Panel dark sub",
+                              "fill": "#A6ADBB",
+                              "content": "Card surface #1C1C1E",
+                              "fontFamily": "Inter",
+                              "fontSize": 12
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "L9Haa",
+                          "name": "Specimen Primary",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "k1Ein",
+                              "name": "Specimen label Primary",
+                              "fill": "#A6ADBB",
+                              "content": "Primary",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "x5Hme",
+                              "name": "Button Primary",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#9CB2FF",
+                              "cornerRadius": 12,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Pzyz0",
+                                  "name": "Button Primary label",
+                                  "fill": "#111827",
+                                  "content": "Sign in",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XwwuW",
+                          "name": "Specimen Pressed",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KKob7",
+                              "name": "Specimen label Pressed",
+                              "fill": "#A6ADBB",
+                              "content": "Pressed",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Np84Y",
+                              "name": "Button Pressed",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#8AA3F0",
+                              "cornerRadius": 12,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "WuNlY",
+                                  "name": "Button Pressed label",
+                                  "fill": "#111827",
+                                  "content": "Sign in",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cWrhM",
+                          "name": "Specimen Secondary",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Z066r",
+                              "name": "Specimen label Secondary",
+                              "fill": "#A6ADBB",
+                              "content": "Secondary",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Nm8ZG",
+                              "name": "Button Secondary",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#00000000",
+                              "cornerRadius": 12,
+                              "stroke": "#6B7A90",
+                              "strokeWidth": 1,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "yXiEr",
+                                  "name": "Button Secondary label",
+                                  "fill": "#F2F4F7",
+                                  "content": "Use another account",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "JOCVu",
+                          "name": "Specimen Text button",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "fnBpQ",
+                              "name": "Specimen label Text button",
+                              "fill": "#A6ADBB",
+                              "content": "Text button",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "R5AJl",
+                              "name": "Button Text button",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#00000000",
+                              "cornerRadius": 12,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "FrKZs",
+                                  "name": "Button Text button label",
+                                  "fill": "#FF9A90",
+                                  "content": "Remove course",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qKHYW",
+                          "name": "Specimen Destructive",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "WhWP2",
+                              "name": "Specimen label Destructive",
+                              "fill": "#A6ADBB",
+                              "content": "Destructive",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "bxAKf",
+                              "name": "Button Destructive",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#FF9A90",
+                              "cornerRadius": 12,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "B2ynE",
+                                  "name": "Button Destructive label",
+                                  "fill": "#111827",
+                                  "content": "Delete",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oasyS",
+                          "name": "Specimen Disabled",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nK3Jr",
+                              "name": "Specimen label Disabled",
+                              "fill": "#A6ADBB",
+                              "content": "Disabled",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "nbc6B",
+                              "name": "Button Disabled",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#33363B",
+                              "cornerRadius": 12,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "HEXeN",
+                                  "name": "Button Disabled label",
+                                  "fill": "#A6ADBB",
+                                  "content": "Continue",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "p0u3v",
+                          "name": "Specimen Loading",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RnL03",
+                              "name": "Specimen label Loading",
+                              "fill": "#A6ADBB",
+                              "content": "Loading",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "coSoz",
+                              "name": "Button Loading",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#9CB2FF",
+                              "cornerRadius": 12,
+                              "padding": [
+                                0,
+                                24
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "PUQiG",
+                                  "name": "Button Loading label",
+                                  "fill": "#111827",
+                                  "content": "Signing in…",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LITL1",
+                          "name": "Specimen Small inline",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "X1a2n",
+                              "name": "Specimen label Small inline",
+                              "fill": "#A6ADBB",
+                              "content": "Small inline",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "auWlW",
+                              "name": "Small row Small inline",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "whngN",
+                                  "name": "Small outlined",
+                                  "height": 32,
+                                  "fill": "#00000000",
+                                  "cornerRadius": 8,
+                                  "stroke": "#6B7A90",
+                                  "strokeWidth": 1,
+                                  "padding": [
+                                    0,
+                                    16
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "chDHT",
+                                      "name": "Small outlined label",
+                                      "fill": "#F2F4F7",
+                                      "content": "Change",
+                                      "textAlign": "center",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 15,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "EBxnO",
+                                  "name": "Small text",
+                                  "height": 32,
+                                  "fill": "#00000000",
+                                  "cornerRadius": 8,
+                                  "padding": [
+                                    0,
+                                    8
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "ihNGJ",
+                                      "name": "Small text label",
+                                      "fill": "#FF9A90",
+                                      "content": "Remove",
+                                      "textAlign": "center",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 15,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "U7P9sQ",
+                  "name": "Specification",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "EcQSw",
+                      "name": "Specification heading",
+                      "fill": "#182230",
+                      "content": "Specification",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "q2T2w",
+                      "name": "Spec columns",
+                      "width": "fill_container",
+                      "gap": 48,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "JiGrh",
+                          "name": "Spec left",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "VrNFI",
+                              "name": "Row Size",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "DH83N",
+                                  "name": "Key Size",
+                                  "fill": "#182230",
+                                  "content": "Size",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "slXSK",
+                                  "name": "Value Size",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Large 48 pt, small 32 pt",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "hB4Lt",
+                              "name": "Row Radius",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "aSMPf",
+                                  "name": "Key Radius",
+                                  "fill": "#182230",
+                                  "content": "Radius",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "sZPGy",
+                                  "name": "Value Radius",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "12 large, 8 small",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "iQ3hf",
+                              "name": "Row Padding",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "D5MvBy",
+                                  "name": "Key Padding",
+                                  "fill": "#182230",
+                                  "content": "Padding",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "bb4hm",
+                                  "name": "Value Padding",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "24 pt horizontal, both sizes",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "P3VqS",
+                              "name": "Row Label",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ZIn2V",
+                                  "name": "Key Label",
+                                  "fill": "#182230",
+                                  "content": "Label",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "L9xP6",
+                                  "name": "Value Label",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Headline 17 / 22 semibold, small Subhead 15 / 20",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "YsBba",
+                              "name": "Row Hit region",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "f80aU",
+                                  "name": "Key Hit region",
+                                  "fill": "#182230",
+                                  "content": "Hit region",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "AB2Ei",
+                                  "name": "Value Hit region",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "44 pt iOS, 48 dp Android",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "m6Y6B",
+                          "name": "Spec right",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "jGyre",
+                              "name": "Row Pressed",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "AASKi",
+                                  "name": "Key Pressed",
+                                  "fill": "#182230",
+                                  "content": "Pressed",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "CKGbo",
+                                  "name": "Value Pressed",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "The fill darkens; no shadow, no size change",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "T7xwxW",
+                              "name": "Row Disabled",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Sct7g",
+                                  "name": "Key Disabled",
+                                  "fill": "#182230",
+                                  "content": "Disabled",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "oB8ak",
+                                  "name": "Value Disabled",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Fill #E6EAF0, label 4.95:1 — legible, not 38% opacity",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "VQGOo",
+                              "name": "Row Loading",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "C9aSbk",
+                                  "name": "Key Loading",
+                                  "fill": "#182230",
+                                  "content": "Loading",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "kkPlx",
+                                  "name": "Value Loading",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Label kept, control disabled, no double submit",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "lbmta",
+                              "name": "Row Emphasis",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "qqe7f",
+                                  "name": "Key Emphasis",
+                                  "fill": "#182230",
+                                  "content": "Emphasis",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Z3PlB",
+                                  "name": "Value Emphasis",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "One primary per view",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "dvJuT",
+                              "name": "Row Capsule",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "g1xpFy",
+                                  "name": "Key Capsule",
+                                  "fill": "#182230",
+                                  "content": "Capsule",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "q70KMB",
+                                  "name": "Value Capsule",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Rejected for buttons — chips own it",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kOCYN",
+                  "name": "Rules",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sbd3E",
+                      "name": "Rules heading",
+                      "fill": "#182230",
+                      "content": "Rules",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qKtCl",
+                      "name": "Row One primary per view",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "P4ZHtt",
+                          "name": "Key One primary per view",
+                          "fill": "#182230",
+                          "content": "One primary per view",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Vw9FY",
+                          "name": "Value One primary per view",
+                          "fill": "#475467",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "A second filled action on the same screen splits the action and the eye.",
+                          "fontFamily": "Inter",
+                          "fontSize": 13
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "s0cVa4",
+                      "name": "Row Destructive lives in a sheet",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Pgxhq",
+                          "name": "Key Destructive lives in a sheet",
+                          "fill": "#182230",
+                          "content": "Destructive lives in a sheet",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "t9D2X",
+                          "name": "Value Destructive lives in a sheet",
+                          "fill": "#475467",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Never a filled red button parked beside the primary.",
+                          "fontFamily": "Inter",
+                          "fontSize": 13
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "N6Y18",
+                      "name": "Row Text buttons still get a region",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DSUSl",
+                          "name": "Key Text buttons still get a region",
+                          "fill": "#182230",
+                          "content": "Text buttons still get a region",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "jzAjS",
+                          "name": "Value Text buttons still get a region",
+                          "fill": "#475467",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "44 pt iOS, 48 dp Android, even with no visible box.",
+                          "fontFamily": "Inter",
+                          "fontSize": 13
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HXT2e",
+                      "name": "Row Width follows the context",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "z01Nn",
+                          "name": "Key Width follows the context",
+                          "fill": "#182230",
+                          "content": "Width follows the context",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gqg0e",
+                          "name": "Value Width follows the context",
+                          "fill": "#475467",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Full-width in forms, sheets and empty states; content-width inline.",
+                          "fontFamily": "Inter",
+                          "fontSize": 13
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IM9cR",
+                  "name": "Not used",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wshIV",
+                      "name": "Not used heading",
+                      "fill": "#182230",
+                      "content": "Not used",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GMo2l",
+                      "name": "Not used rows",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "PK7zQ",
+                          "name": "Row Capsule buttons",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "LGrTg",
+                              "name": "Key Capsule buttons",
+                              "fill": "#B42318",
+                              "content": "Capsule buttons",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "VAmXy",
+                              "name": "Value Capsule buttons",
+                              "fill": "#475467",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "A 32 pt outlined small button at radius 999 would be indistinguishable from a 32 pt chip.",
+                              "fontFamily": "Inter",
+                              "fontSize": 13
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Sudzv",
+                          "name": "Row Pressed elevation",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tXNF7",
+                              "name": "Key Pressed elevation",
+                              "fill": "#B42318",
+                              "content": "Pressed elevation",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "oDLzG",
+                              "name": "Value Pressed elevation",
+                              "fill": "#475467",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Sheets carry the only elevation in this system.",
+                              "fontFamily": "Inter",
+                              "fontSize": 13
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "x9KqW3",
+                          "name": "Row Tonal secondary",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "IxMmP",
+                              "name": "Key Tonal secondary",
+                              "fill": "#B42318",
+                              "content": "Tonal secondary",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "b5asC7",
+                              "name": "Value Tonal secondary",
+                              "fill": "#475467",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "A second fill competes with the primary for the same attention.",
+                              "fontFamily": "Inter",
+                              "fontSize": 13
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Phakf",
+                  "name": "Button contrast",
+                  "width": "fill_container",
+                  "fill": "#F8FAFC",
+                  "cornerRadius": 16,
+                  "stroke": "#E6EAF0",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OR936",
+                      "name": "Contrast heading",
+                      "fill": "#182230",
+                      "content": "Contrast, measured",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PlqB0",
+                      "name": "Contrast note",
+                      "fill": "#667085",
+                      "content": "WCAG relative luminance. Small text needs 4.5:1; a control boundary needs 3:1.",
+                      "fontFamily": "Inter",
+                      "fontSize": 12
+                    },
+                    {
+                      "type": "frame",
+                      "id": "heQPA",
+                      "name": "Contrast grid",
+                      "width": "fill_container",
+                      "gap": 56,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "VA0ha",
+                          "name": "Contrast column A",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Hq1An",
+                              "name": "Pair row 0",
+                              "width": "fill_container",
+                              "gap": 14,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "m5Q9bq",
+                                  "name": "Pair name 0",
+                                  "fill": "#475467",
+                                  "content": "#FFFFFF on #315DEB",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XH3lg",
+                                  "name": "Pair ratio 0",
+                                  "fill": "#182230",
+                                  "content": "5.39",
+                                  "textAlign": "right",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "zb055",
+                                  "name": "Pair use 0",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Primary label",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "DJf2s",
+                              "name": "Pair row 1",
+                              "width": "fill_container",
+                              "gap": 14,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "a7gPag",
+                                  "name": "Pair name 1",
+                                  "fill": "#475467",
+                                  "content": "#FFFFFF on #2749BC",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "O820fM",
+                                  "name": "Pair ratio 1",
+                                  "fill": "#182230",
+                                  "content": "7.59",
+                                  "textAlign": "right",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "fogIM",
+                                  "name": "Pair use 1",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Pressed primary",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "IWA2H",
+                              "name": "Pair row 2",
+                              "width": "fill_container",
+                              "gap": 14,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "tIikR",
+                                  "name": "Pair name 2",
+                                  "fill": "#475467",
+                                  "content": "#FFFFFF on #B42318",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "JEflM",
+                                  "name": "Pair ratio 2",
+                                  "fill": "#182230",
+                                  "content": "6.57",
+                                  "textAlign": "right",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "yg2at",
+                                  "name": "Pair use 2",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Destructive",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "gEt44",
+                              "name": "Pair row 3",
+                              "width": "fill_container",
+                              "gap": 14,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "hY5fo",
+                                  "name": "Pair name 3",
+                                  "fill": "#475467",
+                                  "content": "#111827 on #9CB2FF",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "MjXsE",
+                                  "name": "Pair ratio 3",
+                                  "fill": "#182230",
+                                  "content": "8.64",
+                                  "textAlign": "right",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "MRaWw",
+                                  "name": "Pair use 3",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Dark primary",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Xj9d2",
+                          "name": "Contrast column B",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "GbWoG",
+                              "name": "Pair row 4",
+                              "width": "fill_container",
+                              "gap": 14,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "UfKtQ",
+                                  "name": "Pair name 4",
+                                  "fill": "#475467",
+                                  "content": "#111827 on #8AA3F0",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "yUEtJ",
+                                  "name": "Pair ratio 4",
+                                  "fill": "#182230",
+                                  "content": "7.25",
+                                  "textAlign": "right",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "cmHVZ",
+                                  "name": "Pair use 4",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Dark pressed",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ffbsM",
+                              "name": "Pair row 5",
+                              "width": "fill_container",
+                              "gap": 14,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "M0k6x",
+                                  "name": "Pair name 5",
+                                  "fill": "#475467",
+                                  "content": "#5B6472 on #E6EAF0",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "G19KTr",
+                                  "name": "Pair ratio 5",
+                                  "fill": "#182230",
+                                  "content": "4.95",
+                                  "textAlign": "right",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "dz0dL",
+                                  "name": "Pair use 5",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Disabled light",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "EWUGf",
+                              "name": "Pair row 6",
+                              "width": "fill_container",
+                              "gap": 14,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "cbvj5",
+                                  "name": "Pair name 6",
+                                  "fill": "#475467",
+                                  "content": "#A6ADBB on #33363B",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "VitZf",
+                                  "name": "Pair ratio 6",
+                                  "fill": "#182230",
+                                  "content": "5.38",
+                                  "textAlign": "right",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "y6q7Pm",
+                                  "name": "Pair use 6",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Disabled dark",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "WK6Fw",
+                              "name": "Pair row 7",
+                              "width": "fill_container",
+                              "gap": 14,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Ruyct",
+                                  "name": "Pair name 7",
+                                  "fill": "#475467",
+                                  "content": "#7D8798 on #FFFFFF",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "mtOmA",
+                                  "name": "Pair ratio 7",
+                                  "fill": "#182230",
+                                  "content": "3.63",
+                                  "textAlign": "right",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "xQBpQ",
+                                  "name": "Pair use 7",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Secondary border",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "z8yFyt",
+                  "name": "Button footer",
+                  "fill": "#667085",
+                  "content": "In review on the reference canvas. Nothing enters uniflow-components.pen until the owner approves it.",
+                  "fontFamily": "Inter",
+                  "fontSize": 12
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zr2Xb",
+              "x": 4300,
+              "y": 3250,
+              "name": "07 · Components — status chip (in review)",
+              "width": 1480,
+              "fill": "#FFFFFF",
+              "cornerRadius": 20,
+              "stroke": "#DDE2EA",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 44,
+              "padding": 56,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "m1cGVB",
+                  "name": "Chip header",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FDJNy",
+                      "name": "Chip eyebrow",
+                      "fill": "#315DEB",
+                      "content": "COMPONENT 07 · STATE",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "l0sGRv",
+                      "name": "Chip title",
+                      "fill": "#182230",
+                      "content": "Status chip",
+                      "fontFamily": "Inter",
+                      "fontSize": 34,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RpEcC",
+                      "name": "Chip lede",
+                      "fill": "#475467",
+                      "textGrowth": "fixed-width",
+                      "width": 700,
+                      "content": "The compact state label at the end of a row or under a title. Every chip carries a word; colour only reinforces it.",
+                      "fontFamily": "Inter",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "text",
+                      "id": "JUKtd",
+                      "name": "Chip meta",
+                      "fill": "#667085",
+                      "content": "Decided 2026-12-11 · Material 3 Chips, Jira, GitHub Docs · ratios measured on each surface",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yNhVD",
+                  "name": "Chip modes",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "CX4nK",
+                      "name": "Chip panel light",
+                      "width": "fill_container",
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 16,
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "rsRIo",
+                          "name": "Chip panel light head",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "fzBwZ",
+                              "name": "Chip panel light title",
+                              "fill": "#182230",
+                              "content": "Light",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jKTU1",
+                              "name": "Chip panel light sub",
+                              "fill": "#667085",
+                              "content": "Card surface #FFFFFF",
+                              "fontFamily": "Inter",
+                              "fontSize": 12
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "t9AhhM",
+                          "name": "Chip panel light grid",
+                          "width": "fill_container",
+                          "gap": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "TuOKY",
+                              "name": "Chip panel light col 0",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "RnVdK",
+                                  "name": "Row Neutral 0",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "mtKGX",
+                                      "name": "Role Neutral 0",
+                                      "fill": "#667085",
+                                      "content": "Neutral",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "CqjrK",
+                                      "name": "Chip Neutral 0",
+                                      "height": 32,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "stroke": "#5B6472",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        0,
+                                        12
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "CrPal",
+                                          "name": "Chip text Neutral 0",
+                                          "fill": "#5B6472",
+                                          "content": "Draft",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "n9Wu6y",
+                                      "name": "Ratio Neutral 0",
+                                      "fill": "#667085",
+                                      "content": "5.98:1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "W8esD",
+                                  "name": "Row Accent 0",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "ru5Ln",
+                                      "name": "Role Accent 0",
+                                      "fill": "#667085",
+                                      "content": "Accent",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "n5tqh",
+                                      "name": "Chip Accent 0",
+                                      "height": 32,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "stroke": "#315DEB",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        0,
+                                        12
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "pMfEf",
+                                          "name": "Chip text Accent 0",
+                                          "fill": "#315DEB",
+                                          "content": "Now",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "LNiPE",
+                                      "name": "Ratio Accent 0",
+                                      "fill": "#667085",
+                                      "content": "5.39:1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "qwWzH",
+                                  "name": "Row Success 0",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "wTSyG",
+                                      "name": "Role Success 0",
+                                      "fill": "#667085",
+                                      "content": "Success",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "w8cFjG",
+                                      "name": "Chip Success 0",
+                                      "height": 32,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "stroke": "#17702F",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        0,
+                                        12
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "ZKwFI",
+                                          "name": "Chip text Success 0",
+                                          "fill": "#17702F",
+                                          "content": "Submitted",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "rqOI0",
+                                      "name": "Ratio Success 0",
+                                      "fill": "#667085",
+                                      "content": "6.19:1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "SsvoK",
+                              "name": "Chip panel light col 1",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "c4cAP",
+                                  "name": "Row Warning 1",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "wcB7Q",
+                                      "name": "Role Warning 1",
+                                      "fill": "#667085",
+                                      "content": "Warning",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "vvtq6",
+                                      "name": "Chip Warning 1",
+                                      "height": 32,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "stroke": "#8A5A00",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        0,
+                                        12
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "Kw23z",
+                                          "name": "Chip text Warning 1",
+                                          "fill": "#8A5A00",
+                                          "content": "Due in 3 days",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "WLnPL",
+                                      "name": "Ratio Warning 1",
+                                      "fill": "#667085",
+                                      "content": "5.93:1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "tI90i",
+                                  "name": "Row Danger 1",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "iuECF",
+                                      "name": "Role Danger 1",
+                                      "fill": "#667085",
+                                      "content": "Danger",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "B8f1a1",
+                                      "name": "Chip Danger 1",
+                                      "height": 32,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "stroke": "#B42318",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        0,
+                                        12
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "IMeQQ",
+                                          "name": "Chip text Danger 1",
+                                          "fill": "#B42318",
+                                          "content": "Missing",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "GJ6my",
+                                      "name": "Ratio Danger 1",
+                                      "fill": "#667085",
+                                      "content": "6.57:1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Wgx0Z",
+                                  "name": "Row Cancelled 1",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Ve8XM",
+                                      "name": "Role Cancelled 1",
+                                      "fill": "#667085",
+                                      "content": "Cancelled",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "JDSEZ",
+                                      "name": "Chip Cancelled 1",
+                                      "height": 32,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "stroke": "#5B6472",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        0,
+                                        12
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "ha2AQ",
+                                          "name": "Chip text Cancelled 1",
+                                          "fill": "#5B6472",
+                                          "content": "Cancelled",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "XccTy",
+                                      "name": "Ratio Cancelled 1",
+                                      "fill": "#667085",
+                                      "content": "5.98:1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SwYIX",
+                      "name": "Chip panel dark",
+                      "width": "fill_container",
+                      "fill": "#1C1C1E",
+                      "cornerRadius": 16,
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "B73My",
+                          "name": "Chip panel dark head",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "a1YGR",
+                              "name": "Chip panel dark title",
+                              "fill": "#F2F4F7",
+                              "content": "Dark",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "F2rw3",
+                              "name": "Chip panel dark sub",
+                              "fill": "#A6ADBB",
+                              "content": "Card surface #1C1C1E",
+                              "fontFamily": "Inter",
+                              "fontSize": 12
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "L28UO",
+                          "name": "Chip panel dark grid",
+                          "width": "fill_container",
+                          "gap": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Sezog",
+                              "name": "Chip panel dark col 0",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "h0Ea6j",
+                                  "name": "Row Neutral 0",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "nYwn0",
+                                      "name": "Role Neutral 0",
+                                      "fill": "#A6ADBB",
+                                      "content": "Neutral",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "l1dlki",
+                                      "name": "Chip Neutral 0",
+                                      "height": 32,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "stroke": "#A6ADBB",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        0,
+                                        12
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "Ok2Wt",
+                                          "name": "Chip text Neutral 0",
+                                          "fill": "#A6ADBB",
+                                          "content": "Draft",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "T8KO3t",
+                                      "name": "Ratio Neutral 0",
+                                      "fill": "#A6ADBB",
+                                      "content": "7.55:1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "OTSsb",
+                                  "name": "Row Accent 0",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "o8Svey",
+                                      "name": "Role Accent 0",
+                                      "fill": "#A6ADBB",
+                                      "content": "Accent",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "IW6Dz",
+                                      "name": "Chip Accent 0",
+                                      "height": 32,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "stroke": "#9CB2FF",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        0,
+                                        12
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "ujw4U",
+                                          "name": "Chip text Accent 0",
+                                          "fill": "#9CB2FF",
+                                          "content": "Now",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Bw2VV",
+                                      "name": "Ratio Accent 0",
+                                      "fill": "#A6ADBB",
+                                      "content": "8.29:1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "I9stbo",
+                                  "name": "Row Success 0",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "xRs8k",
+                                      "name": "Role Success 0",
+                                      "fill": "#A6ADBB",
+                                      "content": "Success",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "TlCRp",
+                                      "name": "Chip Success 0",
+                                      "height": 32,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "stroke": "#6FD48A",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        0,
+                                        12
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "PzfFz",
+                                          "name": "Chip text Success 0",
+                                          "fill": "#6FD48A",
+                                          "content": "Submitted",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Iz82d",
+                                      "name": "Ratio Success 0",
+                                      "fill": "#A6ADBB",
+                                      "content": "9.29:1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "LV2IL",
+                              "name": "Chip panel dark col 1",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "N6X1pW",
+                                  "name": "Row Warning 1",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "nXg3s",
+                                      "name": "Role Warning 1",
+                                      "fill": "#A6ADBB",
+                                      "content": "Warning",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "ZHRdu",
+                                      "name": "Chip Warning 1",
+                                      "height": 32,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "stroke": "#F5C87A",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        0,
+                                        12
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "hezDg",
+                                          "name": "Chip text Warning 1",
+                                          "fill": "#F5C87A",
+                                          "content": "Due in 3 days",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Ul3s7",
+                                      "name": "Ratio Warning 1",
+                                      "fill": "#A6ADBB",
+                                      "content": "10.88:1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "D0ZaMD",
+                                  "name": "Row Danger 1",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "qin3M",
+                                      "name": "Role Danger 1",
+                                      "fill": "#A6ADBB",
+                                      "content": "Danger",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "TasW8",
+                                      "name": "Chip Danger 1",
+                                      "height": 32,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "stroke": "#FF9A90",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        0,
+                                        12
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "AbdLe",
+                                          "name": "Chip text Danger 1",
+                                          "fill": "#FF9A90",
+                                          "content": "Missing",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "vu36h",
+                                      "name": "Ratio Danger 1",
+                                      "fill": "#A6ADBB",
+                                      "content": "8.33:1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "K750v",
+                                  "name": "Row Cancelled 1",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "e1oqDF",
+                                      "name": "Role Cancelled 1",
+                                      "fill": "#A6ADBB",
+                                      "content": "Cancelled",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "FRJO5",
+                                      "name": "Chip Cancelled 1",
+                                      "height": 32,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "stroke": "#A6ADBB",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        0,
+                                        12
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "jsO2j",
+                                          "name": "Chip text Cancelled 1",
+                                          "fill": "#A6ADBB",
+                                          "content": "Cancelled",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "vbczQ",
+                                      "name": "Ratio Cancelled 1",
+                                      "fill": "#A6ADBB",
+                                      "content": "7.55:1",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lG798",
+                  "name": "Chip note",
+                  "width": "fill_container",
+                  "fill": "#F8FAFC",
+                  "cornerRadius": 12,
+                  "stroke": "#E6EAF0",
+                  "strokeWidth": 1,
+                  "gap": 12,
+                  "padding": [
+                    14,
+                    18
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ytav9",
+                      "name": "Chip note label",
+                      "fill": "#8A5A00",
+                      "content": "Token change",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DKEbB",
+                      "name": "Chip note text",
+                      "fill": "#475467",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Light success moved from #1B7F3B to #17702F: the old value measured 4.37:1 on the Now tint, under the 4.5:1 floor. It now measures 5.33:1 there and 6.19:1 on a white card.",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "W6NV5o",
+                  "name": "Specification",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "v1Bi9B",
+                      "name": "Specification heading",
+                      "fill": "#182230",
+                      "content": "Specification",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nVpf6",
+                      "name": "Chip spec columns",
+                      "width": "fill_container",
+                      "gap": 48,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Tmkwk",
+                          "name": "Chip spec left",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "m5bGU",
+                              "name": "Row Height",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "J1z6K",
+                                  "name": "Key Height",
+                                  "fill": "#182230",
+                                  "content": "Height",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "uvs0H",
+                                  "name": "Value Height",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "32 pt, matches the Material 3 chip container",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "lyrI7",
+                              "name": "Row Radius",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "V8tqST",
+                                  "name": "Key Radius",
+                                  "fill": "#182230",
+                                  "content": "Radius",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Dhaql",
+                                  "name": "Value Radius",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "999 — the approved pill, not the M3 8 / 12 dp",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "QLVSI",
+                              "name": "Row Border",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ilAaY",
+                                  "name": "Key Border",
+                                  "fill": "#182230",
+                                  "content": "Border",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "oFHJv",
+                                  "name": "Value Border",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "1 pt in the semantic ink, no fill",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "n864jf",
+                              "name": "Row Label",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Dov0z",
+                                  "name": "Key Label",
+                                  "fill": "#182230",
+                                  "content": "Label",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Y1edbM",
+                                  "name": "Value Label",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Caption 1 12 / 16 semibold, one line",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "XtDqf",
+                              "name": "Row Padding",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "oRxJF",
+                                  "name": "Key Padding",
+                                  "fill": "#182230",
+                                  "content": "Padding",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "m1XN5",
+                                  "name": "Value Padding",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "12 pt horizontal, 8 pt vertical",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "BiN2P",
+                          "name": "Chip spec right",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "FGIXQ",
+                              "name": "Row Colour",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "wS7tc",
+                                  "name": "Key Colour",
+                                  "fill": "#182230",
+                                  "content": "Colour",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "K2KTN",
+                                  "name": "Value Colour",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Never the only channel: the word always carries the state",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "L7GYj",
+                              "name": "Row Icon",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Yabb2",
+                                  "name": "Key Icon",
+                                  "fill": "#182230",
+                                  "content": "Icon",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "DpEaL",
+                                  "name": "Value Icon",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Optional 16 pt slot, 8 pt gap, Font Awesome Free Classic Solid",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "x8fP4E",
+                              "name": "Row Tap region",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "OR2H5",
+                                  "name": "Key Tap region",
+                                  "fill": "#182230",
+                                  "content": "Tap region",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "N8Hop",
+                                  "name": "Value Tap region",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "None while informational; 44 / 48 if a chip gains an action",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Rx8Tx",
+                              "name": "Row Filter chips",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Rg3qb",
+                                  "name": "Key Filter chips",
+                                  "fill": "#182230",
+                                  "content": "Filter chips",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "qT1sC",
+                                  "name": "Value Filter chips",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "A separate component with its own states, not decided",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "P5cdh",
+                              "name": "Row Long labels",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "YvWUT",
+                                  "name": "Key Long labels",
+                                  "fill": "#182230",
+                                  "content": "Long labels",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "QoeF9",
+                                  "name": "Value Long labels",
+                                  "fill": "#475467",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Clamp to one line; the icon drops before the text does",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kZjfX",
+                  "name": "Not used",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "N9WpG",
+                      "name": "Not used heading",
+                      "fill": "#182230",
+                      "content": "Not used",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cNWqQ",
+                      "name": "Chip not used rows",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "DysGj",
+                          "name": "Row Filled tonal chips",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "O6Uaz",
+                              "name": "Key Filled tonal chips",
+                              "fill": "#B42318",
+                              "content": "Filled tonal chips",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "q2oVg",
+                              "name": "Value Filled tonal chips",
+                              "fill": "#475467",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "A second tint competes with the Now row and hides which surface owns the state.",
+                              "fontFamily": "Inter",
+                              "fontSize": 13
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vOG4k",
+                          "name": "Row Grey-only labels",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "F0ZBU",
+                              "name": "Key Grey-only labels",
+                              "fill": "#B42318",
+                              "content": "Grey-only labels",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "YuXJS",
+                              "name": "Value Grey-only labels",
+                              "fill": "#475467",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Correct for categories, not for state that has to be read at a glance.",
+                              "fontFamily": "Inter",
+                              "fontSize": 13
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "P3cEE",
+                          "name": "Row A dot without a word",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dWHMr",
+                              "name": "Key A dot without a word",
+                              "fill": "#B42318",
+                              "content": "A dot without a word",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "P1XWJe",
+                              "name": "Value A dot without a word",
+                              "fill": "#475467",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Colour alone, and silent to a screen reader.",
+                              "fontFamily": "Inter",
+                              "fontSize": 13
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "CA4wz",
+                  "name": "Chip footer",
+                  "fill": "#667085",
+                  "content": "In review on the reference canvas. On approval this chip replaces the plain trailing label on the schedule row and both enter uniflow-components.pen.",
                   "fontFamily": "Inter",
                   "fontSize": 12
                 }
@@ -14223,8 +17660,8 @@
         {
           "type": "text",
           "id": "Usul6",
-          "x": 4361,
-          "y": 116,
+          "x": 4419,
+          "y": 200,
           "name": "Column label system",
           "fill": "$text-secondary",
           "content": "03 · DESIGN SYSTEM",
@@ -14273,8 +17710,8 @@
         {
           "type": "text",
           "id": "hh34x",
-          "x": 4361,
-          "y": 140,
+          "x": 4419,
+          "y": 224,
           "name": "Column label system subtitle",
           "fill": "$text-secondary",
           "content": "Cleared 2026-12-10 — foundations rebuilt from references next",
