@@ -7902,7 +7902,7 @@
                           "fill": {
                             "type": "image",
                             "enabled": true,
-                            "url": "assets/refs/class-timetable-1.png",
+                            "url": "references/class-timetable-1.png",
                             "mode": "stretch"
                           },
                           "width": 300,
@@ -7971,7 +7971,7 @@
                           "fill": {
                             "type": "image",
                             "enabled": true,
-                            "url": "assets/refs/my-timetable-1.png",
+                            "url": "references/my-timetable-1.png",
                             "mode": "stretch"
                           },
                           "width": 300,
@@ -8040,7 +8040,7 @@
                           "fill": {
                             "type": "image",
                             "enabled": true,
-                            "url": "assets/refs/weeklie-1.png",
+                            "url": "references/weeklie-1.png",
                             "mode": "stretch"
                           },
                           "width": 300,
@@ -9460,7 +9460,7 @@
                           "fill": {
                             "type": "image",
                             "enabled": true,
-                            "url": "assets/refs/pixlpin/apple-calendar-day-with-event-lg.png",
+                            "url": "references/pixlpin/apple-calendar-day-with-event-lg.png",
                             "mode": "stretch"
                           },
                           "width": 300,
@@ -9527,7 +9527,7 @@
                           "fill": {
                             "type": "image",
                             "enabled": true,
-                            "url": "assets/refs/pixlpin/apple-calendar-event-detail-lg.png",
+                            "url": "references/pixlpin/apple-calendar-event-detail-lg.png",
                             "mode": "stretch"
                           },
                           "width": 300,
@@ -9594,7 +9594,7 @@
                           "fill": {
                             "type": "image",
                             "enabled": true,
-                            "url": "assets/refs/pixlpin/apple-calendar-event-options-lg.png",
+                            "url": "references/pixlpin/apple-calendar-event-options-lg.png",
                             "mode": "stretch"
                           },
                           "width": 300,
@@ -9670,7 +9670,7 @@
                           "fill": {
                             "type": "image",
                             "enabled": true,
-                            "url": "assets/refs/pixlpin/apple-calendar-list-view-lg.png",
+                            "url": "references/pixlpin/apple-calendar-list-view-lg.png",
                             "mode": "stretch"
                           },
                           "width": 300,
@@ -9737,7 +9737,7 @@
                           "fill": {
                             "type": "image",
                             "enabled": true,
-                            "url": "assets/refs/pixlpin/apple-calendar-calendars-lg.png",
+                            "url": "references/pixlpin/apple-calendar-calendars-lg.png",
                             "mode": "stretch"
                           },
                           "width": 300,
@@ -9804,7 +9804,7 @@
                           "fill": {
                             "type": "image",
                             "enabled": true,
-                            "url": "assets/refs/pixlpin/apple-calendar-alert-menu-lg.png",
+                            "url": "references/pixlpin/apple-calendar-alert-menu-lg.png",
                             "mode": "stretch"
                           },
                           "width": 300,

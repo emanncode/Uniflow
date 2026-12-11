@@ -27,7 +27,9 @@ design/build-uniflow-pen.py
 
 # Third-party reference captures: local review evidence only, not redistributed.
 # Source product, vendor, and URL for each file are recorded in Notion.
-design/assets/refs/
+# The manifest is our own provenance text and stays tracked.
+design/references/**
+!design/references/manifest-*.md
 
 # --- Dependencies & build output ---
 node_modules/
