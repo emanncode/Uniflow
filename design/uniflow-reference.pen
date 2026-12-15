@@ -15,7 +15,7 @@
           "width": 1240,
           "fill": "#F2F4F7",
           "layout": "vertical",
-          "gap": 32,
+          "gap": 48,
           "padding": 48,
           "children": [
             {
@@ -41,7 +41,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-15 · references: Pixlpin captures (Airbnb, Headspace, Duolingo, Spotify, Wise) · foundations cited from the Notion register, not from the captures · no foundation board exists on a canvas since the 2026-12-15 clear",
+              "content": "Decided 2026-12-15 · references: Pixlpin captures (Airbnb, Headspace, Duolingo, Spotify, Wise) · foundations and their approval state are on the Foundations board on this canvas, reproduced from the register · no foundation board existed when this was first drawn, which was the wrong order.",
               "textGrowth": "fixed-width"
             },
             {
@@ -59,22 +59,9 @@
                   "fill": "#FFFFFF",
                   "cornerRadius": 16,
                   "layout": "vertical",
-                  "gap": 24,
-                  "padding": 24,
+                  "gap": 16,
+                  "padding": 16,
                   "children": [
-                    {
-                      "type": "text",
-                      "id": "FLsUX",
-                      "name": "Panel · default focused error · heading",
-                      "width": 292,
-                      "fill": "#111827",
-                      "fontFamily": "Inter",
-                      "fontSize": 15,
-                      "fontWeight": "600",
-                      "lineHeight": 1.33,
-                      "content": "Light — default, focused, error",
-                      "textGrowth": "fixed-width"
-                    },
                     {
                       "type": "frame",
                       "id": "ENYbI",
@@ -286,22 +273,9 @@
                   "fill": "#FFFFFF",
                   "cornerRadius": 16,
                   "layout": "vertical",
-                  "gap": 24,
-                  "padding": 24,
+                  "gap": 16,
+                  "padding": 16,
                   "children": [
-                    {
-                      "type": "text",
-                      "id": "ae42j",
-                      "name": "Panel · filled disabled select · heading",
-                      "width": 292,
-                      "fill": "#111827",
-                      "fontFamily": "Inter",
-                      "fontSize": 15,
-                      "fontWeight": "600",
-                      "lineHeight": 1.33,
-                      "content": "Light — filled, disabled, select",
-                      "textGrowth": "fixed-width"
-                    },
                     {
                       "type": "frame",
                       "id": "xSRA5",
@@ -526,22 +500,9 @@
                   "fill": "#1C1C1E",
                   "cornerRadius": 16,
                   "layout": "vertical",
-                  "gap": 24,
-                  "padding": 24,
+                  "gap": 16,
+                  "padding": 16,
                   "children": [
-                    {
-                      "type": "text",
-                      "id": "dztGM",
-                      "name": "Panel · dark · heading",
-                      "width": 292,
-                      "fill": "#F2F4F7",
-                      "fontFamily": "Inter",
-                      "fontSize": 15,
-                      "fontWeight": "600",
-                      "lineHeight": 1.33,
-                      "content": "Dark — default, focused, error, select",
-                      "textGrowth": "fixed-width"
-                    },
                     {
                       "type": "frame",
                       "id": "C6y6E",
@@ -791,14 +752,89 @@
             },
             {
               "type": "frame",
+              "id": "Bd4td",
+              "name": "Specimen captions",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "e9Ufo",
+                  "name": "Caption · Panel · default focused error",
+                  "width": 340,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FLsUX",
+                      "name": "Panel · default focused error · heading",
+                      "width": 340,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Light — default, focused, error",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kuhdY",
+                  "name": "Caption · Panel · filled disabled select",
+                  "width": 340,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ae42j",
+                      "name": "Panel · filled disabled select · heading",
+                      "width": 340,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Light — filled, disabled, select",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NgCRv",
+                  "name": "Caption · Panel · dark",
+                  "width": 340,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "dztGM",
+                      "name": "Panel · dark · heading",
+                      "width": 340,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Dark — default, focused, error, select",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
               "id": "rRltv",
               "name": "Panel · value sources",
               "width": 1144,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
               "layout": "vertical",
               "gap": 16,
-              "padding": 24,
               "children": [
                 {
                   "type": "text",
@@ -820,7 +856,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -859,7 +895,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -898,7 +934,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -937,7 +973,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -976,7 +1012,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1015,7 +1051,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1054,7 +1090,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1093,7 +1129,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1132,7 +1168,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1146,7 +1182,7 @@
                       "fontSize": 13,
                       "fontWeight": "600",
                       "lineHeight": 1.45,
-                      "content": "A foundation board to check against",
+                      "content": "Foundations on this canvas",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -1159,7 +1195,7 @@
                       "fontSize": 12,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Does not exist. No canvas holds the approved foundations: the review canvas was cleared on 2026-12-15 and uniflow-components.pen holds no approved items. The Notion register is the only record, and this board cites it by family and section.",
+                      "content": "Reproduced 2026-12-15 on the Foundations board on this canvas (x = −1360), from the register, with each family's approval state marked there. No foundation board existed when this board was first drawn, which was the wrong order; the values below are unchanged.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -1171,11 +1207,8 @@
               "id": "q8rNVa",
               "name": "Panel · anatomy and values",
               "width": 1144,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
               "layout": "vertical",
               "gap": 16,
-              "padding": 24,
               "children": [
                 {
                   "type": "text",
@@ -1197,7 +1230,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1236,7 +1269,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1275,7 +1308,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1314,7 +1347,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1353,7 +1386,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1392,7 +1425,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1431,7 +1464,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1470,7 +1503,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1509,7 +1542,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1548,7 +1581,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1587,7 +1620,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1626,7 +1659,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1665,7 +1698,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -1712,11 +1745,8 @@
               "id": "jtql2",
               "name": "Panel · rules",
               "width": 560,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
               "layout": "vertical",
               "gap": 16,
-              "padding": 24,
               "children": [
                 {
                   "type": "text",
@@ -1829,11 +1859,8 @@
               "id": "ljUNv",
               "name": "Panel · rejected",
               "width": 560,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
               "layout": "vertical",
               "gap": 16,
-              "padding": 24,
               "children": [
                 {
                   "type": "text",
@@ -1920,11 +1947,8 @@
               "id": "Topuw",
               "name": "Panel · open",
               "width": 1144,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
               "layout": "vertical",
               "gap": 16,
-              "padding": 24,
               "children": [
                 {
                   "type": "text",
@@ -1985,11 +2009,8 @@
               "id": "kPyMi",
               "name": "Panel · canvas notes",
               "width": 1144,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
               "layout": "vertical",
               "gap": 16,
-              "padding": 24,
               "children": [
                 {
                   "type": "text",
@@ -2063,11 +2084,8 @@
               "id": "BKClb",
               "name": "Panel · provenance",
               "width": 1144,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
               "layout": "vertical",
               "gap": 16,
-              "padding": 24,
               "children": [
                 {
                   "type": "text",
@@ -2419,7 +2437,7 @@
           "width": 1240,
           "fill": "#F2F4F7",
           "layout": "vertical",
-          "gap": 32,
+          "gap": 48,
           "padding": 48,
           "children": [
             {
@@ -2445,7 +2463,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-15 · references: Pixlpin captures (Spotify, Klarna, Wise) · the frozen pair is split: the segmented control is deferred with its search recorded, because no shipped screen in the reachable categories shows one",
+              "content": "Decided 2026-12-15 · references: Pixlpin captures (Spotify, Klarna, Wise) · foundations and their approval state are on the Foundations board on this canvas · the frozen pair is split: the segmented control is deferred with its search recorded, because no shipped screen in the reachable categories shows one",
               "textGrowth": "fixed-width"
             },
             {
@@ -2463,22 +2481,9 @@
                   "fill": "#FFFFFF",
                   "cornerRadius": 16,
                   "layout": "vertical",
-                  "gap": 24,
-                  "padding": 24,
+                  "gap": 16,
+                  "padding": 16,
                   "children": [
-                    {
-                      "type": "text",
-                      "id": "M5yJ5",
-                      "name": "Chip panel · light · heading",
-                      "width": 512,
-                      "fill": "#111827",
-                      "fontFamily": "Inter",
-                      "fontSize": 15,
-                      "fontWeight": "600",
-                      "lineHeight": 1.33,
-                      "content": "Light — unselected row, then the selected chip",
-                      "textGrowth": "fixed-width"
-                    },
                     {
                       "type": "frame",
                       "id": "PI9vW",
@@ -2687,19 +2692,6 @@
                           ]
                         }
                       ]
-                    },
-                    {
-                      "type": "text",
-                      "id": "aoEOx",
-                      "name": "Chip panel · light note",
-                      "width": 512,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.45,
-                      "content": "Selected: accent tint fill, 1 pt accent border and accent ink (4.65:1). Unselected: 1 pt #7D8798 border and secondary ink. The border is a shape cue, not just a colour swap. The chip stays in place; nothing reorders on selection.",
-                      "textGrowth": "fixed-width"
                     }
                   ]
                 },
@@ -2711,22 +2703,9 @@
                   "fill": "#1C1C1E",
                   "cornerRadius": 16,
                   "layout": "vertical",
-                  "gap": 24,
-                  "padding": 24,
+                  "gap": 16,
+                  "padding": 16,
                   "children": [
-                    {
-                      "type": "text",
-                      "id": "R423qT",
-                      "name": "Chip panel · dark · heading",
-                      "width": 512,
-                      "fill": "#F2F4F7",
-                      "fontFamily": "Inter",
-                      "fontSize": 15,
-                      "fontWeight": "600",
-                      "lineHeight": 1.33,
-                      "content": "Dark — unselected row, then the selected chip",
-                      "textGrowth": "fixed-width"
-                    },
                     {
                       "type": "frame",
                       "id": "gw06R",
@@ -2892,13 +2871,81 @@
                           ]
                         }
                       ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "N5vYPU",
+              "name": "Filter chip · specimen captions",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "hhw8Y",
+                  "name": "Chip caption · light",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "M5yJ5",
+                      "name": "Chip panel · light · heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Light — unselected row, then the selected chip",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "aoEOx",
+                      "name": "Chip panel · light note",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Selected: accent tint fill, 1 pt accent border and accent ink (4.65:1). Unselected: 1 pt #7D8798 border and secondary ink. The border is a shape cue, not just a colour swap. The chip stays in place; nothing reorders on selection.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kjIEm",
+                  "name": "Chip caption · dark",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "R423qT",
+                      "name": "Chip panel · dark · heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Dark — unselected row, then the selected chip",
+                      "textGrowth": "fixed-width"
                     },
                     {
                       "type": "text",
                       "id": "p0u4R",
                       "name": "Chip panel · dark note",
-                      "width": 512,
-                      "fill": "#A6ADBB",
+                      "width": 560,
+                      "fill": "#5B6472",
                       "fontFamily": "Inter",
                       "fontSize": 13,
                       "fontWeight": "normal",
@@ -2915,11 +2962,8 @@
               "id": "gGnfw",
               "name": "Chip panel · value sources",
               "width": 1144,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
               "layout": "vertical",
               "gap": 16,
-              "padding": 24,
               "children": [
                 {
                   "type": "text",
@@ -2941,7 +2985,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -2980,7 +3024,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -3019,7 +3063,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -3058,7 +3102,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -3097,7 +3141,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -3136,7 +3180,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -3175,7 +3219,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -3214,7 +3258,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -3253,7 +3297,7 @@
                   "width": "fill_container",
                   "gap": 16,
                   "padding": [
-                    12,
+                    6,
                     0
                   ],
                   "children": [
@@ -3299,11 +3343,8 @@
                   "id": "unr7C",
                   "name": "Chip panel · rules",
                   "width": 560,
-                  "fill": "#FFFFFF",
-                  "cornerRadius": 16,
                   "layout": "vertical",
                   "gap": 16,
-                  "padding": 24,
                   "children": [
                     {
                       "type": "text",
@@ -3390,11 +3431,8 @@
                   "id": "ws5Wq",
                   "name": "Chip panel · rejected",
                   "width": 560,
-                  "fill": "#FFFFFF",
-                  "cornerRadius": 16,
                   "layout": "vertical",
                   "gap": 16,
-                  "padding": 24,
                   "children": [
                     {
                       "type": "text",
@@ -3457,11 +3495,8 @@
               "id": "zD9wL",
               "name": "Chip panel · deferred",
               "width": 1144,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
               "layout": "vertical",
               "gap": 16,
-              "padding": 24,
               "children": [
                 {
                   "type": "text",
@@ -3496,11 +3531,8 @@
               "id": "f72p5M",
               "name": "Chip panel · open",
               "width": 1144,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
               "layout": "vertical",
               "gap": 16,
-              "padding": 24,
               "children": [
                 {
                   "type": "text",
@@ -3574,11 +3606,8 @@
               "id": "NuX08",
               "name": "Chip panel · canvas notes",
               "width": 1144,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
               "layout": "vertical",
               "gap": 16,
-              "padding": 24,
               "children": [
                 {
                   "type": "text",
@@ -3652,11 +3681,8 @@
               "id": "G99LN",
               "name": "Chip panel · provenance",
               "width": 1144,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
               "layout": "vertical",
               "gap": 16,
-              "padding": 24,
               "children": [
                 {
                   "type": "text",
@@ -3868,6 +3894,2845 @@
                       ]
                     }
                   ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "mVrqP",
+          "x": -1360,
+          "y": 200,
+          "name": "Foundations — in review 2026-12-15",
+          "width": 1360,
+          "fill": "#F2F4F7",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "fYQwj",
+              "name": "Foundations · title",
+              "width": 1264,
+              "fill": "#111827",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "700",
+              "lineHeight": 1.2,
+              "content": "Foundations — in review",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "wnAgQ",
+              "name": "Foundations · subtitle",
+              "width": 1264,
+              "fill": "#5B6472",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "normal",
+              "lineHeight": 1.45,
+              "content": "Reproduced 2026-12-15 from the Notion Foundation Reference Register, Families 1–5. Nothing on this board is decided here: each value is copied from its register section, and the approval state of that section is written beside it. Type, spacing and icon size were approved by the owner on 2026-12-10 and 2026-12-11; colour and shape were decided on delegation on 2026-12-11 — an agent decision, not an owner review.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "waDnD",
+              "name": "Foundations · colour",
+              "width": 1264,
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "tTU3l",
+                  "name": "Foundations · colour · heading",
+                  "width": 1264,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "lineHeight": 1.25,
+                  "content": "Family 1 — Colour roles",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "O18CL",
+                  "name": "Foundations · colour · note",
+                  "width": 1264,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "Decided on delegation, 2026-12-11. Swatch, role, hex and the measured ratio are carried from the register table. Every swatch carries a 1 pt hairline edge so a light value stays visible against this page — #F2F4F7 on #F2F4F7 was invisible without it in the first render. It is the specimen edge, not a container.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "q3AGbm",
+              "name": "Colour header",
+              "width": 1264,
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "hC75B",
+                  "name": "Colour header · role",
+                  "width": 300,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "lineHeight": 1.3,
+                  "content": "Role",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "i0Ztvc",
+                  "name": "Colour header · light",
+                  "width": 230,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "lineHeight": 1.3,
+                  "content": "Light",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "zoJDO",
+                  "name": "Colour header · dark",
+                  "width": 230,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "lineHeight": 1.3,
+                  "content": "Dark",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "qOjLS",
+                  "name": "Colour header · measured",
+                  "width": 320,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "lineHeight": 1.3,
+                  "content": "Measured on card, light / dark",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NEZ9I",
+              "name": "Colour · rows",
+              "width": 1264,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "weotk",
+                  "name": "Colour · Surface, canvas",
+                  "width": 1264,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Zxyrw",
+                      "name": "Colour · Surface, canvas · role",
+                      "width": 300,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "lineHeight": 1.4,
+                      "content": "Surface, canvas",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bxELw",
+                      "name": "Colour · Surface, canvas · light",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "F6YvS1",
+                          "name": "Colour · Surface, canvas · light swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#F2F4F7",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "UKkm9",
+                          "name": "Colour · Surface, canvas · light hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#F2F4F7",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Xg1wh",
+                      "name": "Colour · Surface, canvas · dark",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "q1608",
+                          "name": "Colour · Surface, canvas · dark swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#000000",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "qhqdJ",
+                          "name": "Colour · Surface, canvas · dark hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#000000",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "u8O6uj",
+                      "name": "Colour · Surface, canvas · measured",
+                      "width": 320,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4,
+                      "content": "—",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CVxxv",
+                  "name": "Colour · Surface, card",
+                  "width": 1264,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "m9ZeB",
+                      "name": "Colour · Surface, card · role",
+                      "width": 300,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "lineHeight": 1.4,
+                      "content": "Surface, card",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "e6EQC",
+                      "name": "Colour · Surface, card · light",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "Z2XEb",
+                          "name": "Colour · Surface, card · light swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "XjCyn",
+                          "name": "Colour · Surface, card · light hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#FFFFFF",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f7gn1t",
+                      "name": "Colour · Surface, card · dark",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "MT69E",
+                          "name": "Colour · Surface, card · dark swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#1C1C1E",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "B9O5m5",
+                          "name": "Colour · Surface, card · dark hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#1C1C1E",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "q6x0u",
+                      "name": "Colour · Surface, card · measured",
+                      "width": 320,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4,
+                      "content": "—",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MKIDm",
+                  "name": "Colour · Text, primary",
+                  "width": 1264,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "tL9Ex",
+                      "name": "Colour · Text, primary · role",
+                      "width": 300,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "lineHeight": 1.4,
+                      "content": "Text, primary",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YF42h",
+                      "name": "Colour · Text, primary · light",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "rVeH6",
+                          "name": "Colour · Text, primary · light swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#111827",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "k7vAql",
+                          "name": "Colour · Text, primary · light hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#111827",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FKSHd",
+                      "name": "Colour · Text, primary · dark",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "w3xkk",
+                          "name": "Colour · Text, primary · dark swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#F2F4F7",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "dmx5w",
+                          "name": "Colour · Text, primary · dark hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#F2F4F7",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "A1Xkq",
+                      "name": "Colour · Text, primary · measured",
+                      "width": 320,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4,
+                      "content": "17.74:1 / 15.44:1",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ogQQO",
+                  "name": "Colour · Text, secondary",
+                  "width": 1264,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yNxI8",
+                      "name": "Colour · Text, secondary · role",
+                      "width": 300,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "lineHeight": 1.4,
+                      "content": "Text, secondary",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Fu8Y2",
+                      "name": "Colour · Text, secondary · light",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "MJsQL",
+                          "name": "Colour · Text, secondary · light swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#5B6472",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "Q25PyP",
+                          "name": "Colour · Text, secondary · light hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#5B6472",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GQFB9",
+                      "name": "Colour · Text, secondary · dark",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "M4TcS0",
+                          "name": "Colour · Text, secondary · dark swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#A6ADBB",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "hWy3f",
+                          "name": "Colour · Text, secondary · dark hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#A6ADBB",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "MGJXP",
+                      "name": "Colour · Text, secondary · measured",
+                      "width": 320,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4,
+                      "content": "5.98:1 / 7.55:1",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mpulN",
+                  "name": "Colour · Border, state-bearing",
+                  "width": 1264,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Fvjmb",
+                      "name": "Colour · Border, state-bearing · role",
+                      "width": 300,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "lineHeight": 1.4,
+                      "content": "Border, state-bearing",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "twrYo",
+                      "name": "Colour · Border, state-bearing · light",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "r0tQer",
+                          "name": "Colour · Border, state-bearing · light swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#7D8798",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZKTpT",
+                          "name": "Colour · Border, state-bearing · light hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#7D8798",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ScTXP",
+                      "name": "Colour · Border, state-bearing · dark",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "MhrqD",
+                          "name": "Colour · Border, state-bearing · dark swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#6B7A90",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "ogu64",
+                          "name": "Colour · Border, state-bearing · dark hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#6B7A90",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "hsOf6",
+                      "name": "Colour · Border, state-bearing · measured",
+                      "width": 320,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4,
+                      "content": "3.63:1 / 3.90:1",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rF7Wv",
+                  "name": "Colour · Separator, decorative",
+                  "width": 1264,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "U9hJS",
+                      "name": "Colour · Separator, decorative · role",
+                      "width": 300,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "lineHeight": 1.4,
+                      "content": "Separator, decorative",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LbMjg",
+                      "name": "Colour · Separator, decorative · light",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "gPa7K",
+                          "name": "Colour · Separator, decorative · light swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "oRm9m",
+                          "name": "Colour · Separator, decorative · light hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#E6EAF0",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M3nah",
+                      "name": "Colour · Separator, decorative · dark",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "eI9pX",
+                          "name": "Colour · Separator, decorative · dark swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#33363B",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ifohm",
+                          "name": "Colour · Separator, decorative · dark hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#33363B",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "B6uIB",
+                      "name": "Colour · Separator, decorative · measured",
+                      "width": 320,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4,
+                      "content": "1.21:1 / 1.40:1",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aFDSh",
+                  "name": "Colour · Accent, functional",
+                  "width": 1264,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fmFBo",
+                      "name": "Colour · Accent, functional · role",
+                      "width": 300,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "lineHeight": 1.4,
+                      "content": "Accent, functional",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RC7Qm",
+                      "name": "Colour · Accent, functional · light",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "fA1dV",
+                          "name": "Colour · Accent, functional · light swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#315DEB",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "UV42u",
+                          "name": "Colour · Accent, functional · light hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#315DEB",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sr15v",
+                      "name": "Colour · Accent, functional · dark",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "KumD7",
+                          "name": "Colour · Accent, functional · dark swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#9CB2FF",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "dAFHx",
+                          "name": "Colour · Accent, functional · dark hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#9CB2FF",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "A8kwjo",
+                      "name": "Colour · Accent, functional · measured",
+                      "width": 320,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4,
+                      "content": "label 5.39:1 / 9.22:1",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "W4j90G",
+                  "name": "Colour · Accent tint, Now",
+                  "width": 1264,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "l55M9Z",
+                      "name": "Colour · Accent tint, Now · role",
+                      "width": 300,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "lineHeight": 1.4,
+                      "content": "Accent tint, Now",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oMoi3",
+                      "name": "Colour · Accent tint, Now · light",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "pb5Vy",
+                          "name": "Colour · Accent tint, Now · light swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#E8EEFF",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "tFNdD",
+                          "name": "Colour · Accent tint, Now · light hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#E8EEFF",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ARfah",
+                      "name": "Colour · Accent tint, Now · dark",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "Gb0ir",
+                          "name": "Colour · Accent tint, Now · dark swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#1B2233",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "qfLUv",
+                          "name": "Colour · Accent tint, Now · dark hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#1B2233",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "e0m8r",
+                      "name": "Colour · Accent tint, Now · measured",
+                      "width": 320,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4,
+                      "content": "accent text 4.65:1 / 7.73:1",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Y0cxQw",
+                  "name": "Colour · Danger",
+                  "width": 1264,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Pqo5T",
+                      "name": "Colour · Danger · role",
+                      "width": 300,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "lineHeight": 1.4,
+                      "content": "Danger",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nYmy4",
+                      "name": "Colour · Danger · light",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "r5w56",
+                          "name": "Colour · Danger · light swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#B42318",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "J77mj",
+                          "name": "Colour · Danger · light hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#B42318",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "J8nxds",
+                      "name": "Colour · Danger · dark",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "b35MM",
+                          "name": "Colour · Danger · dark swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#FF9A90",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "L1jW5K",
+                          "name": "Colour · Danger · dark hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#FF9A90",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "nhWGN",
+                      "name": "Colour · Danger · measured",
+                      "width": 320,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4,
+                      "content": "6.57:1 / 8.33:1",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IBtUg",
+                  "name": "Colour · Success",
+                  "width": 1264,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bESqc",
+                      "name": "Colour · Success · role",
+                      "width": 300,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "lineHeight": 1.4,
+                      "content": "Success",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hXte0",
+                      "name": "Colour · Success · light",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "aPULA",
+                          "name": "Colour · Success · light swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#17702F",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "Rl6jk",
+                          "name": "Colour · Success · light hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#17702F",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VRjp4",
+                      "name": "Colour · Success · dark",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "zr6xG",
+                          "name": "Colour · Success · dark swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#6FD48A",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "n9cnT4",
+                          "name": "Colour · Success · dark hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#6FD48A",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "MMLVq",
+                      "name": "Colour · Success · measured",
+                      "width": 320,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4,
+                      "content": "6.19:1 / 9.29:1",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cQJMk",
+                  "name": "Colour · Warning",
+                  "width": 1264,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Wx8vA",
+                      "name": "Colour · Warning · role",
+                      "width": 300,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "lineHeight": 1.4,
+                      "content": "Warning",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JGgPd",
+                      "name": "Colour · Warning · light",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "KidZv",
+                          "name": "Colour · Warning · light swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#8A5A00",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "o9F4y",
+                          "name": "Colour · Warning · light hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#8A5A00",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LslNE",
+                      "name": "Colour · Warning · dark",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "s9wbyK",
+                          "name": "Colour · Warning · dark swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#F5C87A",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "uOeSR",
+                          "name": "Colour · Warning · dark hex",
+                          "width": 110,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#F5C87A",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "yAwb8",
+                      "name": "Colour · Warning · measured",
+                      "width": 320,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4,
+                      "content": "5.93:1 / 10.88:1",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZNcBm",
+              "name": "Foundations · type",
+              "width": 1264,
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xHNMi",
+                  "name": "Type · heading",
+                  "width": 1264,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "lineHeight": 1.25,
+                  "content": "Family 3 — Type",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Uz1u5",
+                  "name": "Type · note",
+                  "width": 1264,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "Approved by the owner, 2026-12-10: the platform system typeface, the iOS HIG default Dynamic Type set on iOS and the Material 3 baseline set on Android, no text below 11, no fixed text heights. The steps below are the iOS set; each specimen is drawn at its real size and leading. This canvas renders them in Inter as a proxy, recorded in the register under Family 3 — the product renders SF Pro on iOS and the Material 3 family on Android.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "HwIuT",
+                  "name": "Type · ladder",
+                  "width": 1264,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "T5MMkJ",
+                      "name": "Type · Large Title",
+                      "width": 1264,
+                      "gap": 32,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "i205M",
+                          "name": "Type · Large Title · specimen",
+                          "width": 520,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 34,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.2058823529411764,
+                          "content": "Timetable CPE 305",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "npUA6",
+                          "name": "Type · Large Title · meta",
+                          "width": 420,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "Large Title — 34/41 regular",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sRhwL",
+                      "name": "Type · Title 1",
+                      "width": 1264,
+                      "gap": 32,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "eet9N",
+                          "name": "Type · Title 1 · specimen",
+                          "width": 520,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 28,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.2142857142857142,
+                          "content": "Timetable CPE 305",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "eOEfb",
+                          "name": "Type · Title 1 · meta",
+                          "width": 420,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "Title 1 — 28/34 regular",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "J52Qp2",
+                      "name": "Type · Title 2",
+                      "width": 1264,
+                      "gap": 32,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Uy7xW",
+                          "name": "Type · Title 2 · specimen",
+                          "width": 520,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.2727272727272727,
+                          "content": "Timetable CPE 305",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "lWMyU",
+                          "name": "Type · Title 2 · meta",
+                          "width": 420,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "Title 2 — 22/28 regular",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "A6HpvM",
+                      "name": "Type · Title 3",
+                      "width": 1264,
+                      "gap": 32,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "R4mCLQ",
+                          "name": "Type · Title 3 · specimen",
+                          "width": 520,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.25,
+                          "content": "Timetable CPE 305",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZmSF1",
+                          "name": "Type · Title 3 · meta",
+                          "width": 420,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "Title 3 — 20/25 regular",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vHmox",
+                      "name": "Type · Headline",
+                      "width": 1264,
+                      "gap": 32,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RZVEv",
+                          "name": "Type · Headline · specimen",
+                          "width": 520,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 17,
+                          "fontWeight": "600",
+                          "lineHeight": 1.2941176470588236,
+                          "content": "Timetable CPE 305",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "qmMEO",
+                          "name": "Type · Headline · meta",
+                          "width": 420,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "Headline — 17/22 semibold",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ummcT",
+                      "name": "Type · Body",
+                      "width": 1264,
+                      "gap": 32,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "gSYOx",
+                          "name": "Type · Body · specimen",
+                          "width": 520,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 17,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.2941176470588236,
+                          "content": "Timetable CPE 305",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Z6fvRa",
+                          "name": "Type · Body · meta",
+                          "width": 420,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "Body — 17/22 regular",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "W7w4U",
+                      "name": "Type · Callout",
+                      "width": 1264,
+                      "gap": 32,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MKW7i",
+                          "name": "Type · Callout · specimen",
+                          "width": 520,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3125,
+                          "content": "Timetable CPE 305",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "u2sEt",
+                          "name": "Type · Callout · meta",
+                          "width": 420,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "Callout — 16/21 regular",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uglZp",
+                      "name": "Type · Subhead",
+                      "width": 1264,
+                      "gap": 32,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "AbNyg",
+                          "name": "Type · Subhead · specimen",
+                          "width": 520,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3333333333333333,
+                          "content": "Timetable CPE 305",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "NGagJ",
+                          "name": "Type · Subhead · meta",
+                          "width": 420,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "Subhead — 15/20 regular",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IRvi5",
+                      "name": "Type · Footnote",
+                      "width": 1264,
+                      "gap": 32,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "K7g16",
+                          "name": "Type · Footnote · specimen",
+                          "width": 520,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3846153846153846,
+                          "content": "Timetable CPE 305",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "vI07R",
+                          "name": "Type · Footnote · meta",
+                          "width": 420,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "Footnote — 13/18 regular",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ojHPP",
+                      "name": "Type · Caption 1",
+                      "width": 1264,
+                      "gap": 32,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "z7i5S",
+                          "name": "Type · Caption 1 · specimen",
+                          "width": 520,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3333333333333333,
+                          "content": "Timetable CPE 305",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AhDUM",
+                          "name": "Type · Caption 1 · meta",
+                          "width": 420,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "Caption 1 — 12/16 regular",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "G2yjy",
+                      "name": "Type · Caption 2",
+                      "width": 1264,
+                      "gap": 32,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "LW9Bw",
+                          "name": "Type · Caption 2 · specimen",
+                          "width": 520,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.1818181818181819,
+                          "content": "Timetable CPE 305",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Z8bU5",
+                          "name": "Type · Caption 2 · meta",
+                          "width": 420,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "Caption 2 — 11/13 regular",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Nn9vE",
+              "name": "Foundations · spacing",
+              "width": 1264,
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "dYzUr",
+                  "name": "Spacing · heading",
+                  "width": 1264,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "lineHeight": 1.25,
+                  "content": "Family 4 — Spacing",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "FCnMo",
+                  "name": "Spacing · note",
+                  "width": 1264,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "Approved by the owner, 2026-12-11: 4 pt/dp base, steps 4, 8, 12, 16, 24, 32, 48, 64; screen edge inset 16; padding inside a card 16; gap 8 within a group, 24 between groups, 32 between page sections; interactive region at least 44 pt iOS / 48 dp Android. Bars are drawn at the 4 pt unit.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "MoOWj",
+                  "name": "Spacing · strip",
+                  "width": 1264,
+                  "gap": 24,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "HHvgH",
+                      "name": "Spacing · 4",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "u7mYMB",
+                          "name": "Spacing · 4 · bar",
+                          "width": 16,
+                          "height": 12,
+                          "fill": "#315DEB",
+                          "cornerRadius": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "w8rze",
+                          "name": "Spacing · 4 · label",
+                          "width": 24,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "4",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "E3d0VO",
+                      "name": "Spacing · 8",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "TvJoI",
+                          "name": "Spacing · 8 · bar",
+                          "width": 32,
+                          "height": 12,
+                          "fill": "#315DEB",
+                          "cornerRadius": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "vE2EZ",
+                          "name": "Spacing · 8 · label",
+                          "width": 32,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "8",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XlNS1",
+                      "name": "Spacing · 12",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "aEyAt",
+                          "name": "Spacing · 12 · bar",
+                          "width": 48,
+                          "height": 12,
+                          "fill": "#315DEB",
+                          "cornerRadius": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "WDd9B",
+                          "name": "Spacing · 12 · label",
+                          "width": 48,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "12",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Z5dNbe",
+                      "name": "Spacing · 16",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "VTSz2",
+                          "name": "Spacing · 16 · bar",
+                          "width": 64,
+                          "height": 12,
+                          "fill": "#315DEB",
+                          "cornerRadius": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "QR5SW",
+                          "name": "Spacing · 16 · label",
+                          "width": 64,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "16",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "F2WvaM",
+                      "name": "Spacing · 24",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "WmLSw",
+                          "name": "Spacing · 24 · bar",
+                          "width": 96,
+                          "height": 12,
+                          "fill": "#315DEB",
+                          "cornerRadius": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "Q203PI",
+                          "name": "Spacing · 24 · label",
+                          "width": 96,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "24",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BTCm8",
+                      "name": "Spacing · 32",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "Op4t9",
+                          "name": "Spacing · 32 · bar",
+                          "width": 128,
+                          "height": 12,
+                          "fill": "#315DEB",
+                          "cornerRadius": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "o3Ubg",
+                          "name": "Spacing · 32 · label",
+                          "width": 128,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "32",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FprDA",
+                      "name": "Spacing · 48",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "A3eJJ",
+                          "name": "Spacing · 48 · bar",
+                          "width": 192,
+                          "height": 12,
+                          "fill": "#315DEB",
+                          "cornerRadius": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "V0pNDc",
+                          "name": "Spacing · 48 · label",
+                          "width": 192,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "48",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oPA3d",
+                      "name": "Spacing · 64",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "e0xEy",
+                          "name": "Spacing · 64 · bar",
+                          "width": 256,
+                          "height": 12,
+                          "fill": "#315DEB",
+                          "cornerRadius": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "l3G8U",
+                          "name": "Spacing · 64 · label",
+                          "width": 256,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "64",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "O4zax",
+              "name": "Foundations · shape and icons",
+              "width": 1264,
+              "gap": 64,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "gmsn3",
+                  "name": "Foundations · shape",
+                  "width": 600,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "H95lV",
+                      "name": "Shape · heading",
+                      "width": 600,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "600",
+                      "lineHeight": 1.25,
+                      "content": "Family 2 — Shape, radius, elevation",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "E4qyz",
+                      "name": "Shape · note",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided on delegation, 2026-12-11: card 16, compact control 8, pill 999, inline data block 8; a 1 pt hairline inside a group and a 4 pt left rule for schedule rows; borders only where two equal-colour surfaces meet; elevation for sheets and modals only, never a card shadow.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "x1MNx",
+                      "name": "Shape · specimens",
+                      "width": 600,
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "BLkg6",
+                          "name": "Shape · card",
+                          "width": 160,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "a7tLN",
+                              "name": "Shape · card · box",
+                              "width": 160,
+                              "height": 96,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 16,
+                              "layout": "vertical",
+                              "gap": 8,
+                              "padding": 12,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "DMVEJ",
+                                  "name": "Shape · card · text 1",
+                                  "width": 136,
+                                  "fill": "#111827",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.35,
+                                  "content": "Grouped rows",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "HkLN0",
+                                  "name": "Shape · card · line",
+                                  "width": 136,
+                                  "height": 1,
+                                  "fill": "#E6EAF0"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "u9xGSj",
+                                  "name": "Shape · card · text 2",
+                                  "width": 136,
+                                  "fill": "#5B6472",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.35,
+                                  "content": "Hairline inside",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "wD2Cy",
+                              "name": "Shape · card · label",
+                              "width": 160,
+                              "fill": "#111827",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "Card · 16",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "N8L95Y",
+                              "name": "Shape · card · caption",
+                              "width": 160,
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.45,
+                              "content": "Grouped settings and forms. White on the canvas colour, flat, no shadow — grouping separates it, not an edge.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CKeFz",
+                          "name": "Shape · control",
+                          "width": 160,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "uGSfD",
+                              "name": "Shape · control · box",
+                              "width": 160,
+                              "height": 96,
+                              "stroke": "#7D8798",
+                              "strokeWidth": 1,
+                              "cornerRadius": 8
+                            },
+                            {
+                              "type": "text",
+                              "id": "DD1FH",
+                              "name": "Shape · control · label",
+                              "width": 160,
+                              "fill": "#111827",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "Control · 8",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "WONTJ",
+                              "name": "Shape · control · caption",
+                              "width": 160,
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.45,
+                              "content": "The field radius. Buttons are pills, not this.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "EGs83",
+                          "name": "Shape · pill",
+                          "width": 160,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "YkiJL",
+                              "name": "Shape · pill · box",
+                              "width": 160,
+                              "height": 96,
+                              "fill": "#315DEB",
+                              "cornerRadius": 48
+                            },
+                            {
+                              "type": "text",
+                              "id": "D97zY",
+                              "name": "Shape · pill · label",
+                              "width": 160,
+                              "fill": "#111827",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4,
+                              "content": "Pill · 999",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "zU13U",
+                              "name": "Shape · pill · caption",
+                              "width": 160,
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.45,
+                              "content": "Buttons and inputs. One filled primary per view. 999 sits at half the short side; the canvas draws this corner as an oval.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "aqEiD",
+                      "name": "Shape · hairline and rule",
+                      "width": 600,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pPbFX",
+                          "name": "Shape · hairline · label",
+                          "width": 600,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4,
+                          "content": "Hairline · 1 pt",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "y8wBFa",
+                          "name": "Shape · hairline · line",
+                          "width": 600,
+                          "height": 1,
+                          "fill": "#E6EAF0"
+                        },
+                        {
+                          "type": "text",
+                          "id": "r6wjz",
+                          "name": "Shape · hairline · caption",
+                          "width": 600,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "#E6EAF0 on a card, 1.21:1 — decorative only, never the only cue that separates two states.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Q2w827",
+                  "name": "Foundations · icons",
+                  "width": 600,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "n6od1u",
+                      "name": "Icons · heading",
+                      "width": 600,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "600",
+                      "lineHeight": 1.25,
+                      "content": "Family 5 — Icon size and style",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qR6i3",
+                      "name": "Icons · note",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Approved by the owner, 2026-12-10, and sized 2026-12-11: Font Awesome Free Classic Solid only, hierarchy by size and colour, steps 16 / 20 / 24 / 32 / 40. iOS 20 inline with Body, 24 for leading row icons and tabs, 32 for section emphasis, 16 for dense metadata only. No UI icon below 16. Tap region stays 44 pt iOS / 48 dp Android, independent of the glyph.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cFbAB",
+                      "name": "Icons · sizes",
+                      "width": 600,
+                      "gap": 20,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "UF8hH",
+                          "name": "Icons · 16",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "ZeaRE",
+                              "name": "Icons · 16 · slot",
+                              "width": 16,
+                              "height": 16,
+                              "stroke": "#7D8798",
+                              "strokeWidth": 1,
+                              "strokeDash": [
+                                3,
+                                3
+                              ],
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "H8HHS",
+                              "name": "Icons · 16 · label",
+                              "width": 40,
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4,
+                              "content": "16",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zyTwJ",
+                          "name": "Icons · 20",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "Y2Ke1R",
+                              "name": "Icons · 20 · slot",
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "#7D8798",
+                              "strokeWidth": 1,
+                              "strokeDash": [
+                                3,
+                                3
+                              ],
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "r4C6r5",
+                              "name": "Icons · 20 · label",
+                              "width": 40,
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4,
+                              "content": "20",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "P4pqr",
+                          "name": "Icons · 24",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "Ebx4M",
+                              "name": "Icons · 24 · slot",
+                              "width": 24,
+                              "height": 24,
+                              "stroke": "#7D8798",
+                              "strokeWidth": 1,
+                              "strokeDash": [
+                                3,
+                                3
+                              ],
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "EO5O3",
+                              "name": "Icons · 24 · label",
+                              "width": 40,
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4,
+                              "content": "24",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "QJv2o",
+                          "name": "Icons · 32",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "gF6Xh",
+                              "name": "Icons · 32 · slot",
+                              "width": 32,
+                              "height": 32,
+                              "stroke": "#7D8798",
+                              "strokeWidth": 1,
+                              "strokeDash": [
+                                3,
+                                3
+                              ],
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "B5rKMX",
+                              "name": "Icons · 32 · label",
+                              "width": 40,
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4,
+                              "content": "32",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qqMay",
+                          "name": "Icons · 40",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "rafaO",
+                              "name": "Icons · 40 · slot",
+                              "width": 40,
+                              "height": 40,
+                              "stroke": "#7D8798",
+                              "strokeWidth": 1,
+                              "strokeDash": [
+                                3,
+                                3
+                              ],
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "N67azD",
+                              "name": "Icons · 40 · label",
+                              "width": 40,
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4,
+                              "content": "40",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "LrPxS",
+                      "name": "Icons · slot note",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Each slot is a dashed size box, not a glyph: Font Awesome is not among the canvas icon libraries, so no other library's glyph is substituted. The box is the size under review, and the drawing box is 24 with a 20 live area and 2 of padding inside it.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kn00G",
+              "name": "Foundations · status and open",
+              "width": 1264,
+              "gap": 64,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tSmHj",
+                  "name": "Foundations · status",
+                  "width": 600,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Exhpc",
+                      "name": "Foundations · status · heading",
+                      "width": 600,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "600",
+                      "lineHeight": 1.25,
+                      "content": "Approval state, as recorded",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rxkEu",
+                      "name": "Foundations · status · item 1",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "— Family 1, colour: decided on delegation 2026-12-11. An agent decision, not an owner review, and reversible in one variable until components are built.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "w1u8Nf",
+                      "name": "Foundations · status · item 2",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "— Family 2, shape: decided on delegation 2026-12-11, on the same terms.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "s2hwZo",
+                      "name": "Foundations · status · item 3",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "— Family 3, type: approved by the owner 2026-12-10.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Z5Gbcr",
+                      "name": "Foundations · status · item 4",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "— Family 4, spacing: approved by the owner 2026-12-11.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Z7cU9",
+                      "name": "Foundations · status · item 5",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "— Family 5, icons: the set chosen by the owner 2026-12-10; size and style approved 2026-12-11.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "u3Z63",
+                      "name": "Foundations · status · item 6",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "— Web: type, spacing and icons are deferred, and no web reference has been opened. Nothing web is drawn on this board.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "s8NvpM",
+                      "name": "Foundations · status · item 7",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "— Brand typeface and brand accent: open by choice. The accent is functional, not a brand.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "acHRc",
+                  "name": "Foundations · open",
+                  "width": 600,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jxeO9",
+                      "name": "Foundations · open · heading",
+                      "width": 600,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "600",
+                      "lineHeight": 1.25,
+                      "content": "Deliberately open",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Px3W0",
+                      "name": "Foundations · open · item 1",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "— The semantic role map. The register commits to mapping roles onto the platform steps once the leading set is fixed, and that table still does not exist. The components drawn so far agree by habit — Body 17/22 for titles and values, Footnote 13/18 for meta and labels, Caption 1 12/16 for state words — but agreement by habit is not a mapping, and assembly must not invent a fourth answer.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "X6yNx",
+                      "name": "Foundations · open · item 2",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "— Increased-contrast and reduced-transparency variants: the table is computed contrast, not a device test.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ndKU3",
+                      "name": "Foundations · open · item 3",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "— Android: the Material 3 steps, 48 dp targets and 24 default are recorded but nothing is drawn — Android chrome is not in the shared OS kit either.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BV322",
+                      "name": "Foundations · open · item 4",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "— The 4 pt left rule for schedule rows is recorded in Family 2 and drawn on the schedule-row component, not here.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "cdf14",
+                      "name": "Foundations · open · item 5",
+                      "width": 600,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "— The dark canvas is #000000 in the table, and no dark screen has been composed yet.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jsnXL",
+              "name": "Foundations · provenance",
+              "width": 1264,
+              "layout": "vertical",
+              "gap": 10,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "LETbw",
+                  "name": "Foundations · provenance · heading",
+                  "width": 1264,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.35,
+                  "content": "Where this comes from",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ppBk1",
+                  "name": "Foundations · provenance · item 1",
+                  "width": 1264,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.5,
+                  "content": "— Source: the Notion Foundation Reference Register, Families 1–5, read 2026-12-15. Every value is copied from the table in the section named at each heading; the register's own sources are the Apple HIG Typography, Buttons and Colour pages, Material Design 3 type scale, spacing and icon guidance, Android accessibility guidance, and Font Awesome sizing.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "YcBaY",
+                  "name": "Foundations · provenance · item 2",
+                  "width": 1264,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.5,
+                  "content": "— Contrast ratios are carried from the register's computed pairs (WCAG relative-luminance, 2026-12-11). None was re-measured for this board.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "h63D1",
+                  "name": "Foundations · provenance · item 3",
+                  "width": 1264,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.5,
+                  "content": "— The applied evidence behind the families is six Apple Calendar captures plus Class Timetable, My Timetable and Weeklie, with provenance in design/references/.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "GRl3P",
+                  "name": "Foundations · provenance · item 4",
+                  "width": 1264,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.5,
+                  "content": "— This board reproduces settled values for review. It approves nothing: approval is written by the owner with a date. When it is approved, the approved parts move to design/uniflow-components.pen, which by the 2026-12-14 decision holds both approved foundations and approved components.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "m9XcL",
+                  "name": "Foundations · provenance · item 5",
+                  "width": 1264,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.5,
+                  "content": "— Canvas notes: type renders in Inter as the recorded proxy; icon slots are dashed size boxes because Font Awesome is not in the canvas libraries; a screenshot is not a device check.",
+                  "textGrowth": "fixed-width"
                 }
               ]
             }
