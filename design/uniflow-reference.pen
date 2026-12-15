@@ -2409,6 +2409,1469 @@
               ]
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "q8zeo",
+          "x": 1500,
+          "y": 200,
+          "name": "Filter chip — in review 2026-12-15",
+          "width": 1240,
+          "fill": "#F2F4F7",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "vSUAz",
+              "name": "Filter chip · title",
+              "width": 1144,
+              "fill": "#111827",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "700",
+              "lineHeight": 1.2,
+              "content": "Filter chip — in review",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "mPUnl",
+              "name": "Filter chip · subtitle",
+              "width": 1144,
+              "fill": "#5B6472",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "normal",
+              "lineHeight": 1.33,
+              "content": "Decided 2026-12-15 · references: Pixlpin captures (Spotify, Klarna, Wise) · the frozen pair is split: the segmented control is deferred with its search recorded, because no shipped screen in the reachable categories shows one",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "mIVAN",
+              "name": "Filter chip · specimen row",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "EI82Z",
+                  "name": "Chip panel · light",
+                  "width": 560,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "M5yJ5",
+                      "name": "Chip panel · light · heading",
+                      "width": 512,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Light — unselected row, then the selected chip",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PI9vW",
+                      "name": "Chip row · light unselected",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "JfGNE",
+                          "name": "Chip · All",
+                          "height": 32,
+                          "stroke": "#7D8798",
+                          "strokeWidth": 1,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "H0Et9",
+                              "name": "Chip · All · label",
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "All"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bDKOG",
+                          "name": "Chip · This week",
+                          "height": 32,
+                          "stroke": "#7D8798",
+                          "strokeWidth": 1,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "PVOYV",
+                              "name": "Chip · This week · label",
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "This week"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "EpoU9",
+                          "name": "Chip · Missed",
+                          "height": 32,
+                          "stroke": "#7D8798",
+                          "strokeWidth": 1,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "L00dZ",
+                              "name": "Chip · Missed · label",
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Missed"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qfzGi",
+                          "name": "Chip · With icon",
+                          "height": 32,
+                          "stroke": "#7D8798",
+                          "strokeWidth": 1,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "n1DRq",
+                              "name": "Chip · With icon · icon slot 16",
+                              "width": 16,
+                              "height": 16,
+                              "stroke": "#7D8798",
+                              "strokeWidth": 1,
+                              "strokeDash": [
+                                3,
+                                3
+                              ],
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "y8YoO",
+                              "name": "Chip · With icon · label",
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Semester 1"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CDMgL",
+                      "name": "Chip row · light selected",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "m4IgGf",
+                          "name": "Chip · Today selected",
+                          "height": 32,
+                          "stroke": "#315DEB",
+                          "strokeWidth": 1,
+                          "fill": "#E8EEFF",
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "uhNEx",
+                              "name": "Chip · Today selected · label",
+                              "fill": "#315DEB",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Today"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gUs3z",
+                          "name": "Chip · All unselected",
+                          "height": 32,
+                          "stroke": "#7D8798",
+                          "strokeWidth": 1,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "aCHRR",
+                              "name": "Chip · All unselected · label",
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "All"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "aoEOx",
+                      "name": "Chip panel · light note",
+                      "width": 512,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Selected: accent tint fill, 1 pt accent border and accent ink (4.65:1). Unselected: 1 pt #7D8798 border and secondary ink. The border is a shape cue, not just a colour swap. The chip stays in place; nothing reorders on selection.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sZmb1",
+                  "name": "Chip panel · dark",
+                  "width": 560,
+                  "fill": "#1C1C1E",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "R423qT",
+                      "name": "Chip panel · dark · heading",
+                      "width": 512,
+                      "fill": "#F2F4F7",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Dark — unselected row, then the selected chip",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gw06R",
+                      "name": "Chip row · dark unselected",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vfehd",
+                          "name": "Dark chip · All",
+                          "height": 32,
+                          "stroke": "#6B7A90",
+                          "strokeWidth": 1,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KFaDM",
+                              "name": "Dark chip · All · label",
+                              "fill": "#A6ADBB",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "All"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZHTSM",
+                          "name": "Dark chip · This week",
+                          "height": 32,
+                          "stroke": "#6B7A90",
+                          "strokeWidth": 1,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "br5yT",
+                              "name": "Dark chip · This week · label",
+                              "fill": "#A6ADBB",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "This week"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "u94J5T",
+                          "name": "Dark chip · Missed",
+                          "height": 32,
+                          "stroke": "#6B7A90",
+                          "strokeWidth": 1,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "i2Ye6Q",
+                              "name": "Dark chip · Missed · label",
+                              "fill": "#A6ADBB",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Missed"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "E4yKBH",
+                      "name": "Chip row · dark selected",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qGUgP",
+                          "name": "Dark chip · Today selected",
+                          "height": 32,
+                          "stroke": "#9CB2FF",
+                          "strokeWidth": 1,
+                          "fill": "#1B2233",
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tBXq5",
+                              "name": "Dark chip · Today selected · label",
+                              "fill": "#9CB2FF",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Today"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "O4FwZ",
+                          "name": "Dark chip · All unselected",
+                          "height": 32,
+                          "stroke": "#6B7A90",
+                          "strokeWidth": 1,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "o9GDKg",
+                              "name": "Dark chip · All unselected · label",
+                              "fill": "#A6ADBB",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "All"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "p0u4R",
+                      "name": "Chip panel · dark note",
+                      "width": 512,
+                      "fill": "#A6ADBB",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Selected: #1B2233 fill, 1 pt #9CB2FF border and #9CB2FF ink (7.73:1). The tint sits close to the #1C1C1E card, so the border carries the edge — the tint alone was indistinguishable in the first render, which is why the border was added.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "gGnfw",
+              "name": "Chip panel · value sources",
+              "width": 1144,
+              "fill": "#FFFFFF",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "akXc5",
+                  "name": "Chip panel · value sources · heading",
+                  "width": 1096,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Where each value comes from",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "mJMgz",
+                  "name": "Row · Chip height 32",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "P13gA",
+                      "name": "Row · Chip height 32 · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Chip height 32",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "W3sNR",
+                      "name": "Row · Chip height 32 · value",
+                      "width": 812,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Derived: Subhead 15/20 plus 6 pt above and below. Not a token; the type foundation forbids fixed text heights.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aO5UA",
+                  "name": "Row · Radius 999",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jd8ge",
+                      "name": "Row · Radius 999 · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Radius 999",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "iHj7I",
+                      "name": "Row · Radius 999 · value",
+                      "width": 812,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 2 — Shape, \"Decided on delegation — 2026-12-11\": the pill radius.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QpZ9K",
+                  "name": "Row · Label 15/20 semibold",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nSh7L",
+                      "name": "Row · Label 15/20 semibold · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Label 15/20 semibold",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IZlkh",
+                      "name": "Row · Label 15/20 semibold · value",
+                      "width": 812,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 3 — Type: Subhead 15/20. Semibold is chosen here so a chip reads as a control, not body copy.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "h7d3R",
+                  "name": "Row · Horizontal padding 12",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MOvTi",
+                      "name": "Row · Horizontal padding 12 · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Horizontal padding 12",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "p0TVq2",
+                      "name": "Row · Horizontal padding 12 · value",
+                      "width": 812,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 4 — Spacing: 12 is an approved step, used horizontally only.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yypUs",
+                  "name": "Row · Gap 8 between chips",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LPJkS",
+                      "name": "Row · Gap 8 between chips · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Gap 8 between chips",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "o4k2VZ",
+                      "name": "Row · Gap 8 between chips · value",
+                      "width": 812,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 4: 8 inside a group.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JAwEk",
+                  "name": "Row · Unselected border and ink",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "EBkTV",
+                      "name": "Row · Unselected border and ink · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Unselected border and ink",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "u021D",
+                      "name": "Row · Unselected border and ink · value",
+                      "width": 812,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Values from Family 1, decided here as the chip pairing: 1 pt #7D8798 with #5B6472 (5.98:1).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MMBcy",
+                  "name": "Row · Selected tint and ink",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "M95tY",
+                      "name": "Row · Selected tint and ink · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Selected tint and ink",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QBHga",
+                      "name": "Row · Selected tint and ink · value",
+                      "width": 812,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided here from Family 1 roles: #E8EEFF fill, #315DEB border and ink (4.65:1) light; #1B2233 fill, #9CB2FF border and ink (7.73:1) dark. The border was added after the render showed a tint-only chip almost indistinguishable in dark.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "n7guL",
+                  "name": "Row · Tap region 44/48",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WKWaV",
+                      "name": "Row · Tap region 44/48 · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Tap region 44/48",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SoYMc",
+                      "name": "Row · Tap region 44/48 · value",
+                      "width": 812,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 4: 44 pt iOS / 48 dp Android. A 32 pt chip is padded inside its hit area.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YeO9A",
+                  "name": "Row · 16 pt icon slot",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "cRuS9",
+                      "name": "Row · 16 pt icon slot · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "16 pt icon slot",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AAvs3",
+                      "name": "Row · 16 pt icon slot · value",
+                      "width": 812,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 5 — Icon size and style: 16 is the floor.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mogeM",
+              "name": "Chip row · rules and rejected",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "unr7C",
+                  "name": "Chip panel · rules",
+                  "width": 560,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "X6A9g",
+                      "name": "Chip panel · rules · heading",
+                      "width": 512,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Rules",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "M3rKP1",
+                      "name": "Chip panel · rules · item 1",
+                      "width": 512,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— A chip toggles one filter; it never navigates and never opens a menu.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UEkuX",
+                      "name": "Chip panel · rules · item 2",
+                      "width": 512,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Selection changes fill and ink together, so the state is not colour alone.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "WLAjK",
+                      "name": "Chip panel · rules · item 3",
+                      "width": 512,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— One row, horizontal scroll, no wrap. The selected chip never reorders.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LhO5P",
+                      "name": "Chip panel · rules · item 4",
+                      "width": 512,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— No chevron and no count inside a chip.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JajI3",
+                      "name": "Chip panel · rules · item 5",
+                      "width": 512,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Clear-all and filter counts sit outside the row.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ws5Wq",
+                  "name": "Chip panel · rejected",
+                  "width": 560,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eFr69",
+                      "name": "Chip panel · rejected · heading",
+                      "width": 512,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Rejected, with the reference that proposed it",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Vs01G",
+                      "name": "Chip panel · rejected · item 1",
+                      "width": 512,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Filled black applied-filter pills with a chevron (Klarna): heavier than the primary action, and the chevron makes it a menu.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "T4DYu",
+                      "name": "Chip panel · rejected · item 2",
+                      "width": 512,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Chips with no selected state (Wise): the row cannot show what is filtering.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rnq1B",
+                      "name": "Chip panel · rejected · item 3",
+                      "width": 512,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Icon and label tabs with an underline (Airbnb): navigation, not filtering, and not a chip.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zD9wL",
+              "name": "Chip panel · deferred",
+              "width": 1144,
+              "fill": "#FFFFFF",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ggawb",
+                  "name": "Chip panel · deferred · heading",
+                  "width": 1096,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Deferred: the segmented control",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "BMut1",
+                  "name": "Deferred · body",
+                  "width": 1096,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.5,
+                  "content": "The frozen set pairs a filter chip with a segmented control. They are split here rather than decided together. Search trail: Pixlpin's catalogue answers 404 for ui-elements/tabs, toggles, switches and segmented-controls, and none of the ten shipped screens in ui-elements/badges-chips shows a segmented control. Under the strict standard a near match is not a reference, so the control gets its own pass with a shipped screen plus the HIG and Material 3 pages, and nothing is drawn for it today.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "f72p5M",
+              "name": "Chip panel · open",
+              "width": 1144,
+              "fill": "#FFFFFF",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "SaPC4",
+                  "name": "Chip panel · open · heading",
+                  "width": 1096,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Deliberately open",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "MLHf1",
+                  "name": "Open item 1",
+                  "width": 1096,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Pressed state: no reference shows a pressed chip, and the button precedent does not settle a chip.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "I1BsY",
+                  "name": "Open item 2",
+                  "width": 1096,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Clear-all control, and whether a count badge sits on it.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "WT9BB",
+                  "name": "Open item 3",
+                  "width": 1096,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Whether a long filter row scrolls or collapses behind a Filters button.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "tpIhe",
+                  "name": "Open item 4",
+                  "width": 1096,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Disabled chips, and any chip that is not a toggle.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NuX08",
+              "name": "Chip panel · canvas notes",
+              "width": 1144,
+              "fill": "#FFFFFF",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "bDl0b",
+                  "name": "Chip panel · canvas notes · heading",
+                  "width": 1096,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Canvas notes",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "GhI3r",
+                  "name": "Canvas note 1",
+                  "width": 1096,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Board typeface is Inter, recorded as a proxy in the register under Family 3, \"Canvas typeface substitution — 2026-12-15\". The product renders SF Pro on iOS and Roboto on Android.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ZQQas",
+                  "name": "Canvas note 2",
+                  "width": 1096,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Icon slots are dashed size boxes: Font Awesome Free Classic Solid is the approved set and is not among the canvas icon libraries.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "nmhNI",
+                  "name": "Canvas note 3",
+                  "width": 1096,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Colours are literal values from the approved table; the 37 pre-standard variables in this file stay unbound.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "PIKQU",
+                  "name": "Canvas note 4",
+                  "width": 1096,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Checked as a screenshot, not on a device.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "G99LN",
+              "name": "Chip panel · provenance",
+              "width": 1144,
+              "fill": "#FFFFFF",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BSS48",
+                  "name": "Chip panel · provenance · heading",
+                  "width": 1096,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "References — Pixlpin captures opened before the decision",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "FRe9u",
+                  "name": "Chip provenance row",
+                  "width": 1096,
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "U2CiU",
+                      "name": "Chip ref · Spotify",
+                      "width": 354,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "M8OiA",
+                          "name": "Chip ref · Spotify · capture",
+                          "width": 354,
+                          "height": 764,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-14/spotify-filter-chips.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZGJNu",
+                          "name": "Chip ref · Spotify · app",
+                          "width": 354,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Spotify",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "iz3mB",
+                          "name": "Chip ref · Spotify · what",
+                          "width": 354,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Search, filter chips above results",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ikF5g",
+                          "name": "Chip ref · Spotify · verdict",
+                          "width": 354,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take — the row, and a selected chip that stays put",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zEPFB",
+                      "name": "Chip ref · Klarna",
+                      "width": 354,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MHZn7",
+                          "name": "Chip ref · Klarna · capture",
+                          "width": 354,
+                          "height": 764,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-15/klarna-search-filters.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "V8dkDH",
+                          "name": "Chip ref · Klarna · app",
+                          "width": 354,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Klarna",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "UIsHg",
+                          "name": "Chip ref · Klarna · what",
+                          "width": 354,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Filtered grid, applied pills",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "f0BxS4",
+                          "name": "Chip ref · Klarna · verdict",
+                          "width": 354,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Reject — filled black pills with chevrons",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hJGlE",
+                      "name": "Chip ref · Wise",
+                      "width": 354,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "A0dSd",
+                          "name": "Chip ref · Wise · capture",
+                          "width": 354,
+                          "height": 764,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-14/wise-txn-list.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "J5nGtF",
+                          "name": "Chip ref · Wise · app",
+                          "width": 354,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Wise",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gT6bh",
+                          "name": "Chip ref · Wise · what",
+                          "width": 354,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Outlined filter pills above a list",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "C8rLvD",
+                          "name": "Chip ref · Wise · verdict",
+                          "width": 354,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Part take — the outline, no selected state",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
