@@ -13,7 +13,6 @@
           "y": 200,
           "name": "Text field and select — in review 2026-12-15",
           "width": 1240,
-          "fill": "#F2F4F7",
           "layout": "vertical",
           "gap": 48,
           "padding": 48,
@@ -56,11 +55,8 @@
                   "id": "cVABx",
                   "name": "Panel · default focused error",
                   "width": 340,
-                  "fill": "#FFFFFF",
-                  "cornerRadius": 16,
                   "layout": "vertical",
                   "gap": 16,
-                  "padding": 16,
                   "children": [
                     {
                       "type": "frame",
@@ -270,11 +266,8 @@
                   "id": "fdeqn",
                   "name": "Panel · filled disabled select",
                   "width": 340,
-                  "fill": "#FFFFFF",
-                  "cornerRadius": 16,
                   "layout": "vertical",
                   "gap": 16,
-                  "padding": 16,
                   "children": [
                     {
                       "type": "frame",
@@ -2435,7 +2428,6 @@
           "y": 200,
           "name": "Filter chip — in review 2026-12-15",
           "width": 1240,
-          "fill": "#F2F4F7",
           "layout": "vertical",
           "gap": 48,
           "padding": 48,
@@ -2478,11 +2470,8 @@
                   "id": "EI82Z",
                   "name": "Chip panel · light",
                   "width": 560,
-                  "fill": "#FFFFFF",
-                  "cornerRadius": 16,
                   "layout": "vertical",
                   "gap": 16,
-                  "padding": 16,
                   "children": [
                     {
                       "type": "frame",
@@ -3906,7 +3895,6 @@
           "y": 200,
           "name": "Foundations — in review 2026-12-15",
           "width": 1360,
-          "fill": "#F2F4F7",
           "layout": "vertical",
           "gap": 48,
           "padding": 48,
@@ -5963,188 +5951,197 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided on delegation, 2026-12-11: card 16, compact control 8, pill 999, inline data block 8; a 1 pt hairline inside a group and a 4 pt left rule for schedule rows; borders only where two equal-colour surfaces meet; elevation for sheets and modals only, never a card shadow.",
+                      "content": "Decided on delegation, 2026-12-11: card 16, compact control 8, pill 999, inline data block 8; a 1 pt hairline inside a group and a 4 pt left rule for schedule rows; borders only where two equal-colour surfaces meet; elevation for sheets and modals only, never a card shadow. The three controls sit on a strip of the product's light canvas (#F2F4F7) because a white card cannot be judged against a white page — that strip is the product surface, not a board panel.",
                       "textGrowth": "fixed-width"
                     },
                     {
                       "type": "frame",
-                      "id": "x1MNx",
-                      "name": "Shape · specimens",
-                      "width": 600,
-                      "gap": 24,
+                      "id": "ozcPa",
+                      "name": "Shape · canvas plate",
+                      "fill": "#F2F4F7",
+                      "padding": 24,
                       "children": [
                         {
                           "type": "frame",
-                          "id": "BLkg6",
-                          "name": "Shape · card",
-                          "width": 160,
-                          "layout": "vertical",
-                          "gap": 8,
+                          "id": "x1MNx",
+                          "name": "Shape · specimens",
+                          "width": 600,
+                          "gap": 24,
                           "children": [
                             {
                               "type": "frame",
-                              "id": "a7tLN",
-                              "name": "Shape · card · box",
+                              "id": "BLkg6",
+                              "name": "Shape · card",
                               "width": 160,
-                              "height": 96,
-                              "fill": "#FFFFFF",
-                              "cornerRadius": 16,
                               "layout": "vertical",
                               "gap": 8,
-                              "padding": 12,
                               "children": [
                                 {
+                                  "type": "frame",
+                                  "id": "a7tLN",
+                                  "name": "Shape · card · box",
+                                  "width": 160,
+                                  "height": 96,
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 16,
+                                  "layout": "vertical",
+                                  "gap": 8,
+                                  "padding": 12,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "DMVEJ",
+                                      "name": "Shape · card · text 1",
+                                      "width": 136,
+                                      "fill": "#111827",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 13,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.35,
+                                      "content": "Grouped rows",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "HkLN0",
+                                      "name": "Shape · card · line",
+                                      "width": 136,
+                                      "height": 1,
+                                      "fill": "#E6EAF0"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "u9xGSj",
+                                      "name": "Shape · card · text 2",
+                                      "width": 136,
+                                      "fill": "#5B6472",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.35,
+                                      "content": "Hairline inside",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
                                   "type": "text",
-                                  "id": "DMVEJ",
-                                  "name": "Shape · card · text 1",
-                                  "width": 136,
+                                  "id": "wD2Cy",
+                                  "name": "Shape · card · label",
+                                  "width": 160,
                                   "fill": "#111827",
                                   "fontFamily": "Inter",
                                   "fontSize": 13,
-                                  "fontWeight": "normal",
-                                  "lineHeight": 1.35,
-                                  "content": "Grouped rows",
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.4,
+                                  "content": "Card · 16",
                                   "textGrowth": "fixed-width"
                                 },
                                 {
-                                  "type": "rectangle",
-                                  "id": "HkLN0",
-                                  "name": "Shape · card · line",
-                                  "width": 136,
-                                  "height": 1,
-                                  "fill": "#E6EAF0"
-                                },
-                                {
                                   "type": "text",
-                                  "id": "u9xGSj",
-                                  "name": "Shape · card · text 2",
-                                  "width": 136,
+                                  "id": "N8L95Y",
+                                  "name": "Shape · card · caption",
+                                  "width": 160,
                                   "fill": "#5B6472",
                                   "fontFamily": "Inter",
                                   "fontSize": 11,
                                   "fontWeight": "normal",
-                                  "lineHeight": 1.35,
-                                  "content": "Hairline inside",
+                                  "lineHeight": 1.45,
+                                  "content": "Grouped settings and forms. White on the canvas colour, flat, no shadow — grouping separates it, not an edge.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
                             },
                             {
-                              "type": "text",
-                              "id": "wD2Cy",
-                              "name": "Shape · card · label",
+                              "type": "frame",
+                              "id": "CKeFz",
+                              "name": "Shape · control",
                               "width": 160,
-                              "fill": "#111827",
-                              "fontFamily": "Inter",
-                              "fontSize": 13,
-                              "fontWeight": "600",
-                              "lineHeight": 1.4,
-                              "content": "Card · 16",
-                              "textGrowth": "fixed-width"
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "uGSfD",
+                                  "name": "Shape · control · box",
+                                  "width": 160,
+                                  "height": 96,
+                                  "stroke": "#7D8798",
+                                  "strokeWidth": 1,
+                                  "cornerRadius": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "DD1FH",
+                                  "name": "Shape · control · label",
+                                  "width": 160,
+                                  "fill": "#111827",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.4,
+                                  "content": "Control · 8",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "WONTJ",
+                                  "name": "Shape · control · caption",
+                                  "width": 160,
+                                  "fill": "#5B6472",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.45,
+                                  "content": "The field radius. Buttons are pills, not this.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
                             },
                             {
-                              "type": "text",
-                              "id": "N8L95Y",
-                              "name": "Shape · card · caption",
+                              "type": "frame",
+                              "id": "EGs83",
+                              "name": "Shape · pill",
                               "width": 160,
-                              "fill": "#5B6472",
-                              "fontFamily": "Inter",
-                              "fontSize": 11,
-                              "fontWeight": "normal",
-                              "lineHeight": 1.45,
-                              "content": "Grouped settings and forms. White on the canvas colour, flat, no shadow — grouping separates it, not an edge.",
-                              "textGrowth": "fixed-width"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "CKeFz",
-                          "name": "Shape · control",
-                          "width": 160,
-                          "layout": "vertical",
-                          "gap": 8,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "uGSfD",
-                              "name": "Shape · control · box",
-                              "width": 160,
-                              "height": 96,
-                              "stroke": "#7D8798",
-                              "strokeWidth": 1,
-                              "cornerRadius": 8
-                            },
-                            {
-                              "type": "text",
-                              "id": "DD1FH",
-                              "name": "Shape · control · label",
-                              "width": 160,
-                              "fill": "#111827",
-                              "fontFamily": "Inter",
-                              "fontSize": 13,
-                              "fontWeight": "600",
-                              "lineHeight": 1.4,
-                              "content": "Control · 8",
-                              "textGrowth": "fixed-width"
-                            },
-                            {
-                              "type": "text",
-                              "id": "WONTJ",
-                              "name": "Shape · control · caption",
-                              "width": 160,
-                              "fill": "#5B6472",
-                              "fontFamily": "Inter",
-                              "fontSize": 11,
-                              "fontWeight": "normal",
-                              "lineHeight": 1.45,
-                              "content": "The field radius. Buttons are pills, not this.",
-                              "textGrowth": "fixed-width"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "EGs83",
-                          "name": "Shape · pill",
-                          "width": 160,
-                          "layout": "vertical",
-                          "gap": 8,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "YkiJL",
-                              "name": "Shape · pill · box",
-                              "width": 160,
-                              "height": 96,
-                              "fill": "#315DEB",
-                              "cornerRadius": 48
-                            },
-                            {
-                              "type": "text",
-                              "id": "D97zY",
-                              "name": "Shape · pill · label",
-                              "width": 160,
-                              "fill": "#111827",
-                              "fontFamily": "Inter",
-                              "fontSize": 13,
-                              "fontWeight": "600",
-                              "lineHeight": 1.4,
-                              "content": "Pill · 999",
-                              "textGrowth": "fixed-width"
-                            },
-                            {
-                              "type": "text",
-                              "id": "zU13U",
-                              "name": "Shape · pill · caption",
-                              "width": 160,
-                              "fill": "#5B6472",
-                              "fontFamily": "Inter",
-                              "fontSize": 11,
-                              "fontWeight": "normal",
-                              "lineHeight": 1.45,
-                              "content": "Buttons and inputs. One filled primary per view. 999 sits at half the short side; the canvas draws this corner as an oval.",
-                              "textGrowth": "fixed-width"
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "YkiJL",
+                                  "name": "Shape · pill · box",
+                                  "width": 160,
+                                  "height": 96,
+                                  "fill": "#315DEB",
+                                  "cornerRadius": 48
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "D97zY",
+                                  "name": "Shape · pill · label",
+                                  "width": 160,
+                                  "fill": "#111827",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.4,
+                                  "content": "Pill · 999",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "zU13U",
+                                  "name": "Shape · pill · caption",
+                                  "width": 160,
+                                  "fill": "#5B6472",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.45,
+                                  "content": "Buttons and inputs. One filled primary per view. 999 sits at half the short side; the canvas draws this corner as an oval.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
                             }
                           ]
                         }
