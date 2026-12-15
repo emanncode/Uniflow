@@ -2014,7 +2014,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "Board typeface is Inter, set explicitly as a proxy. The approved face is the platform system typeface — SF Pro on iOS, Roboto on Android. SF Pro is licensed for Apple hardware only, so it is not installed on this Linux machine; Android specimens would use Roboto, which is free.",
+                  "content": "Board typeface is Inter, recorded as a proxy in the register under Family 3, \"Canvas typeface substitution — 2026-12-15\". The product renders the platform system face: SF Pro on iOS, Roboto on Android. Inter is bundled with the canvas and closer to SF Pro than an Android face, and the current stream is iOS-first.",
                   "textGrowth": "fixed-width"
                 },
                 {
