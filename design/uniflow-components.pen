@@ -11,7 +11,7 @@
           "id": "E6FOdB",
           "x": 0,
           "y": 0,
-          "name": "Foundations — approved 2026-12-15",
+          "name": "Foundations",
           "width": 1360,
           "layout": "vertical",
           "gap": 48,
@@ -27,7 +27,7 @@
               "fontSize": 28,
               "fontWeight": "700",
               "lineHeight": 1.2,
-              "content": "Foundations — approved 2026-12-15",
+              "content": "Foundations",
               "textGrowth": "fixed-width"
             },
             {
