@@ -3909,7 +3909,7 @@
               "fontSize": 28,
               "fontWeight": "700",
               "lineHeight": 1.2,
-              "content": "Foundations — in review",
+              "content": "Foundations — approved 2026-12-15 (review record)",
               "textGrowth": "fixed-width"
             },
             {
@@ -3922,7 +3922,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.45,
-              "content": "Reproduced 2026-12-15 from the Notion Foundation Reference Register, Families 1–5. Nothing on this board is decided here: each value is copied from its register section, and the approval state of that section is written beside it. Type, spacing and icon size were approved by the owner on 2026-12-10 and 2026-12-11; colour and shape were decided on delegation on 2026-12-11 — an agent decision, not an owner review.",
+              "content": "Approved by the owner 2026-12-15. This is the review record with its revision history; the approved copy lives in design/uniflow-components.pen as \"Foundations — approved 2026-12-15\". Reproduced from the Notion Foundation Reference Register, Families 1–5: each value is copied from its register section, and the approval state of each section is written beside it.",
               "textGrowth": "fixed-width"
             },
             {
