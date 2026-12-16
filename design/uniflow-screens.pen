@@ -1,0 +1,64 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "DSQXL",
+          "x": 0,
+          "y": 0,
+          "name": "Title plate — UniFlow screens",
+          "width": 760,
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "x3R6Kk",
+              "name": "Screens · title",
+              "width": 760,
+              "fill": "#111827",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "600",
+              "lineHeight": 1.25,
+              "content": "UniFlow screens — nothing approved yet",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "n4SLJ",
+              "name": "Screens · owns",
+              "width": 760,
+              "fill": "#5B6472",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "normal",
+              "lineHeight": 1.5,
+              "content": "Owns composed UniFlow product screens assembled only from settled, approved components in design/uniflow-components.pen.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "fby88",
+              "name": "Screens · status",
+              "width": 760,
+              "fill": "#5B6472",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "normal",
+              "lineHeight": 1.5,
+              "content": "Status: empty. No screen has been composed, reviewed or approved in this file.",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fileToken": "d9e932dc-b798-4d0a-82ba-ebb636f576ca"
+}
