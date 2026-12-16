@@ -14055,6 +14055,2420 @@
               ]
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "CWn4e",
+          "x": 8000,
+          "y": 200,
+          "name": "Notice banner — in review 2026-12-16",
+          "width": 1240,
+          "layout": "vertical",
+          "gap": 48,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "iAY3s",
+              "name": "Notice banner · title",
+              "width": 1144,
+              "fill": "#111827",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "700",
+              "lineHeight": 1.2,
+              "content": "Notice banner — in review 2026-12-16",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "SH79G",
+              "name": "Notice banner · subtitle",
+              "width": 1144,
+              "fill": "#5B6472",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "normal",
+              "lineHeight": 1.33,
+              "content": "Decided 2026-12-16 · references: Coinbase futures notice, Coinbase passkey notice, Coinbase custom alerts card, Airbnb location warning, Quizlet download success (opened 2026-12-16) · in-flow notice for offline, save-failed and one-time states",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "ckMkq",
+              "name": "Notice banner · specimen row",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "M66E1f",
+                  "name": "Notice banner specimens · light",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "r2JHU",
+                      "name": "Notice banner · light 1 offline",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "s4Qmq",
+                          "name": "Notice banner · light 1 offline · main row",
+                          "width": "fill_container",
+                          "height": 94,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "Pn034",
+                              "name": "Notice banner · light 1 offline · 4 pt semantic rule",
+                              "width": 4,
+                              "height": 94,
+                              "fill": "#8A5A00"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "BWic8",
+                              "name": "Notice banner · light 1 offline · content",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                12,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "xMLQE",
+                                  "name": "Notice banner · light 1 offline · glyph slot 20 (wifi-slash)",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "#7D8798",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "y7bjlM",
+                                  "name": "Notice banner · light 1 offline · text stack",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 8,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "V37ON",
+                                      "name": "Notice banner · light 1 offline · title and body",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "elXSu",
+                                          "name": "Notice banner · light 1 offline · title",
+                                          "width": "fill_container",
+                                          "fill": "#111827",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 17,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.29,
+                                          "content": "You're offline",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "eDEd9",
+                                          "name": "Notice banner · light 1 offline · body",
+                                          "width": "fill_container",
+                                          "fill": "#5B6472",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.38,
+                                          "content": "Showing saved timetable data. Changes will sync when you reconnect.",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "RJbWd",
+                                      "name": "Notice banner · light 1 offline · action",
+                                      "width": "fill_container",
+                                      "fill": "#315DEB",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 15,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.33,
+                                      "content": "Retry",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "e2EHI",
+                          "name": "Notice banner · light 1 offline · 1 pt bottom hairline",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#E6EAF0"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kzBtI",
+                      "name": "Notice banner · light 2 save failed",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Wr07Q",
+                          "name": "Notice banner · light 2 save failed · main row",
+                          "width": "fill_container",
+                          "height": 94,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "iCwUi",
+                              "name": "Notice banner · light 2 save failed · 4 pt semantic rule",
+                              "width": 4,
+                              "height": 94,
+                              "fill": "#B42318"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "GPUHb",
+                              "name": "Notice banner · light 2 save failed · content",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                12,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "CPGCI",
+                                  "name": "Notice banner · light 2 save failed · glyph slot 20 (circle-exclamation)",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "#7D8798",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ITqje",
+                                  "name": "Notice banner · light 2 save failed · text stack",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 8,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "bJRWz",
+                                      "name": "Notice banner · light 2 save failed · title and body",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "S9LjlQ",
+                                          "name": "Notice banner · light 2 save failed · title",
+                                          "width": "fill_container",
+                                          "fill": "#111827",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 17,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.29,
+                                          "content": "Status report not saved",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "z2Po5j",
+                                          "name": "Notice banner · light 2 save failed · body",
+                                          "width": "fill_container",
+                                          "fill": "#5B6472",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.38,
+                                          "content": "Your response stays on this device. Check your connection and try again.",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "ckkIq",
+                                      "name": "Notice banner · light 2 save failed · action",
+                                      "width": "fill_container",
+                                      "fill": "#315DEB",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 15,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.33,
+                                      "content": "Try again",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "DxHg4",
+                          "name": "Notice banner · light 2 save failed · 1 pt bottom hairline",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#E6EAF0"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uAoAm",
+                      "name": "Notice banner · light 3 one-time notice",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "IZZO2",
+                          "name": "Notice banner · light 3 one-time notice · main row",
+                          "width": "fill_container",
+                          "height": 94,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "lplXq",
+                              "name": "Notice banner · light 3 one-time notice · 4 pt semantic rule",
+                              "width": 4,
+                              "height": 94,
+                              "fill": "#315DEB"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "LgN8X",
+                              "name": "Notice banner · light 3 one-time notice · content",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                12,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "JHrpl",
+                                  "name": "Notice banner · light 3 one-time notice · glyph slot 20 (circle-info)",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "#7D8798",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "L60m4",
+                                  "name": "Notice banner · light 3 one-time notice · text stack",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 8,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "G5KWzX",
+                                      "name": "Notice banner · light 3 one-time notice · title and body",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "cbKdR",
+                                          "name": "Notice banner · light 3 one-time notice · title",
+                                          "width": "fill_container",
+                                          "fill": "#111827",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 17,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.29,
+                                          "content": "Course selection opens 21 December",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "UfiUx",
+                                          "name": "Notice banner · light 3 one-time notice · body",
+                                          "width": "fill_container",
+                                          "fill": "#5B6472",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.38,
+                                          "content": "You can add or drop courses from 08:00.",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "oyE7B",
+                                      "name": "Notice banner · light 3 one-time notice · action",
+                                      "width": "fill_container",
+                                      "fill": "#315DEB",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 15,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.33,
+                                      "content": "View courses",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "ccubu",
+                                  "name": "Notice banner · light 3 one-time notice · dismiss slot 20 (xmark)",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "#7D8798",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "DheBq",
+                          "name": "Notice banner · light 3 one-time notice · 1 pt bottom hairline",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#E6EAF0"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VW8rQ",
+                      "name": "Notice banner · light 4 compact offline",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "fzFFs",
+                          "name": "Notice banner · light 4 compact offline · main row",
+                          "width": "fill_container",
+                          "height": 46,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "ZzNh9",
+                              "name": "Notice banner · light 4 compact offline · 4 pt semantic rule",
+                              "width": 4,
+                              "height": 46,
+                              "fill": "#8A5A00"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "pcKsU",
+                              "name": "Notice banner · light 4 compact offline · content",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                12,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "A6UYW",
+                                  "name": "Notice banner · light 4 compact offline · glyph slot 20 (wifi-slash)",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "#7D8798",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "C3p4da",
+                                  "name": "Notice banner · light 4 compact offline · text stack",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 8,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "dPll9",
+                                      "name": "Notice banner · light 4 compact offline · title",
+                                      "width": "fill_container",
+                                      "fill": "#111827",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.29,
+                                      "content": "You're offline",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "T3yxWI",
+                          "name": "Notice banner · light 4 compact offline · 1 pt bottom hairline",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#E6EAF0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Z5nnH",
+                  "name": "Notice banner specimens · dark card",
+                  "width": 560,
+                  "fill": "#1C1C1E",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NuqWq",
+                      "name": "Notice banner · dark 1 offline",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "n6qOn",
+                          "name": "Notice banner · dark 1 offline · main row",
+                          "width": "fill_container",
+                          "height": 94,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "HDn67",
+                              "name": "Notice banner · dark 1 offline · 4 pt semantic rule",
+                              "width": 4,
+                              "height": 94,
+                              "fill": "#F5C87A"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "oSDya",
+                              "name": "Notice banner · dark 1 offline · content",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                12,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "X8bBKg",
+                                  "name": "Notice banner · dark 1 offline · glyph slot 20 (wifi-slash)",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "#6B7A90",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "o9qsh",
+                                  "name": "Notice banner · dark 1 offline · text stack",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 8,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "c9H8S",
+                                      "name": "Notice banner · dark 1 offline · title and body",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "R0ZBf",
+                                          "name": "Notice banner · dark 1 offline · title",
+                                          "width": "fill_container",
+                                          "fill": "#F2F4F7",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 17,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.29,
+                                          "content": "You're offline",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "kZUQk",
+                                          "name": "Notice banner · dark 1 offline · body",
+                                          "width": "fill_container",
+                                          "fill": "#A6ADBB",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.38,
+                                          "content": "Showing saved timetable data. Changes will sync when you reconnect.",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "SQlzU",
+                                      "name": "Notice banner · dark 1 offline · action",
+                                      "width": "fill_container",
+                                      "fill": "#9CB2FF",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 15,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.33,
+                                      "content": "Retry",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "fV5RQ",
+                          "name": "Notice banner · dark 1 offline · 1 pt bottom hairline",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#33363B"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "I5YBA",
+                      "name": "Notice banner · dark 2 save failed",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "P6M9UN",
+                          "name": "Notice banner · dark 2 save failed · main row",
+                          "width": "fill_container",
+                          "height": 112,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "mZVEa",
+                              "name": "Notice banner · dark 2 save failed · 4 pt semantic rule",
+                              "width": 4,
+                              "height": 112,
+                              "fill": "#FF9A90"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "iq8IW",
+                              "name": "Notice banner · dark 2 save failed · content",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                12,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "CB3Dt",
+                                  "name": "Notice banner · dark 2 save failed · glyph slot 20 (circle-exclamation)",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "#6B7A90",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "fEAFf",
+                                  "name": "Notice banner · dark 2 save failed · text stack",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 8,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "LwKt3",
+                                      "name": "Notice banner · dark 2 save failed · title and body",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "p4DfDl",
+                                          "name": "Notice banner · dark 2 save failed · title",
+                                          "width": "fill_container",
+                                          "fill": "#F2F4F7",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 17,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.29,
+                                          "content": "Status report not saved",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "YXPJo",
+                                          "name": "Notice banner · dark 2 save failed · body",
+                                          "width": "fill_container",
+                                          "fill": "#A6ADBB",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.38,
+                                          "content": "Your response stays on this device. Check your connection and try again.",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "TRgN4",
+                                      "name": "Notice banner · dark 2 save failed · action",
+                                      "width": "fill_container",
+                                      "fill": "#9CB2FF",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 15,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.33,
+                                      "content": "Try again",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "E1bK6w",
+                          "name": "Notice banner · dark 2 save failed · 1 pt bottom hairline",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#33363B"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "khjxG",
+                      "name": "Notice banner · dark 3 one-time notice",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "GCLRG",
+                          "name": "Notice banner · dark 3 one-time notice · main row",
+                          "width": "fill_container",
+                          "height": 94,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "Wntax",
+                              "name": "Notice banner · dark 3 one-time notice · 4 pt semantic rule",
+                              "width": 4,
+                              "height": 94,
+                              "fill": "#9CB2FF"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Y3okG",
+                              "name": "Notice banner · dark 3 one-time notice · content",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                12,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "pNdC8",
+                                  "name": "Notice banner · dark 3 one-time notice · glyph slot 20 (circle-info)",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "#6B7A90",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Ic07a",
+                                  "name": "Notice banner · dark 3 one-time notice · text stack",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 8,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "pcDPw",
+                                      "name": "Notice banner · dark 3 one-time notice · title and body",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "WhmNT",
+                                          "name": "Notice banner · dark 3 one-time notice · title",
+                                          "width": "fill_container",
+                                          "fill": "#F2F4F7",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 17,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.29,
+                                          "content": "Course selection opens 21 December",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "ybEgg",
+                                          "name": "Notice banner · dark 3 one-time notice · body",
+                                          "width": "fill_container",
+                                          "fill": "#A6ADBB",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.38,
+                                          "content": "You can add or drop courses from 08:00.",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "gAFED",
+                                      "name": "Notice banner · dark 3 one-time notice · action",
+                                      "width": "fill_container",
+                                      "fill": "#9CB2FF",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 15,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.33,
+                                      "content": "View courses",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "srtai",
+                                  "name": "Notice banner · dark 3 one-time notice · dismiss slot 20 (xmark)",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "#6B7A90",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "zlmjS",
+                          "name": "Notice banner · dark 3 one-time notice · 1 pt bottom hairline",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#33363B"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BQTKT",
+                      "name": "Notice banner · dark 4 compact offline",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "a7QCf6",
+                          "name": "Notice banner · dark 4 compact offline · main row",
+                          "width": "fill_container",
+                          "height": 46,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "swwj0",
+                              "name": "Notice banner · dark 4 compact offline · 4 pt semantic rule",
+                              "width": 4,
+                              "height": 46,
+                              "fill": "#F5C87A"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "k0yl0f",
+                              "name": "Notice banner · dark 4 compact offline · content",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                12,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "KkC9o",
+                                  "name": "Notice banner · dark 4 compact offline · glyph slot 20 (wifi-slash)",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "#6B7A90",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "FePFq",
+                                  "name": "Notice banner · dark 4 compact offline · text stack",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 8,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "KVVJm",
+                                      "name": "Notice banner · dark 4 compact offline · title",
+                                      "width": "fill_container",
+                                      "fill": "#F2F4F7",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.29,
+                                      "content": "You're offline",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "wmETF",
+                          "name": "Notice banner · dark 4 compact offline · 1 pt bottom hairline",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#33363B"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VHgee",
+              "name": "Notice banner · specimen captions",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "h5nym",
+                  "name": "Notice banner caption · light",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wl01a",
+                      "name": "Notice banner caption · light heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Light — offline, save failed, one-time notice, compact",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "h6tBU",
+                      "name": "Notice banner caption · light note",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Offline: warning rule #8A5A00, 20 pt dashed wifi-slash slot, no X. Save failed: danger rule #B42318, circle-exclamation slot, no X. One-time: accent rule #315DEB, circle-info slot, 20 pt dashed xmark slot. Compact: 46 pt (12 + 22 + 12), clears the 44 pt floor. No fill, radius or shadow — the 4 pt left rule and 1 pt #E6EAF0 bottom hairline only.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ttGkJ",
+                  "name": "Notice banner caption · dark",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "S9diS",
+                      "name": "Notice banner caption · dark heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Dark — same anatomy on #1C1C1E",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "f6PVj",
+                      "name": "Notice banner caption · dark note",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Warning #F5C87A, danger #FF9A90, accent #9CB2FF; title #F2F4F7, body #A6ADBB, action #9CB2FF; hairline #33363B; glyph slots #6B7A90. Surface is the approved card dark #1C1C1E (padding 24). No banner fill, tint or shadow.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ByRDD",
+              "name": "Notice banner · value sources",
+              "width": 1144,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "KC9nW",
+                  "name": "Notice banner · value sources heading",
+                  "width": 1144,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Where each value comes from",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "Infbt",
+                  "name": "Source · Placement — in-flow under header",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XS5IH",
+                      "name": "Source · Placement — in-flow under header · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Placement — in-flow under header",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pAeXc",
+                      "name": "Source · Placement — in-flow under header · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-16: directly under the screen header, full-bleed, pushes content down. Coinbase futures places the notice in flow under the header; Quizlet's download strip pushes content down. Rejected floating overlay (Airbnb) and toast/modal.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UXsYo",
+                  "name": "Source · One notice — priority order",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "i8r3r",
+                      "name": "Source · One notice — priority order · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "One notice — priority order",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mm7nP",
+                      "name": "Source · One notice — priority order · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-16: one notice per screen; danger > warning > info; never stack. Prevents multiple banners consuming the viewport and competing for action.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "O0KJ6X",
+                  "name": "Source · Rule — 4 pt semantic left rule",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "N39Cy",
+                      "name": "Source · Rule — 4 pt semantic left rule · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Rule — 4 pt semantic left rule",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rjUdD",
+                      "name": "Source · Rule — 4 pt semantic left rule · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 1/2: 4 pt left rule; semantic ink warning #8A5A00 / #F5C87A, danger #B42318 / #FF9A90, accent #315DEB / #9CB2FF. Coinbase futures carries a 4 pt left rule; Apple Calendar and Weeklie use the same left-rule language.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NU2ch",
+                  "name": "Source · Surface — no fill, no card",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mmYBF",
+                      "name": "Source · Surface — no fill, no card · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Surface — no fill, no card",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yfCrQ",
+                      "name": "Source · Surface — no fill, no card · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-16: no fill, tint, radius or shadow; the page surface shows through. No warning, danger or success tint tokens are approved. Rejected Coinbase passkey tint, Coinbase alerts card, Airbnb floating card and Quizlet filled/shadowed bar.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jjYlN",
+                  "name": "Source · Separator — 1 pt bottom hairline",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "lvi5c",
+                      "name": "Source · Separator — 1 pt bottom hairline · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Separator — 1 pt bottom hairline",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nju52",
+                      "name": "Source · Separator — 1 pt bottom hairline · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 1: Separator, decorative #E6EAF0 light / #33363B dark. One hairline at the bottom of the strip; no border around the sides.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Fgi28",
+                  "name": "Source · Size — height and padding",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "o3XKh",
+                      "name": "Source · Size — height and padding · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Size — height and padding",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ot8tE",
+                      "name": "Source · Size — height and padding · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-16: 16 pt inline padding after the rule and 16 trailing, 12 top/bottom; minimum 44 pt without body (drawn compact at 46 = 12 + 22 + 12). 20 pt icon slot with 8 pt gap to text. Action and dismiss hit regions 44 pt iOS / 48 dp Android.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NSJEx",
+                  "name": "Source · Title — Body 17/22 semibold",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xUQlP",
+                      "name": "Source · Title — Body 17/22 semibold · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Title — Body 17/22 semibold",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JHteB",
+                      "name": "Source · Title — Body 17/22 semibold · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 3: primary ink #111827 / #F2F4F7. Title names the condition in one line, e.g. 'You're offline' or 'Status report not saved'.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FuNzS",
+                  "name": "Source · Body — Footnote 13/18 regular",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZqJ9Z",
+                      "name": "Source · Body — Footnote 13/18 regular · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Body — Footnote 13/18 regular",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "U2oor",
+                      "name": "Source · Body — Footnote 13/18 regular · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 3: secondary ink #5B6472 / #A6ADBB; explains what happens and what to do next; wraps freely, never truncated.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "O3v92",
+                  "name": "Source · Action — one text action",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "I6gDV",
+                      "name": "Source · Action — one text action · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Action — one text action",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uiAU7",
+                      "name": "Source · Action — one text action · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-16: optional, max one, on its own line, Subhead 15/20 semibold accent ink #315DEB / #9CB2FF; danger ink only for destructive actions. Coinbase futures and passkey use text actions; Quizlet uses none.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GDrnW",
+                  "name": "Source · Dismiss — one-time only",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "t4KJi",
+                      "name": "Source · Dismiss — one-time only · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Dismiss — one-time only",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QlmSc",
+                      "name": "Source · Dismiss — one-time only · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-16: 20 pt xmark slot (dashed) in a 44/48 target, only for one-time notices; never for live offline or save-failed states. Coinbase alerts card and Airbnb warning show X dismiss; Coinbase futures and Quizlet strips do not.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "B7mHe",
+                  "name": "Source · Icon — 20 pt semantic glyph",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pZ5Hh",
+                      "name": "Source · Icon — 20 pt semantic glyph · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Icon — 20 pt semantic glyph",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "fsRIz",
+                      "name": "Source · Icon — 20 pt semantic glyph · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 5: 20 pt inline slot, 8 pt gap. Font Awesome Free Classic Solid: wifi-slash (offline), circle-exclamation (save failed), circle-info (one-time), xmark (dismiss), drawn as dashed 20 pt boxes because the approved glyphs are not in the canvas library.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ANqE3",
+                  "name": "Source · Copy — draft examples",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BShj9",
+                      "name": "Source · Copy — draft examples · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Copy — draft examples",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "m62h6s",
+                      "name": "Source · Copy — draft examples · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Draft labels for the notice states: offline 'You're offline' / 'Showing saved timetable data. Changes will sync when you reconnect.' + Retry; save failed 'Status report not saved' / 'Your response stays on this device. Check your connection and try again.' + Try again; one-time 'Course selection opens 21 December' / 'You can add or drop courses from 08:00.' + View courses + dismiss X.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wMtxQ",
+              "name": "Notice banner · rules and rejected",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "T0Kgg",
+                  "name": "Notice banner panel · rules",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "M6jHj",
+                      "name": "Notice banner panel · rules heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Rules",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LV0j6",
+                      "name": "Notice banner panel · rules · item 1",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— In-flow strip directly under the screen header, full-bleed; pushes content down; never floats over content or replaces the header.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "q6FGVJ",
+                      "name": "Notice banner panel · rules · item 2",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— One notice per screen; if several conditions hold, show only the highest priority: danger > warning > info; never stack.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "A0eSfR",
+                      "name": "Notice banner panel · rules · item 3",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— No fill, tint, radius or shadow: the page surface shows through; 4 pt semantic left rule and 1 pt bottom hairline carry the boundary.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "A7muos",
+                      "name": "Notice banner panel · rules · item 4",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— 16 pt inline padding after the rule and 16 trailing, 12 top/bottom; min height 44 pt without body; 20 pt glyph with 8 pt gap; text stack.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Q9yLq6",
+                      "name": "Notice banner panel · rules · item 5",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Title Body 17/22 semibold primary ink; body Footnote 13/18 regular secondary; optional one text action on its own line, Subhead 15/20 semibold accent ink (danger only for destructive).",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wASu1",
+                      "name": "Notice banner panel · rules · item 6",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Dismiss X only for one-time notices, in a 20 pt slot inside a 44/48 hit region; live offline and save-failed notices never show a dismiss X.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "e9bFGf",
+                      "name": "Notice banner panel · rules · item 7",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Offline: warning rule + wifi-slash glyph, optional Retry. Save failed: danger rule + circle-exclamation glyph + Try again. One-time: accent rule + circle-info glyph, optional action, dismiss X.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "s4nmZ",
+                      "name": "Notice banner panel · rules · item 8",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Copy is draft until workflow copy review; the notice never truncates its body.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "v8f9hK",
+                  "name": "Notice banner panel · rejected",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "V9JFq",
+                      "name": "Notice banner panel · rejected heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Rejected",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AY37u",
+                      "name": "Notice banner panel · rejected · item 1",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Floating rounded notice card overlaying content (Airbnb): conflicts with sheet-only elevation and can hide controls the user needs to act.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "S8P2OQ",
+                      "name": "Notice banner panel · rejected · item 2",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Full-width semantic tint fill (Coinbase passkey): warning, danger and success tint tokens are not approved; colour would also become the sole tone carrier.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gmGKW",
+                      "name": "Notice banner panel · rejected · item 3",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Rounded dismissible content card (Coinbase custom alerts): cards are only for grouped settings/forms; a notice is a state strip, not a content card.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "k1WcJ",
+                      "name": "Notice banner panel · rejected · item 4",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Filled, shadowed top bar (Quizlet): elevation is sheet-only; the left rule and hairline are enough.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lMPS1",
+                      "name": "Notice banner panel · rejected · item 5",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Stacked notices or multiple actions: one notice, one action max, by fixed priority.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "f1URQa",
+                      "name": "Notice banner panel · rejected · item 6",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Modal dialog or transient toast for offline or save failure: modal blocks work and toast disappears; the state must stay visible until resolved.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wZTcK",
+                      "name": "Notice banner panel · rejected · item 7",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Dismiss X on live offline or save-failed states: hiding an unresolved condition loses the only recovery cue.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "iNRfQ",
+                      "name": "Notice banner panel · rejected · item 8",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Tinting-only tone cue: every tone pairs semantic ink with a named glyph and explicit title copy.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Kprhe",
+              "name": "Notice banner panel · open",
+              "width": 1144,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "B8gkgp",
+                  "name": "Notice banner panel · open heading",
+                  "width": 1144,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Open",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "A6Kt8a",
+                  "name": "Notice banner panel · open · item 1",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Semantic role map: warning, danger and success tint tokens are not approved; no tinted notice variant can be drawn until they are.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "wvpFw",
+                  "name": "Notice banner panel · open · item 2",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Whether offline offers a manual Retry action or relies on automatic sync; drawn with optional Retry.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "jXl2N",
+                  "name": "Notice banner panel · open · item 3",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Whether one-time notices ever use a filled or tonal button instead of a text action; text action held for now.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "GIHGo",
+                  "name": "Notice banner panel · open · item 4",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Copy labels for the three states and the compact variant are drafts pending workflow copy review.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "vNboq",
+                  "name": "Notice banner panel · open · item 5",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Font Awesome glyph names are proposed and drawn as dashed 20 pt boxes; confirm final glyph mapping in the icon pass.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "GDMgw",
+                  "name": "Notice banner panel · open · item 6",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Native line wrap and Dynamic Type / Android font-scaling behaviour; drawn complete in Inter on Linux, not device-tested.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "TgO9h",
+                  "name": "Notice banner panel · open · item 7",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Android edge-to-edge inset placement under the header; the shared kit currently covers iPhone only.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "d9sh9G",
+              "name": "Notice banner panel · canvas notes",
+              "width": 1144,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BD9PO",
+                  "name": "Notice banner panel · canvas notes heading",
+                  "width": 1144,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Canvas notes",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "q7KRV",
+                  "name": "Notice banner panel · canvas notes · item 1",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Drawn in Inter as the canvas proxy for the platform system face (Linux; SF Pro not available). Hierarchy, wrapping and tone pairings are judged at board scale only.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "R6m3jr",
+                  "name": "Notice banner panel · canvas notes · item 2",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Light specimens sit directly on the canvas; dark specimens sit on the approved Surface, card dark #1C1C1E at radius 16. No banner paints a fill, so the product surface shows through — the specimens are the rule, hairline, glyph slots and text only.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "pAtfz",
+                  "name": "Notice banner panel · canvas notes · item 3",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Dashed boxes are 20 pt glyph size boxes: Font Awesome Free Classic Solid is the approved set and its glyphs are not in the canvas icon libraries; intended glyph names are written in the captions and notes.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "OGhE2",
+                  "name": "Notice banner panel · canvas notes · item 4",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— The dismiss specimen draws the 20 pt xmark slot inside the 16 pt trailing padding; its 44 pt hit region and the action hit region 44/48 are recorded behaviour, not drawn chrome.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "nPnak",
+                  "name": "Notice banner panel · canvas notes · item 5",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— This board records a new 2026-12-16 decision under the strict reference standard from five Pixlpin shipped screens; nothing is promoted until owner approval.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "mkFO7",
+                  "name": "Notice banner panel · canvas notes · item 6",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Checked as a rendered screenshot at board scale only; no device, Dynamic Type, increased-contrast or Android scaling check is claimed.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "IBRKu",
+              "name": "Notice banner panel · provenance",
+              "width": 1144,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rG8jY",
+                  "name": "Notice banner panel · provenance heading",
+                  "width": 1144,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Provenance — captures opened 2026-12-16",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "fNYBx",
+                  "name": "Notice banner panel · provenance note",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "References are shipped screens, not drawings; all five files were opened and viewed on 2026-12-16 before this board was drawn. Pixlpin term pages expose the captures but no screen-level deep link; app feeds, term pages and media URLs are recorded in design/references/manifest-2026-12-16.md.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "zesjo",
+                  "name": "Notice banner provenance row 1",
+                  "width": 1144,
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sZrlH",
+                      "name": "Notice ref · Coinbase (iOS) — error feed",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "W6CSmq",
+                          "name": "Notice ref · Coinbase (iOS) — error feed · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-16/coinbase-futures-notice-ppda4zy9.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "hHibb",
+                          "name": "Notice ref · Coinbase (iOS) — error feed · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Coinbase (iOS) — error feed",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "csKuD",
+                          "name": "Notice ref · Coinbase (iOS) — error feed · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Dark in-flow notice under the header: info glyph, bold title, body and 'View eligibility' text action; a blue-grey strip below carries a 4 pt accent left rule, one-line bold statement and detail.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "yJcE0",
+                          "name": "Notice ref · Coinbase (iOS) — error feed · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take — in-flow under header, icon + title + body + text action, 4 pt left rule. Reject the blue-grey strip fill (no tint tokens).",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KoLmf",
+                      "name": "Notice ref · Coinbase (iOS) — error feed",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "DVdje",
+                          "name": "Notice ref · Coinbase (iOS) — error feed · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-16/coinbase-passkey-notice-pp0annne.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "Exut6",
+                          "name": "Notice ref · Coinbase (iOS) — error feed · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Coinbase (iOS) — error feed",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "bTzIW",
+                          "name": "Notice ref · Coinbase (iOS) — error feed · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Light full-width pale danger-tint notice under tabs: danger shield glyph, bold title, body and two text actions.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IQj7c",
+                          "name": "Notice ref · Coinbase (iOS) — error feed · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take icon + title + body + text action hierarchy. Reject full-width tint fill — no approved warning or danger tint tokens.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "udLBN",
+                      "name": "Notice ref · Coinbase (iOS) — notifications feed",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pn9th",
+                          "name": "Notice ref · Coinbase (iOS) — notifications feed · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-16/coinbase-custom-alerts-card-ppetkrvw.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "L6vTf",
+                          "name": "Notice ref · Coinbase (iOS) — notifications feed · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Coinbase (iOS) — notifications feed",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "jMBNh",
+                          "name": "Notice ref · Coinbase (iOS) — notifications feed · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Light rounded dismissible card in a notifications list: title, body, illustration and X.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IlqrN",
+                          "name": "Notice ref · Coinbase (iOS) — notifications feed · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take dismiss X for one-time notices only. Reject rounded card and illustration — cards are for grouped settings/forms.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "L0GxTU",
+                  "name": "Notice banner provenance row 2",
+                  "width": 1144,
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "k9nhd",
+                      "name": "Notice ref · Airbnb (iOS) — error feed",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ATWvx",
+                          "name": "Notice ref · Airbnb (iOS) — error feed · capture",
+                          "width": 360,
+                          "height": 808,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-16/airbnb-location-warning-pph2gr5p.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "C4zju",
+                          "name": "Notice ref · Airbnb (iOS) — error feed · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Airbnb (iOS) — error feed",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "SNzWS",
+                          "name": "Notice ref · Airbnb (iOS) — error feed · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Light floating rounded warning card above a sticky primary: filled danger circle glyph, bold title, body and X, overlaying content.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Sv2gc",
+                          "name": "Notice ref · Airbnb (iOS) — error feed · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take danger glyph + title + body and dismiss affordance. Reject floating overlay — sheet-only elevation; obscures controls.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y6uvQ",
+                      "name": "Notice ref · Quizlet (iOS) — offline/downloads feed",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "H7IlPH",
+                          "name": "Notice ref · Quizlet (iOS) — offline/downloads feed · capture",
+                          "width": 360,
+                          "height": 808,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-16/quizlet-download-success-ppagcjrq.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "uCbUQ",
+                          "name": "Notice ref · Quizlet (iOS) — offline/downloads feed · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Quizlet (iOS) — offline/downloads feed",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qz2oL",
+                          "name": "Notice ref · Quizlet (iOS) — offline/downloads feed · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Light top in-flow success strip with outline success glyph and one sentence; pushes content down.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ajyMv",
+                          "name": "Notice ref · Quizlet (iOS) — offline/downloads feed · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take in-flow strip pushing content down and compact one-line form. Reject fill and shadow — no approved success tint token.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
