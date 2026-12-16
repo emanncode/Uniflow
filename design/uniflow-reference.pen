@@ -6734,6 +6734,2105 @@
               ]
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "Xbj1Z",
+          "x": 2800,
+          "y": 200,
+          "name": "Button set — in review 2026-12-16",
+          "width": 1240,
+          "layout": "vertical",
+          "gap": 48,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "v8s5D",
+              "name": "Button set · title",
+              "width": 1144,
+              "fill": "#111827",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "700",
+              "lineHeight": 1.2,
+              "content": "Button set — in review",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "qAr0T",
+              "name": "Button set · subtitle",
+              "width": 1144,
+              "fill": "#5B6472",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "normal",
+              "lineHeight": 1.33,
+              "content": "Decided 2026-12-14 from Pixlpin evidence, replacing the 2026-12-11 decision; redrawn 2026-12-16 in the current canvas composition. Nothing is newly decided here. Foundations and their approval state are on the Foundations board on this canvas.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "J2VdZ",
+              "name": "Button set · specimen row",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bvB4t",
+                  "name": "Button specimens · light",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nLOEe",
+                      "name": "Button row · light large primary states",
+                      "width": 560,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "aW4QI",
+                          "name": "Button · light primary",
+                          "height": 48,
+                          "fill": "#315DEB",
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "G1VWE",
+                              "name": "Button · light primary · label",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2941176470588236,
+                              "content": "Continue"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "V28851",
+                          "name": "Button · light primary pressed",
+                          "height": 48,
+                          "fill": "#2749BC",
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Qgifq",
+                              "name": "Button · light primary pressed · label",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2941176470588236,
+                              "content": "Continue"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iPaut",
+                          "name": "Button · light primary disabled",
+                          "height": 48,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "IF2eJ",
+                              "name": "Button · light primary disabled · label",
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2941176470588236,
+                              "content": "Continue"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f8PG9o",
+                      "name": "Button row · light secondary and text action",
+                      "width": 560,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qM8nb",
+                          "name": "Button · light secondary tonal",
+                          "height": 48,
+                          "fill": "#E8EEFF",
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "zurjq",
+                              "name": "Button · light secondary tonal · label",
+                              "fill": "#315DEB",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2941176470588236,
+                              "content": "Save draft"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Tgoze",
+                          "name": "Button · light text destructive",
+                          "height": 48,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "XRXsJ",
+                              "name": "Button · light text destructive · label",
+                              "fill": "#B42318",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2941176470588236,
+                              "content": "Delete timetable"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "a8Ci07",
+                      "name": "Button row · light inline",
+                      "width": 560,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ixYp8",
+                          "name": "Button · light inline primary",
+                          "height": 32,
+                          "fill": "#315DEB",
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "K6WCxS",
+                              "name": "Button · light inline primary · label",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3333333333333333,
+                              "content": "Edit"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "yRDuW",
+                          "name": "Button · light inline secondary tonal",
+                          "height": 32,
+                          "fill": "#E8EEFF",
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "r9Lt0a",
+                              "name": "Button · light inline secondary tonal · label",
+                              "fill": "#315DEB",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3333333333333333,
+                              "content": "Cancel"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "G4hbC",
+                          "name": "Button · light inline disabled",
+                          "height": 32,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "N9BtcA",
+                              "name": "Button · light inline disabled · label",
+                              "fill": "#5B6472",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3333333333333333,
+                              "content": "Save"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "y71OX",
+                  "name": "Button specimens · dark card",
+                  "width": 560,
+                  "fill": "#1C1C1E",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "OqY4O",
+                      "name": "Button row · dark large",
+                      "width": 512,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "kAqcf",
+                          "name": "Button · dark primary",
+                          "height": 48,
+                          "fill": "#9CB2FF",
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "pdiwj",
+                              "name": "Button · dark primary · label",
+                              "fill": "#111827",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2941176470588236,
+                              "content": "Continue"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "L7Xp3L",
+                          "name": "Button · dark secondary outlined",
+                          "height": 48,
+                          "stroke": "#6B7A90",
+                          "strokeWidth": 1,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "D45giI",
+                              "name": "Button · dark secondary outlined · label",
+                              "fill": "#F2F4F7",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2941176470588236,
+                              "content": "Save draft"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Z3HmC8",
+                          "name": "Button · dark primary disabled",
+                          "height": 48,
+                          "fill": "#33363B",
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "zdp7W",
+                              "name": "Button · dark primary disabled · label",
+                              "fill": "#A6ADBB",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2941176470588236,
+                              "content": "Continue"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "V61y1D",
+                      "name": "Button row · dark text action",
+                      "width": 512,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "e2xicp",
+                          "name": "Button · dark text destructive",
+                          "height": 48,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Uugce",
+                              "name": "Button · dark text destructive · label",
+                              "fill": "#FF9A90",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2941176470588236,
+                              "content": "Delete timetable"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Cn7GJ",
+                      "name": "Button row · dark inline",
+                      "width": 512,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "rhLRi",
+                          "name": "Button · dark inline primary",
+                          "height": 32,
+                          "fill": "#9CB2FF",
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "xBfy5",
+                              "name": "Button · dark inline primary · label",
+                              "fill": "#111827",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3333333333333333,
+                              "content": "Edit"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "u9If8J",
+                          "name": "Button · dark inline secondary outlined",
+                          "height": 32,
+                          "stroke": "#6B7A90",
+                          "strokeWidth": 1,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bMSCu",
+                              "name": "Button · dark inline secondary outlined · label",
+                              "fill": "#F2F4F7",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3333333333333333,
+                              "content": "Cancel"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AGW6Z",
+              "name": "Button set · specimen captions",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "w2GKC9",
+                  "name": "Button caption · light",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KzonC",
+                      "name": "Button caption · light heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Light — large 48: primary, pressed, disabled, tonal secondary, text action; inline 32 below",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IvDRD",
+                      "name": "Button caption · light note",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Primary #315DEB with white label 5.39:1; pressed #2749BC with white 7.59:1 and no shadow or size change; disabled #E6EAF0 with #5B6472 4.95:1. Secondary is tonal on light surfaces: #E8EEFF fill with #315DEB label 4.65:1. Destructive stays a text action in danger ink #B42318, no container. Inline is 32 tall; its hit region is padded to 44 pt iOS / 48 dp Android.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YrjV6",
+                  "name": "Button caption · dark",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CBXXE",
+                      "name": "Button caption · dark heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Dark — large 48: primary, outlined secondary, disabled, text action; inline 32 below",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UhZ0b",
+                      "name": "Button caption · dark note",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Primary #9CB2FF with #111827 label 8.64:1. Secondary is outlined, not tonal: 1 pt #6B7A90 border with #F2F4F7 label, because a tonal #1B2233 fill on the #1C1C1E card is not visible. Disabled #33363B with #A6ADBB 5.38:1, carried from the 2026-12-11 pairs. Danger text action #FF9A90, no container. The rounded dark rectangle is the product's dark card surface, not a board panel.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HvRpc",
+              "name": "Button set · value sources",
+              "width": 1144,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "mqsAx",
+                  "name": "Button panel · value sources heading",
+                  "width": 1144,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Where each value comes from",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "rTk4m",
+                  "name": "Row · Shape — pill 999",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Mw4hA",
+                      "name": "Row · Shape — pill 999 · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Shape — pill 999",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mDftO",
+                      "name": "Row · Shape — pill 999 · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-14 from Pixlpin evidence; replaces the 2026-12-11 radius 12/8. Foundation, Family 2 — Shape: pill 999, drawn as a capsule at every height.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EeGEW",
+                  "name": "Row · Size — 48 / 32",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DWIqe",
+                      "name": "Row · Size — 48 / 32 · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Size — 48 / 32",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "sjAeN",
+                      "name": "Row · Size — 48 / 32 · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-14: 48 pt large, 32 pt inline. 48 satisfies Apple's 44 pt minimum and Material 3's 48 dp; the inline hit region is padded to 44 pt iOS / 48 dp Android (Foundation, Family 4 — Spacing).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "V2ySVv",
+                  "name": "Row · Label typography",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "waTsS",
+                      "name": "Row · Label typography · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Label typography",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gLpJz",
+                      "name": "Row · Label typography · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Carried from the 2026-12-11 decision: large label Headline 17/22 semibold; inline label Subhead 15/20 semibold (Foundation, Family 3 — Type). The semantic role map is still open; no fourth habit is invented here.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CtGCL",
+                  "name": "Row · Horizontal padding",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Z1buqm",
+                      "name": "Row · Horizontal padding · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Horizontal padding",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "y51Ynu",
+                      "name": "Row · Horizontal padding · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Large: 24 pt, recorded 2026-12-11. Inline: drawn at 16 pt; the 2026-12-14 record does not state inline padding. Flagged as unrecorded rather than claimed as a decision.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SNLjN",
+                  "name": "Row · Primary — light",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "QiPyE",
+                      "name": "Row · Primary — light · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Primary — light",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yAxSY",
+                      "name": "Row · Primary — light · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 1 — Accent, functional #315DEB with white label 5.39:1. Pressed darkens the fill to #2749BC, white 7.59:1 (2026-12-11 pair); no shadow, no size change.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bzaHT",
+                  "name": "Row · Primary — dark",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "q9fks",
+                      "name": "Row · Primary — dark · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Primary — dark",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "w1pr8",
+                      "name": "Row · Primary — dark · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Accent dark #9CB2FF with #111827 label, 8.64:1, the pair recorded in the 2026-12-11 button decision. Family 1 records 9.22:1 dark without naming the ink; the difference is flagged on the reopen list. Dark pressed fill is not recorded and is not drawn.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UcHTJ",
+                  "name": "Row · Secondary — light",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "w2Sd6",
+                      "name": "Row · Secondary — light · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Secondary — light",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "u1dhU",
+                      "name": "Row · Secondary — light · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-14: tonal on light surfaces. Drawn from Family 1 with the accent tint #E8EEFF fill and accent ink #315DEB, 4.65:1.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NMmhE",
+                  "name": "Row · Secondary — dark",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "aO4z9",
+                      "name": "Row · Secondary — dark · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Secondary — dark",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ss0sF",
+                      "name": "Row · Secondary — dark · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-14: outlined in dark, because a tonal secondary at #1B2233 on the #1C1C1E card is not visible. Drawn as 1 pt state-bearing border #6B7A90 with primary ink #F2F4F7 (Family 1), the 2026-12-11 outlined anatomy.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fX5Gq",
+                  "name": "Row · Disabled and loading",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PrCIr",
+                      "name": "Row · Disabled and loading · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Disabled and loading",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZROrp",
+                      "name": "Row · Disabled and loading · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-14: fill #E6EAF0, label #5B6472, 4.95:1; loading keeps its label and disables the control. Dark disabled uses the 2026-12-11 pair #A6ADBB on #33363B, 5.38:1; the 2026-12-14 record states only the light pair.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "e5z0M",
+                  "name": "Row · Text action and destructive",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nqXnv",
+                      "name": "Row · Text action and destructive · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Text action and destructive",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NTeoV",
+                      "name": "Row · Text action and destructive · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-14: text action is lowest emphasis, no container; destructive stays a text action in danger ink. Drawn in Family 1 danger #B42318 light / #FF9A90 dark. The ink of a non-destructive text action is open, so none is drawn.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "z8PhJ",
+                  "name": "Row · Tap region",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "AAD5m",
+                      "name": "Row · Tap region · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Tap region",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "cgHr4",
+                      "name": "Row · Tap region · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Foundation, Family 4: 44 pt iOS / 48 dp Android. The 32 pt inline button and the text action keep a padded hit region; the visible control stays 32.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "H69V5A",
+              "name": "Button set · rules and rejected",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "B0DSG",
+                  "name": "Button panel · rules",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "t8VXK",
+                      "name": "Button panel · rules heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Rules",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "V3SlZx",
+                      "name": "Button panel · rules · item 1",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— One filled primary per view. Everything else is secondary or a text action.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "w75Haq",
+                      "name": "Button panel · rules · item 2",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Pill radius 999 at every size; large 48, inline 32.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NpdQD",
+                      "name": "Button panel · rules · item 3",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Secondary is tonal on light surfaces and outlined in dark; it never becomes a second filled accent.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gPdj2",
+                      "name": "Button panel · rules · item 4",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Text action has no container; destructive stays a text action in danger ink.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IoB7T",
+                      "name": "Button panel · rules · item 5",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Pressed darkens the fill, with no shadow and no size change.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "sXJHi",
+                      "name": "Button panel · rules · item 6",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Disabled keeps a legible label at 4.95:1; the fill alone carries the state.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tL4pT",
+                      "name": "Button panel · rules · item 7",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Loading retains its label and disables the control; the spinner treatment is open.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zAXRR",
+                  "name": "Button panel · rejected",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GJePG",
+                      "name": "Button panel · rejected heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Rejected, with the reference that proposed it",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RIjxM",
+                      "name": "Button panel · rejected · item 1",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Radius 12/8 and an outlined-only secondary (2026-12-11: Apple HIG, M3, Jira, GitHub Docs): withdrawn 2026-12-14. A 32 pt outlined button at radius 8 reads as a chip, and a tonal secondary disappears on the dark card.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tSM2s",
+                      "name": "Button panel · rejected · item 2",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Shadow on press: rejected; pressed darkens the fill instead.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "o0PliT",
+                      "name": "Button panel · rejected · item 3",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— 38% opacity for disabled: rejected; it drops the label below readability, so the fill and label pair carries the state.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TFc7D",
+                      "name": "Button panel · rejected · item 4",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Capsule buttons at 999 were rejected on 2026-12-11 and restored on 2026-12-14: the capsule now belongs to actions, not chips.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mAD9J",
+              "name": "Button panel · open",
+              "width": 1144,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "LrVlR",
+                  "name": "Button panel · open heading",
+                  "width": 1144,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Open — not drawn",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "N9o5IE",
+                  "name": "Button panel · open · item 1",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Filled destructive button: no reference in the set shows one; destructive stays a text action in danger ink.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "F5GK30",
+                  "name": "Button panel · open · item 2",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Ink of a non-destructive text action: no value recorded; none is drawn.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "zMUgX",
+                  "name": "Button panel · open · item 3",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Icon-only buttons: not settled; no capture for one on this board.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "FjKG1",
+                  "name": "Button panel · open · item 4",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Loading spinner treatment: loading keeps its label and disabled fill; the spinner itself is not drawn.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "L5WwL4",
+                  "name": "Button panel · open · item 5",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Dark pressed fill: the decision says the fill darkens, but only the light pair #315DEB → #2749BC is recorded.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "PkQ7Q",
+                  "name": "Button panel · open · item 6",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Inline horizontal padding: not recorded; the specimen is drawn at 16 pt.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "WE2b5",
+                  "name": "Button panel · open · item 7",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Dark disabled pair and dark primary label pair are carried from the 2026-12-11 decision; the 2026-12-14 record states only the light disabled pair and no dark label pair.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "rOJQP",
+                  "name": "Button panel · open · item 8",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Semantic role map: open; assembly must not invent a fourth answer.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "i5ur2M",
+              "name": "Button panel · canvas notes",
+              "width": 1144,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "W7BOV",
+                  "name": "Button panel · canvas notes heading",
+                  "width": 1144,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Canvas notes",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "pCSe3",
+                  "name": "Button panel · canvas notes · item 1",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— No board, page or panel background is painted. Light specimens sit directly on the canvas.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "cOM0Q",
+                  "name": "Button panel · canvas notes · item 2",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— The rounded dark rectangle behind the dark specimens is the product's dark card surface #1C1C1E, kept because dark controls cannot be judged on white. It is product, not a board panel.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "vkFs6",
+                  "name": "Button panel · canvas notes · item 3",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Typeface: Inter is the recorded canvas proxy for the platform system face (register Family 3, canvas typeface substitution 2026-12-15). Hierarchy, wrapping and contrast checks are valid here; letterforms and measured widths are not.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "m0lD6m",
+                  "name": "Button panel · canvas notes · item 4",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Contrast ratios are carried from the 2026-12-11 computation, the 2026-12-14 record and the register table; not re-measured for this board.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "WY5YD",
+                  "name": "Button panel · canvas notes · item 5",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Checked as a canvas screenshot, not a device or accessibility test. The 37 pre-standard variables in this file stay untouched and unbound.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nJKRo",
+              "name": "Button panel · provenance",
+              "width": 1144,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "z2SkB",
+                  "name": "Button panel · provenance heading",
+                  "width": 1144,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "References — Pixlpin captures opened before the decision (2026-12-14; re-opened 2026-12-16)",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "qi1nQ",
+                  "name": "Button panel · provenance note",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "Logged out from Pixlpin, 480-wide library variants: anatomy evidence only, no measurement and no interaction or accessibility evidence. Provenance and full URLs are in design/references/manifest-2026-12-14.md.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "gANFO",
+                  "name": "Button provenance row 1",
+                  "width": 1144,
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Ja3ac",
+                      "name": "Button ref · Coinbase 1",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Q1JK7V",
+                          "name": "Button ref · Coinbase 1 · capture",
+                          "width": 360,
+                          "height": 776,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-14/coinbase-order-confirm.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "UoHwL",
+                          "name": "Button ref · Coinbase 1 · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Coinbase",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "d5fLm",
+                          "name": "Button ref · Coinbase 1 · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Order review: single full-width filled pill primary pinned at the bottom",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "T7Tiao",
+                          "name": "Button ref · Coinbase 1 · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take — one filled primary, full-width.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "N8VZ0",
+                      "name": "Button ref · Airbnb 2",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "GLOCR",
+                          "name": "Button ref · Airbnb 2 · capture",
+                          "width": 360,
+                          "height": 776,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-14/airbnb-active-input.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "rAa4n",
+                          "name": "Button ref · Airbnb 2 · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Airbnb",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "OIe1d",
+                          "name": "Button ref · Airbnb 2 · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Log-in sheet: outlined field with caret, full-width filled pill, two social icon buttons",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "WHfER",
+                          "name": "Button ref · Airbnb 2 · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take — full-width filled primary; not the field.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BYwiZ",
+                      "name": "Button ref · Headspace 3",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Q2lfg",
+                          "name": "Button ref · Headspace 3 · capture",
+                          "width": 360,
+                          "height": 776,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-14/headspace-create-form.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "V05Ybq",
+                          "name": "Button ref · Headspace 3 · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Headspace",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AAebr",
+                          "name": "Button ref · Headspace 3 · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Account form: four outlined fields, filled primary, tinted pill secondary",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "SEMKn",
+                          "name": "Button ref · Headspace 3 · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take — filled primary beside a tonal pill secondary.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sTuGS",
+                  "name": "Button provenance row 2",
+                  "width": 1144,
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "alwU7",
+                      "name": "Button ref · Coinbase 4",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Q0edJg",
+                          "name": "Button ref · Coinbase 4 · capture",
+                          "width": 360,
+                          "height": 776,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-14/coinbase-wallet-txns.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "dj2Ql",
+                          "name": "Button ref · Coinbase 4 · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Coinbase",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "lYXCb",
+                          "name": "Button ref · Coinbase 4 · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Wallet: filled pill primary beside a tonal pill secondary, hairline rows",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Srr3G",
+                          "name": "Button ref · Coinbase 4 · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take — primary and secondary side by side.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "A5uoI",
+                      "name": "Button ref · Klarna 5",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "UE5Mm",
+                          "name": "Button ref · Klarna 5 · capture",
+                          "width": 360,
+                          "height": 776,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-14/klarna-signin-input.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "GWkcF",
+                          "name": "Button ref · Klarna 5 · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Klarna",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KSuVu",
+                          "name": "Button ref · Klarna 5 · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Sign in: outlined field, dark filled pill primary, text links below",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "tplJI",
+                          "name": "Button ref · Klarna 5 · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take — filled pill with text actions beneath.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y0X1e",
+                      "name": "Button ref · Klarna 6",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "PCPlY",
+                          "name": "Button ref · Klarna 6 · capture",
+                          "width": 360,
+                          "height": 776,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-14/klarna-legal-button.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "b9FI9",
+                          "name": "Button ref · Klarna 6 · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Klarna",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "C4VbF",
+                          "name": "Button ref · Klarna 6 · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Legal text with one filled pill confirmation pinned at the bottom",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "C7m31",
+                          "name": "Button ref · Klarna 6 · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take — the bottom-pinned primary; not destructive.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CyHlu",
+                  "name": "Button provenance row 3",
+                  "width": 1144,
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "c2srCu",
+                      "name": "Button ref · Spotify 7",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "CVzUR",
+                          "name": "Button ref · Spotify 7 · capture",
+                          "width": 360,
+                          "height": 776,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-14/spotify-register-input.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "YYnYb",
+                          "name": "Button ref · Spotify 7 · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Spotify",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Clh4C",
+                          "name": "Button ref · Spotify 7 · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Dark mode: outlined email field, filled pill primary, outlined secondaries",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "lll2n",
+                          "name": "Button ref · Spotify 7 · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take — outlined secondaries in dark.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pVdHC",
+                      "name": "Button ref · Wise 8",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "oh20i",
+                          "name": "Button ref · Wise 8 · capture",
+                          "width": 360,
+                          "height": 776,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-14/wise-convert-input.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "Uk8Tl",
+                          "name": "Button ref · Wise 8 · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Wise",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wD5MD",
+                          "name": "Button ref · Wise 8 · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Convert: two outlined fields, green pill primary anchored at the bottom",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "nRzHR",
+                          "name": "Button ref · Wise 8 · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Part — the pill primary; colour and fields not taken.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oz31b",
+                      "name": "Button ref · Wise 9",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "yhNOW",
+                          "name": "Button ref · Wise 9 · capture",
+                          "width": 360,
+                          "height": 776,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-14/wise-payments-menu.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "l5c0C4",
+                          "name": "Button ref · Wise 9 · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Wise",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kXYpf",
+                          "name": "Button ref · Wise 9 · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Payments hub: two pill actions, one tonal filled and one outlined",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "LNEDw",
+                          "name": "Button ref · Wise 9 · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take — small pill actions; the outlined light secondary is not adopted.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

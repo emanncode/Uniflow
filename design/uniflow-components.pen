@@ -31,19 +31,6 @@
               "textGrowth": "fixed-width"
             },
             {
-              "type": "text",
-              "id": "B5LNX8",
-              "name": "Foundations · subtitle",
-              "width": 1264,
-              "fill": "#5B6472",
-              "fontFamily": "Inter",
-              "fontSize": 15,
-              "fontWeight": "normal",
-              "lineHeight": 1.45,
-              "content": "Approved by the owner on 2026-12-15. Reproduced from the Notion Foundation Reference Register, Families 1–5; each value is copied from its register section and each family states its own approval. This is the approved copy; the review board and its revision history stay on the review canvas, design/uniflow-reference.pen.",
-              "textGrowth": "fixed-width"
-            },
-            {
               "type": "frame",
               "id": "th1o7",
               "name": "Foundations · colour",
@@ -62,19 +49,6 @@
                   "fontWeight": "600",
                   "lineHeight": 1.25,
                   "content": "Family 1 — Colour roles",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "DXW8R",
-                  "name": "Foundations · colour · note",
-                  "width": 1264,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "Decided on delegation 2026-12-11 and approved by the owner 2026-12-15. Swatch, role, hex and the measured ratio are carried from the register table. Every swatch carries a 1 pt hairline edge so a light value stays visible against the page.",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -1317,19 +1291,6 @@
                   "textGrowth": "fixed-width"
                 },
                 {
-                  "type": "text",
-                  "id": "Xdz89",
-                  "name": "Type · note",
-                  "width": 1264,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "Approved by the owner 2026-12-10: the platform system typeface, the iOS HIG default Dynamic Type set on iOS and the Material 3 baseline set on Android, no text below 11, no fixed text heights. The steps below are the iOS set, drawn at real size and leading. The canvas renders them in Inter as a proxy, recorded in the register under Family 3; the product renders SF Pro on iOS and the Material 3 family on Android.",
-                  "textGrowth": "fixed-width"
-                },
-                {
                   "type": "frame",
                   "id": "Rxw9Z",
                   "name": "Type · ladder",
@@ -1759,19 +1720,6 @@
                   "textGrowth": "fixed-width"
                 },
                 {
-                  "type": "text",
-                  "id": "WRkDq",
-                  "name": "Spacing · note",
-                  "width": 1264,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "Approved by the owner 2026-12-11: 4 pt/dp base, steps 4, 8, 12, 16, 24, 32, 48, 64; screen edge inset 16; padding inside a card 16; gap 8 within a group, 24 between groups, 32 between page sections; interactive region at least 44 pt iOS / 48 dp Android. Bars are drawn at the 4 pt unit.",
-                  "textGrowth": "fixed-width"
-                },
-                {
                   "type": "frame",
                   "id": "wE6rh",
                   "name": "Spacing · strip",
@@ -2060,19 +2008,6 @@
                       "textGrowth": "fixed-width"
                     },
                     {
-                      "type": "text",
-                      "id": "rWDn3",
-                      "name": "Shape · note",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.45,
-                      "content": "Decided on delegation 2026-12-11 and approved by the owner 2026-12-15: card 16, compact control 8, pill 999, inline data block 8; a 1 pt hairline inside a group and a 4 pt left rule for schedule rows; borders only where two equal-colour surfaces meet; elevation for sheets and modals only, never a card shadow. The three controls sit on a strip of the product's light canvas (#F2F4F7) because a white card cannot be judged on a white page.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
                       "type": "frame",
                       "id": "NGybl",
                       "name": "Shape · canvas plate",
@@ -2153,19 +2088,6 @@
                                   "lineHeight": 1.4,
                                   "content": "Card · 16",
                                   "textGrowth": "fixed-width"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "gmM5i",
-                                  "name": "Shape · card · caption",
-                                  "width": 160,
-                                  "fill": "#5B6472",
-                                  "fontFamily": "Inter",
-                                  "fontSize": 11,
-                                  "fontWeight": "normal",
-                                  "lineHeight": 1.45,
-                                  "content": "Grouped settings and forms. White on the canvas colour, flat, no shadow — grouping separates it, not an edge.",
-                                  "textGrowth": "fixed-width"
                                 }
                               ]
                             },
@@ -2199,19 +2121,6 @@
                                   "lineHeight": 1.4,
                                   "content": "Control · 8",
                                   "textGrowth": "fixed-width"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "aLhwF",
-                                  "name": "Shape · control · caption",
-                                  "width": 160,
-                                  "fill": "#5B6472",
-                                  "fontFamily": "Inter",
-                                  "fontSize": 11,
-                                  "fontWeight": "normal",
-                                  "lineHeight": 1.45,
-                                  "content": "The field radius. Buttons are pills, not this.",
-                                  "textGrowth": "fixed-width"
                                 }
                               ]
                             },
@@ -2243,19 +2152,6 @@
                                   "fontWeight": "600",
                                   "lineHeight": 1.4,
                                   "content": "Pill · 999",
-                                  "textGrowth": "fixed-width"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "JVGqb",
-                                  "name": "Shape · pill · caption",
-                                  "width": 160,
-                                  "fill": "#5B6472",
-                                  "fontFamily": "Inter",
-                                  "fontSize": 11,
-                                  "fontWeight": "normal",
-                                  "lineHeight": 1.45,
-                                  "content": "Buttons and inputs. One filled primary per view. 999 sits at half the short side; the canvas draws this corner as an oval.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -2292,19 +2188,6 @@
                           "width": 600,
                           "height": 1,
                           "fill": "#E6EAF0"
-                        },
-                        {
-                          "type": "text",
-                          "id": "g5JWOv",
-                          "name": "Shape · hairline · caption",
-                          "width": 600,
-                          "fill": "#5B6472",
-                          "fontFamily": "Inter",
-                          "fontSize": 11,
-                          "fontWeight": "normal",
-                          "lineHeight": 1.45,
-                          "content": "#E6EAF0 on a card, 1.21:1 — decorative only, never the only cue that separates two states.",
-                          "textGrowth": "fixed-width"
                         }
                       ]
                     }
@@ -2329,19 +2212,6 @@
                       "fontWeight": "600",
                       "lineHeight": 1.25,
                       "content": "Family 5 — Icon size and style",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "XcBSi",
-                      "name": "Icons · note",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.45,
-                      "content": "Approved by the owner 2026-12-10, and sized 2026-12-11: Font Awesome Free Classic Solid only, hierarchy by size and colour, steps 16 / 20 / 24 / 32 / 40. iOS 20 inline with Body, 24 for leading row icons and tabs, 32 for section emphasis, 16 for dense metadata only. No UI icon below 16. Tap region stays 44 pt iOS / 48 dp Android, independent of the glyph.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -2533,320 +2403,8 @@
                           ]
                         }
                       ]
-                    },
-                    {
-                      "type": "text",
-                      "id": "TzxLE",
-                      "name": "Icons · slot note",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 11,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.45,
-                      "content": "Each slot is a dashed size box, not a glyph: Font Awesome is not among the canvas icon libraries, so no other library's glyph is substituted. The box is the size under review, and the drawing box is 24 with a 20 live area and 2 of padding inside it.",
-                      "textGrowth": "fixed-width"
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "VG2uR",
-              "name": "Foundations · status and open",
-              "width": 1264,
-              "gap": 64,
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "A2Sii9",
-                  "name": "Foundations · status",
-                  "width": 600,
-                  "layout": "vertical",
-                  "gap": 10,
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "cNJOq",
-                      "name": "Foundations · status · heading",
-                      "width": 600,
-                      "fill": "#111827",
-                      "fontFamily": "Inter",
-                      "fontSize": 20,
-                      "fontWeight": "600",
-                      "lineHeight": 1.25,
-                      "content": "Approval state, as recorded",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "HOWuB",
-                      "name": "Foundations · status · item 1",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.5,
-                      "content": "— Family 1, colour: decided on delegation 2026-12-11; approved by the owner 2026-12-15.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "za4Ll",
-                      "name": "Foundations · status · item 2",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.5,
-                      "content": "— Family 2, shape: decided on delegation 2026-12-11; approved by the owner 2026-12-15.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "ERdWf",
-                      "name": "Foundations · status · item 3",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.5,
-                      "content": "— Family 3, type: approved by the owner 2026-12-10.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "Vlowj",
-                      "name": "Foundations · status · item 4",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.5,
-                      "content": "— Family 4, spacing: approved by the owner 2026-12-11.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "Ao13u",
-                      "name": "Foundations · status · item 5",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.5,
-                      "content": "— Family 5, icons: the set chosen by the owner 2026-12-10; size and style approved 2026-12-11.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "IAQ4o",
-                      "name": "Foundations · status · item 6",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.5,
-                      "content": "— Web: deferred, and no web reference has been opened. Nothing web is in this file.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "x2W6B",
-                      "name": "Foundations · status · item 7",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.5,
-                      "content": "— Brand typeface and brand accent: open by choice. The accent is functional, not a brand.",
-                      "textGrowth": "fixed-width"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "y4itC",
-                  "name": "Foundations · open",
-                  "width": 600,
-                  "layout": "vertical",
-                  "gap": 10,
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "SVmp6",
-                      "name": "Foundations · open · heading",
-                      "width": 600,
-                      "fill": "#111827",
-                      "fontFamily": "Inter",
-                      "fontSize": 20,
-                      "fontWeight": "600",
-                      "lineHeight": 1.25,
-                      "content": "Deliberately open",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "ejNdf",
-                      "name": "Foundations · open · item 1",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.5,
-                      "content": "— The semantic role map. The register commits to mapping roles onto the platform steps once the leading set is fixed, and that table still does not exist. The components drawn so far agree by habit — Body 17/22 for titles and values, Footnote 13/18 for meta and labels, Caption 1 12/16 for state words — but agreement by habit is not a mapping, and assembly must not invent a fourth answer.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "z0LCo",
-                      "name": "Foundations · open · item 2",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.5,
-                      "content": "— Increased-contrast and reduced-transparency variants: the table is computed contrast, not a device test.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "Ta8OF",
-                      "name": "Foundations · open · item 3",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.5,
-                      "content": "— Android: the Material 3 steps, 48 dp targets and 24 default are recorded but nothing is drawn — Android chrome is not in the shared OS kit either.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "jWsta",
-                      "name": "Foundations · open · item 4",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.5,
-                      "content": "— The 4 pt left rule for schedule rows is recorded in Family 2 and drawn on the schedule-row component, not here.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "uHP3R",
-                      "name": "Foundations · open · item 5",
-                      "width": 600,
-                      "fill": "#5B6472",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.5,
-                      "content": "— The dark canvas is #000000 in the table, and no dark screen has been composed yet.",
-                      "textGrowth": "fixed-width"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "U5WkSS",
-              "name": "Foundations · provenance",
-              "width": 1264,
-              "layout": "vertical",
-              "gap": 10,
-              "children": [
-                {
-                  "type": "text",
-                  "id": "sMc5M",
-                  "name": "Foundations · provenance · heading",
-                  "width": 1264,
-                  "fill": "#111827",
-                  "fontFamily": "Inter",
-                  "fontSize": 15,
-                  "fontWeight": "600",
-                  "lineHeight": 1.35,
-                  "content": "Where this comes from",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "GyKzc",
-                  "name": "Foundations · provenance · item 1",
-                  "width": 1264,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.5,
-                  "content": "— Source: the Notion Foundation Reference Register, Families 1–5, read 2026-12-15. Every value is copied from the table in the section named at each heading; the register's own sources are the Apple HIG Typography, Buttons and Colour pages, Material Design 3 type scale, spacing and icon guidance, Android accessibility guidance, and Font Awesome sizing.",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "NgbCd",
-                  "name": "Foundations · provenance · item 2",
-                  "width": 1264,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.5,
-                  "content": "— Contrast ratios are carried from the register's computed pairs (WCAG relative-luminance, 2026-12-11). None was re-measured for this board.",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "PIXgp",
-                  "name": "Foundations · provenance · item 3",
-                  "width": 1264,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.5,
-                  "content": "— The applied evidence behind the families is six Apple Calendar captures plus Class Timetable, My Timetable and Weeklie, with provenance in design/references/.",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "Tb00c",
-                  "name": "Foundations · provenance · item 4",
-                  "width": 1264,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.5,
-                  "content": "— Approved by the owner 2026-12-15. This file holds approved foundations and approved components only; the review board, its revision history and the 2026-12-15 composition changes stay in design/uniflow-reference.pen.",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "pzGkp",
-                  "name": "Foundations · provenance · item 5",
-                  "width": 1264,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.5,
-                  "content": "— Canvas notes: no board, page or panel background is painted; the only painted surfaces are the product surfaces named above. Type renders in Inter as the recorded proxy; icon slots are dashed size boxes because Font Awesome is not in the canvas libraries; a screenshot is not a device check.",
-                  "textGrowth": "fixed-width"
                 }
               ]
             }
