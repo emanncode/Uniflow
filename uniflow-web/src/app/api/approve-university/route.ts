@@ -6,17 +6,35 @@ import {
   sendEmail,
   universityApprovedEmail,
 } from '@/lib/email'
-import { isSuperAdmin } from '@/lib/auth'
+import { requireSuperAdmin } from '@/lib/api-auth'
 import { universityAdminPasswordResetUrl } from '@/lib/password-reset'
+import { z } from 'zod'
+
+const approveUniversitySchema = z.object({
+  registrationId: z.string().uuid(),
+})
 
 export async function POST(request: Request) {
   try {
-    const authorized = await isSuperAdmin()
-    if (!authorized) {
-      return NextResponse.json({ error: 'Unauthorized: Only Uniflow Admins can approve universities.' }, { status: 403 })
+    const authFailure = await requireSuperAdmin()
+    if (authFailure) return authFailure
+
+    let rawBody: unknown
+    try {
+      rawBody = await request.json()
+    } catch {
+      return NextResponse.json({ error: 'Invalid JSON body' }, { status: 400 })
     }
 
-    const { registrationId } = await request.json()
+    const parsedBody = approveUniversitySchema.safeParse(rawBody)
+    if (!parsedBody.success) {
+      return NextResponse.json(
+        { error: 'Invalid input data', details: parsedBody.error.issues },
+        { status: 400 },
+      )
+    }
+
+    const { registrationId } = parsedBody.data
     const supabase = createAdminClient()
 
     const { data: reg, error: regError } = await supabase
@@ -27,6 +45,13 @@ export async function POST(request: Request) {
 
     if (regError || !reg) {
       return NextResponse.json({ error: 'Registration not found' }, { status: 404 })
+    }
+
+    if (reg.status !== 'pending') {
+      return NextResponse.json(
+        { error: `Registration is already ${reg.status}` },
+        { status: 409 },
+      )
     }
 
     let finalEmail: string
@@ -48,9 +73,14 @@ export async function POST(request: Request) {
       email_confirm: true,
     })
 
-    if (authError) {
-      return NextResponse.json({ error: authError.message }, { status: 500 })
+    if (authError || !authData?.user) {
+      const message =
+        (authError as { message?: string } | null)?.message ??
+        'Failed to create university admin account'
+      return NextResponse.json({ error: message }, { status: 500 })
     }
+
+    const adminUserId = authData.user.id
 
     const { data: uniData, error: uniError } = await supabase
       .from('universities')
@@ -66,12 +96,12 @@ export async function POST(request: Request) {
       .single()
 
     if (uniError) {
-      await supabase.auth.admin.deleteUser(authData.user.id)
+      await supabase.auth.admin.deleteUser(adminUserId)
       return NextResponse.json({ error: uniError.message }, { status: 500 })
     }
 
     const { error: profileError } = await supabase.from('profiles').insert({
-      id: authData.user.id,
+      id: adminUserId,
       university_id: uniData.id,
       full_name: reg.contact_person_name,
       email: finalEmail,
@@ -79,25 +109,41 @@ export async function POST(request: Request) {
     })
 
     if (profileError) {
-      await supabase.auth.admin.deleteUser(authData.user.id)
+      await supabase.auth.admin.deleteUser(adminUserId)
       return NextResponse.json({ error: profileError.message }, { status: 500 })
     }
 
     const { error: adminError } = await supabase.from('university_admins').insert({
-      user_id: authData.user.id,
+      user_id: adminUserId,
       university_id: uniData.id,
     })
 
     if (adminError) {
-      await supabase.from('profiles').delete().eq('id', authData.user.id)
-      await supabase.auth.admin.deleteUser(authData.user.id)
+      await supabase.from('profiles').delete().eq('id', adminUserId)
+      await supabase.auth.admin.deleteUser(adminUserId)
       return NextResponse.json({ error: adminError.message }, { status: 500 })
     }
 
-    await supabase
+    const { data: markedApproved, error: markError } = await supabase
       .from('university_registrations')
       .update({ status: 'approved' })
       .eq('id', registrationId)
+      .eq('status', 'pending')
+      .select('id')
+
+    if (markError) {
+      return NextResponse.json({ error: markError.message }, { status: 500 })
+    }
+
+    if (!markedApproved || markedApproved.length === 0) {
+      return NextResponse.json(
+        {
+          error:
+            'Registration changed while it was being approved. Review the university record before retrying.',
+        },
+        { status: 409 },
+      )
+    }
 
     const resetRedirect = universityAdminPasswordResetUrl(reg.short_name)
     const { data: linkData } = await supabase.auth.admin.generateLink({

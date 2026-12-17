@@ -2,6 +2,14 @@ import { createAdminClient } from '@/lib/supabase-admin'
 import { NextResponse } from 'next/server'
 import { normalizeOrThrow } from '@/lib/email'
 import { requireUniversityAdmin } from '@/lib/api-auth'
+import {
+  isAssignableStaffStatus,
+  isProtectedProfileRole,
+  isProvisionableStaffRole,
+  STAFF_PROVISIONABLE_ROLES,
+  STAFF_STATUSES,
+  TEACHING_STAFF_ROLES,
+} from '@/lib/staff-roles'
 import { z } from 'zod'
 import { rateLimit, getClientIp } from '@/lib/rate-limit'
 
@@ -26,7 +34,7 @@ const staffDeleteSchema = z.object({
   id: z.string().min(1),
 })
 
-const LECTURER_ROLES = ['lecturer', 'dean', 'hod']
+const LECTURER_ROLES = [...TEACHING_STAFF_ROLES]
 
 function parseRoles(roleParam: string | null): string[] | null {
   if (!roleParam) return null
@@ -165,7 +173,7 @@ export async function PATCH(req: Request) {
 
     const { data: currentProfile, error: fetchError } = await supabase
       .from('profiles')
-      .select('email, university_id')
+      .select('email, university_id, role')
       .eq('id', id)
       .single()
 
@@ -176,6 +184,41 @@ export async function PATCH(req: Request) {
     const authError = await requireUniversityAdmin(currentProfile.university_id)
     if (authError) return authError
 
+    // Platform and university-admin accounts are not managed by this endpoint.
+    if (isProtectedProfileRole(currentProfile.role)) {
+      return NextResponse.json(
+        { error: 'This account is not managed through staff administration.' },
+        { status: 403 },
+      )
+    }
+
+    // Same explicit allowlist as provisioning: a direct PATCH must not be able
+    // to promote an existing profile to a privileged role.
+    if (role !== undefined) {
+      const nextRole = role.trim().toLowerCase()
+      if (isProtectedProfileRole(nextRole)) {
+        return NextResponse.json(
+          { error: `Role "${nextRole}" cannot be assigned through this endpoint.` },
+          { status: 403 },
+        )
+      }
+      if (!isProvisionableStaffRole(nextRole)) {
+        return NextResponse.json(
+          {
+            error: `Unsupported role. Allowed roles: ${STAFF_PROVISIONABLE_ROLES.join(', ')}.`,
+          },
+          { status: 400 },
+        )
+      }
+    }
+
+    if (status !== undefined && !isAssignableStaffStatus(status)) {
+      return NextResponse.json(
+        { error: `Unsupported status. Allowed statuses: ${STAFF_STATUSES.join(', ')}.` },
+        { status: 400 },
+      )
+    }
+
     const ip = await getClientIp()
     const rateError = await rateLimit(`staff-update:${currentProfile.university_id}:${ip}`, 10, 60_000)
     if (rateError) return rateError
@@ -184,7 +227,7 @@ export async function PATCH(req: Request) {
     if (full_name !== undefined) updates.full_name = full_name
     if (department_id !== undefined) updates.department_id = department_id
     if (status !== undefined) updates.status = status
-    if (role !== undefined) updates.role = role.toLowerCase()
+    if (role !== undefined) updates.role = role.trim().toLowerCase()
     if (level !== undefined) {
       const parsedLevel =
         level === null || level === '' ? null : parseInt(String(level), 10)
@@ -237,7 +280,7 @@ export async function DELETE(req: Request) {
 
     const { data: currentProfile } = await supabase
       .from('profiles')
-      .select('university_id')
+      .select('university_id, role')
       .eq('id', id)
       .single()
 
@@ -247,6 +290,13 @@ export async function DELETE(req: Request) {
 
     const authError = await requireUniversityAdmin(currentProfile.university_id)
     if (authError) return authError
+
+    if (isProtectedProfileRole(currentProfile.role)) {
+      return NextResponse.json(
+        { error: 'This account is not managed through staff administration.' },
+        { status: 403 },
+      )
+    }
 
     const ip = await getClientIp()
     const rateError = await rateLimit(`staff-delete:${currentProfile.university_id}:${ip}`, 5, 60_000)

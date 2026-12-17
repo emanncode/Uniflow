@@ -1,7 +1,7 @@
 import { createAdminClient } from "@/lib/supabase-admin";
-import { canManageUniversity } from "@/lib/auth";
 import { getAcademicContext } from "@/lib/academic";
 import { autoEnrollDepartment } from "@/lib/enrollments-server";
+import { requireUniversityAdmin } from "@/lib/api-auth";
 import { NextResponse } from "next/server";
 
 export async function POST(req: Request) {
@@ -26,12 +26,29 @@ export async function POST(req: Request) {
       );
     }
 
-    if (!(await canManageUniversity(university_id))) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 403 });
-    }
+    const authError = await requireUniversityAdmin(university_id);
+    if (authError) return authError;
 
     const ctx = getAcademicContext();
     const supabase = createAdminClient();
+
+    // Tenant check: the department must belong to the university the caller manages.
+    const { data: department, error: departmentError } = await supabase
+      .from("departments")
+      .select("id")
+      .eq("id", department_id)
+      .eq("university_id", university_id)
+      .maybeSingle();
+
+    if (departmentError) {
+      return NextResponse.json({ error: departmentError.message }, { status: 500 });
+    }
+    if (!department) {
+      return NextResponse.json(
+        { error: "Department not found for this university" },
+        { status: 400 },
+      );
+    }
 
     const result = await autoEnrollDepartment(supabase, {
       university_id,

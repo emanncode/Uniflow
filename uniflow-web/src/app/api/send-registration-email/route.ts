@@ -1,8 +1,13 @@
-import { sendEmail, registrationReceivedEmail } from '@/lib/email'
+import { sendEmail, registrationReceivedEmail, isValidEmailFormat } from '@/lib/email'
 import { NextResponse } from 'next/server'
+import { rateLimit, getClientIp } from '@/lib/rate-limit'
 
 export async function POST(req: Request) {
   try {
+    const ip = await getClientIp()
+    const rateError = await rateLimit(`send-registration-email:${ip}`, 5, 60_000)
+    if (rateError) return rateError
+
     const { email, university_name } = await req.json()
 
     if (!email || typeof email !== 'string' || !university_name || typeof university_name !== 'string') {
@@ -10,6 +15,10 @@ export async function POST(req: Request) {
         { error: 'email and university_name are required' },
         { status: 400 },
       )
+    }
+
+    if (!isValidEmailFormat(email.trim())) {
+      return NextResponse.json({ error: 'Invalid email address' }, { status: 400 })
     }
 
     // Basic abuse protection

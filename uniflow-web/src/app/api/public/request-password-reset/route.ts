@@ -4,12 +4,17 @@ import { passwordResetUrlFromRequest } from "@/lib/password-reset";
 import { passwordResetPortalFromRequest } from "@/lib/password-reset-context";
 import { canRequestPasswordReset } from "@/lib/role-access";
 import { NextResponse } from "next/server";
+import { rateLimit, getClientIp } from "@/lib/rate-limit";
 
 const GENERIC_SUCCESS =
   "If this email is registered, a password reset link has been sent.";
 
 export async function POST(req: Request) {
   try {
+    const ip = await getClientIp();
+    const rateError = await rateLimit(`public-request-password-reset:${ip}`, 5, 60_000);
+    if (rateError) return rateError;
+
     const body = await req.json();
     const { email, portal: bodyPortal } = body ?? {};
 

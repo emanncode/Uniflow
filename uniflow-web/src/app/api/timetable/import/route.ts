@@ -75,6 +75,24 @@ export async function POST(req: Request) {
 
     const supabase = createAdminClient();
 
+    // Tenant check: the department must belong to the university the caller manages.
+    const { data: department, error: departmentError } = await supabase
+      .from("departments")
+      .select("id")
+      .eq("id", department_id)
+      .eq("university_id", university_id)
+      .maybeSingle();
+
+    if (departmentError) {
+      return NextResponse.json({ error: departmentError.message }, { status: 500 });
+    }
+    if (!department) {
+      return NextResponse.json(
+        { error: "Department not found for this university" },
+        { status: 400 },
+      );
+    }
+
     const { data: lecturers, error: lecturerError } = await supabase
       .from("profiles")
       .select("id, email, full_name")

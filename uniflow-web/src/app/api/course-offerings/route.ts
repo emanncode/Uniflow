@@ -27,6 +27,30 @@ export async function GET(req: Request) {
     }
 
     const supabase = createAdminClient();
+
+    if (departmentId) {
+      const { data: department, error: departmentError } = await supabase
+        .from("departments")
+        .select("id")
+        .eq("id", departmentId)
+        .eq("university_id", universityId)
+        .maybeSingle();
+
+      if (departmentError) {
+        return NextResponse.json(
+          { error: departmentError.message },
+          { status: 500 },
+        );
+      }
+
+      if (!department) {
+        return NextResponse.json(
+          { error: "Department not found for this university" },
+          { status: 400 },
+        );
+      }
+    }
+
     let query = supabase
       .from("course_offerings")
       .select(

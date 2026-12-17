@@ -32,15 +32,20 @@ export async function isUniversityAdmin(userId: string, universityId?: string) {
   return !!data;
 }
 
-/**
- * Checks if the current user has permission to manage a specific university.
- * Returns true if the user is a uniflow_admin OR a university_admin for that university.
- */
-export async function canManageUniversity(universityId: string) {
-  const session = await getSession();
-  if (!session || !session.profile) return false;
+type SessionContext = NonNullable<Awaited<ReturnType<typeof getSession>>>;
 
+/**
+ * Authority check against an already-loaded session.
+ *
+ * Kept separate from `canManageUniversity` so API routes that have already
+ * resolved the session do not pay for a second lookup.
+ */
+export async function canManageUniversityWithSession(
+  session: SessionContext,
+  universityId: string,
+) {
   const { user, profile } = session;
+  if (!profile) return false;
 
   // Uniflow admins can manage everything
   if (profile.role === "uniflow_admin") return true;
@@ -51,6 +56,16 @@ export async function canManageUniversity(universityId: string) {
   }
 
   return false;
+}
+
+/**
+ * Checks if the current user has permission to manage a specific university.
+ * Returns true if the user is a uniflow_admin OR a university_admin for that university.
+ */
+export async function canManageUniversity(universityId: string) {
+  const session = await getSession();
+  if (!session) return false;
+  return canManageUniversityWithSession(session, universityId);
 }
 
 /**

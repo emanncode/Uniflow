@@ -3,13 +3,14 @@ import { getCurrentAcademicSession } from "@/lib/academic";
 import { upsertCourseOffering, syncLegacyLecturerCourse } from "@/lib/course-offerings-server";
 import { NextResponse } from "next/server";
 import { requireUniversityAdmin } from "@/lib/api-auth";
+import { TEACHING_STAFF_ROLES } from "@/lib/staff-roles";
 import { z } from "zod";
 import { rateLimit, getClientIp } from "@/lib/rate-limit";
 
 const lecturerCoursesQuerySchema = z.object({
   university_id: z.string().min(1),
-  course_ids: z.string().optional(),
-  academic_session: z.string().optional(),
+  course_ids: z.string().nullish(),
+  academic_session: z.string().nullish(),
 });
 
 const lecturerCoursesBodySchema = z.object({
@@ -46,15 +47,39 @@ export async function GET(req: Request) {
 
     const supabase = createAdminClient();
 
-    let query = supabase
+    // Tenant scope: resolve the university's courses first so a caller cannot
+    // read assignment rows for another university's course ids.
+    const { data: universityCourses, error: universityCoursesError } =
+      await supabase
+        .from("courses")
+        .select("id")
+        .eq("university_id", universityId);
+
+    if (universityCoursesError) {
+      return NextResponse.json(
+        { error: universityCoursesError.message },
+        { status: 500 },
+      );
+    }
+
+    const universityCourseIds = new Set(
+      (universityCourses ?? []).map((course) => course.id),
+    );
+    const scopedCourseIds =
+      courseIds.length > 0
+        ? courseIds.filter((id) => universityCourseIds.has(id))
+        : [...universityCourseIds];
+
+    if (scopedCourseIds.length === 0) {
+      return NextResponse.json({ data: {} });
+    }
+
+    const query = supabase
       .from("lecturer_courses")
       .select("course_id, lecturer_id")
       .eq("academic_session", academicSession)
-      .eq("is_active", true);
-
-    if (courseIds.length > 0) {
-      query = query.in("course_id", courseIds);
-    }
+      .eq("is_active", true)
+      .in("course_id", scopedCourseIds);
 
     const { data: rows, error } = await query;
     if (error) {
@@ -208,6 +233,56 @@ export async function POST(req: Request) {
 
     const session = academic_session ?? getCurrentAcademicSession();
     const supabase = createAdminClient();
+
+    // Tenant scope: the course must belong to the university the caller manages.
+    const { data: scopedCourse, error: scopedCourseError } = await supabase
+      .from("courses")
+      .select("id")
+      .eq("id", course_id)
+      .eq("university_id", university_id)
+      .maybeSingle();
+
+    if (scopedCourseError) {
+      return NextResponse.json({ error: scopedCourseError.message }, { status: 500 });
+    }
+    if (!scopedCourse) {
+      return NextResponse.json(
+        { error: "Course not found for this university" },
+        { status: 400 },
+      );
+    }
+
+    // Tenant scope: every assigned lecturer must belong to this university and
+    // hold a teaching role.
+    const requestedLecturerIds = [
+      ...new Set(lecturer_ids ?? (lecturer_id ? [lecturer_id] : [])),
+    ];
+    if (requestedLecturerIds.length > 0) {
+      const { data: lecturerProfiles, error: lecturerError } = await supabase
+        .from("profiles")
+        .select("id, role")
+        .in("id", requestedLecturerIds)
+        .eq("university_id", university_id);
+
+      if (lecturerError) {
+        return NextResponse.json({ error: lecturerError.message }, { status: 500 });
+      }
+
+      const validLecturerIds = new Set(
+        (lecturerProfiles ?? [])
+          .filter((profile) =>
+            (TEACHING_STAFF_ROLES as readonly string[]).includes(profile.role),
+          )
+          .map((profile) => profile.id),
+      );
+
+      if (validLecturerIds.size !== requestedLecturerIds.length) {
+        return NextResponse.json(
+          { error: "One or more lecturers are not valid staff for this university" },
+          { status: 400 },
+        );
+      }
+    }
 
     if (lecturer_ids) {
       const selected = new Set(lecturer_ids);

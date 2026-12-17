@@ -96,14 +96,24 @@ export default function RegistrationsPage() {
   const handleReject = async (reason: string) => {
     if (!rejectTarget) return
     setActionLoading(true)
-    await fetch('/api/reject-university', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ registrationId: rejectTarget, reason }),
-    })
-    setRejectTarget(null)
-    await fetchRegistrations()
-    setActionLoading(false)
+    try {
+      const response = await fetch('/api/reject-university', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ registrationId: rejectTarget, reason }),
+      })
+      if (!response.ok) {
+        const result = await response.json().catch(() => ({}))
+        alert('Error: ' + (result.error || 'Failed to reject registration'))
+      }
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'An unknown error occurred'
+      alert('Error: ' + message)
+    } finally {
+      setRejectTarget(null)
+      await fetchRegistrations()
+      setActionLoading(false)
+    }
   }
 
   const filtered = filter === 'all'

@@ -3,9 +3,14 @@ import { NextResponse } from 'next/server'
 import { validateAndNormalizeEmail } from '@/lib/email'
 import { canManageUniversity, isSuperAdmin } from '@/lib/auth'
 import { passwordResetUrlForProfile } from '@/lib/password-reset'
+import { rateLimit, getClientIp } from '@/lib/rate-limit'
 
 export async function POST(req: Request) {
   try {
+    const ip = await getClientIp()
+    const rateError = await rateLimit(`reset-password:${ip}`, 10, 60_000)
+    if (rateError) return rateError
+
     const { email } = await req.json()
 
     if (!email) {
