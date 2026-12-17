@@ -24,7 +24,7 @@ const staffPatchSchema = z.object({
   id: z.string().min(1),
   full_name: z.string().optional(),
   email: z.string().email().optional(),
-  department_id: z.string().nullable().optional(),
+  department_id: z.string().uuid().nullable().optional(),
   status: z.string().optional(),
   role: z.string().optional(),
   level: z.union([z.number(), z.string(), z.null()]).optional(),
@@ -217,6 +217,27 @@ export async function PATCH(req: Request) {
         { error: `Unsupported status. Allowed statuses: ${STAFF_STATUSES.join(', ')}.` },
         { status: 400 },
       )
+    }
+
+    // Tenant scope: a department can only be assigned by its own university.
+    // `null` explicitly clears the department and needs no lookup.
+    if (department_id !== undefined && department_id !== null) {
+      const { data: department, error: departmentError } = await supabase
+        .from('departments')
+        .select('id')
+        .eq('id', department_id)
+        .eq('university_id', currentProfile.university_id)
+        .maybeSingle()
+
+      if (departmentError) {
+        return NextResponse.json({ error: departmentError.message }, { status: 500 })
+      }
+      if (!department) {
+        return NextResponse.json(
+          { error: 'Department not found for this university' },
+          { status: 400 },
+        )
+      }
     }
 
     const ip = await getClientIp()

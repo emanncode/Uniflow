@@ -19,6 +19,7 @@ import { PATCH, DELETE } from "@/app/api/staff/route";
 
 const PROFILE_ID = "44444444-4444-4444-8444-444444444444";
 const UNIVERSITY_ID = "22222222-2222-4222-8222-222222222222";
+const DEPARTMENT_ID = "33333333-3333-4333-8333-333333333333";
 
 const mockRequireUniversityAdmin = vi.mocked(requireUniversityAdmin);
 const mockCreateAdminClient = vi.mocked(createAdminClient);
@@ -162,6 +163,169 @@ describe("PATCH /api/staff", () => {
     const update = mock.calls.find((call) => call.action === "update");
     expect(update?.payload).toEqual({ status: "active", role: "hod" });
     expect(filterValue(update!, "id")).toBe(PROFILE_ID);
+  });
+
+  it("accepts a department that belongs to the profile's university", async () => {
+    const mock = registerHandler(
+      {
+        email: "ada@aaua.edu.ng",
+        university_id: UNIVERSITY_ID,
+        role: "lecturer",
+      },
+      (call) => {
+        if (call.table === "departments") {
+          return { data: { id: DEPARTMENT_ID }, error: null };
+        }
+        if (call.table === "profiles" && call.action === "update") {
+          return { error: null };
+        }
+        return {};
+      },
+    );
+
+    const res = await PATCH(
+      jsonRequest(
+        "http://localhost/api/staff",
+        { id: PROFILE_ID, department_id: DEPARTMENT_ID },
+        "PATCH",
+      ),
+    );
+
+    expect(res.status).toBe(200);
+    const departmentQuery = mock.calls.find((call) => call.table === "departments");
+    expect(filterValue(departmentQuery!, "id")).toBe(DEPARTMENT_ID);
+    expect(filterValue(departmentQuery!, "university_id")).toBe(UNIVERSITY_ID);
+    const update = mock.calls.find((call) => call.action === "update");
+    expect(update?.payload).toEqual({ department_id: DEPARTMENT_ID });
+  });
+
+  it("rejects a department belonging to another university without updating", async () => {
+    const mock = registerHandler(
+      {
+        email: "ada@aaua.edu.ng",
+        university_id: UNIVERSITY_ID,
+        role: "lecturer",
+      },
+      (call) => {
+        if (call.table === "departments") {
+          // The row exists under another university, so the tenant-scoped
+          // lookup filters it out and returns nothing.
+          return { data: null, error: null };
+        }
+        return {};
+      },
+    );
+
+    const res = await PATCH(
+      jsonRequest(
+        "http://localhost/api/staff",
+        { id: PROFILE_ID, department_id: DEPARTMENT_ID },
+        "PATCH",
+      ),
+    );
+
+    expect(res.status).toBe(400);
+    const departmentQuery = mock.calls.find((call) => call.table === "departments");
+    expect(filterValue(departmentQuery!, "university_id")).toBe(UNIVERSITY_ID);
+    expect(mock.calls.some((call) => call.action === "update")).toBe(false);
+  });
+
+  it("rejects a nonexistent department without updating", async () => {
+    const mock = registerHandler(
+      {
+        email: "ada@aaua.edu.ng",
+        university_id: UNIVERSITY_ID,
+        role: "lecturer",
+      },
+      (call) => {
+        if (call.table === "departments") {
+          return { data: null, error: null };
+        }
+        return {};
+      },
+    );
+
+    const res = await PATCH(
+      jsonRequest(
+        "http://localhost/api/staff",
+        { id: PROFILE_ID, department_id: DEPARTMENT_ID },
+        "PATCH",
+      ),
+    );
+
+    expect(res.status).toBe(400);
+    expect(mock.calls.some((call) => call.action === "update")).toBe(false);
+  });
+
+  it("rejects an invalid department id before touching the database", async () => {
+    const mock = registerHandler({
+      email: "ada@aaua.edu.ng",
+      university_id: UNIVERSITY_ID,
+      role: "lecturer",
+    });
+
+    const res = await PATCH(
+      jsonRequest(
+        "http://localhost/api/staff",
+        { id: PROFILE_ID, department_id: "dept-not-a-uuid" },
+        "PATCH",
+      ),
+    );
+
+    expect(res.status).toBe(400);
+    expect(mock.calls).toEqual([]);
+  });
+
+  it("clears the department when department_id is null", async () => {
+    const mock = registerHandler(
+      {
+        email: "ada@aaua.edu.ng",
+        university_id: UNIVERSITY_ID,
+        role: "lecturer",
+      },
+      (call) => {
+        if (call.table === "profiles" && call.action === "update") {
+          return { error: null };
+        }
+        return {};
+      },
+    );
+
+    const res = await PATCH(
+      jsonRequest(
+        "http://localhost/api/staff",
+        { id: PROFILE_ID, department_id: null },
+        "PATCH",
+      ),
+    );
+
+    expect(res.status).toBe(200);
+    expect(mock.calls.some((call) => call.table === "departments")).toBe(false);
+    const update = mock.calls.find((call) => call.action === "update");
+    expect(update?.payload).toEqual({ department_id: null });
+  });
+
+  it("rejects an authenticated caller without authority over the profile's university", async () => {
+    mockRequireUniversityAdmin.mockResolvedValue(
+      NextResponse.json({ error: "Unauthorized" }, { status: 403 }),
+    );
+    const mock = registerHandler({
+      email: "ada@aaua.edu.ng",
+      university_id: UNIVERSITY_ID,
+      role: "lecturer",
+    });
+
+    const res = await PATCH(
+      jsonRequest(
+        "http://localhost/api/staff",
+        { id: PROFILE_ID, department_id: DEPARTMENT_ID },
+        "PATCH",
+      ),
+    );
+
+    expect(res.status).toBe(403);
+    expect(mock.calls.some((call) => call.table === "departments")).toBe(false);
+    expect(mock.calls.some((call) => call.action === "update")).toBe(false);
   });
 });
 
