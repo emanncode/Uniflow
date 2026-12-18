@@ -11,7 +11,7 @@
           "id": "Vl8FU",
           "x": 200,
           "y": 200,
-          "name": "Text field and select — in review 2026-12-15",
+          "name": "Text field and select — approved 2026-12-18",
           "width": 1240,
           "layout": "vertical",
           "gap": 48,
@@ -27,7 +27,7 @@
               "fontSize": 28,
               "fontWeight": "700",
               "lineHeight": 1.2,
-              "content": "Text field and select — in review",
+              "content": "Text field and select — approved 2026-12-18",
               "textGrowth": "fixed-width"
             },
             {
@@ -40,7 +40,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-15 · references: Pixlpin captures (Airbnb, Headspace, Duolingo, Spotify, Wise) · foundations and their approval state are on the Foundations board on this canvas, reproduced from the register · no foundation board existed when this was first drawn, which was the wrong order.",
+              "content": "Decided 2026-12-15 · approved by the owner 2026-12-18 · references: Pixlpin captures (Airbnb, Headspace, Duolingo, Spotify, Wise) · foundations and their approval state are on the Foundations board on this canvas, reproduced from the register · approved copy in design/uniflow-components.pen as \"Text field and select\"",
               "textGrowth": "fixed-width"
             },
             {
@@ -1953,7 +1953,7 @@
                   "fontSize": 15,
                   "fontWeight": "600",
                   "lineHeight": 1.33,
-                  "content": "Deliberately open",
+                  "content": "Deliberately open — deferred",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -1979,7 +1979,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— Secure entry, multiline notes, and character counters.",
+                  "content": "— Secure entry, multiline notes, character counters, and on-blur validation timing.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -2426,7 +2426,7 @@
           "id": "q8zeo",
           "x": 1500,
           "y": 200,
-          "name": "Filter chip — in review 2026-12-15",
+          "name": "Filter chip — approved 2026-12-18",
           "width": 1240,
           "layout": "vertical",
           "gap": 48,
@@ -2442,7 +2442,7 @@
               "fontSize": 28,
               "fontWeight": "700",
               "lineHeight": 1.2,
-              "content": "Filter chip — in review",
+              "content": "Filter chip — approved 2026-12-18",
               "textGrowth": "fixed-width"
             },
             {
@@ -2455,7 +2455,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-15 · references: Pixlpin captures (Spotify, Klarna, Wise) · foundations and their approval state are on the Foundations board on this canvas · the frozen pair is split: the segmented control is deferred with its search recorded, because no shipped screen in the reachable categories shows one",
+              "content": "Decided 2026-12-15 · approved by the owner 2026-12-18 · references: Pixlpin captures (Spotify, Klarna, Wise) · foundations and their approval state are on the Foundations board on this canvas · approved copy in design/uniflow-components.pen as \"Filter chip\" · the frozen pair is split: the segmented control remains deferred with its search recorded, because no shipped screen in the reachable categories shows one",
               "textGrowth": "fixed-width"
             },
             {
@@ -3533,7 +3533,7 @@
                   "fontSize": 15,
                   "fontWeight": "600",
                   "lineHeight": 1.33,
-                  "content": "Deliberately open",
+                  "content": "Deliberately open — deferred",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -6740,7 +6740,7 @@
           "id": "Xbj1Z",
           "x": 2800,
           "y": 200,
-          "name": "Button set — in review 2026-12-16",
+          "name": "Button set — approved 2026-12-18",
           "width": 1240,
           "layout": "vertical",
           "gap": 48,
@@ -6756,7 +6756,7 @@
               "fontSize": 28,
               "fontWeight": "700",
               "lineHeight": 1.2,
-              "content": "Button set — in review",
+              "content": "Button set — approved 2026-12-18",
               "textGrowth": "fixed-width"
             },
             {
@@ -6769,7 +6769,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-14 from Pixlpin evidence, replacing the 2026-12-11 decision; redrawn 2026-12-16 in the current canvas composition. Nothing is newly decided here. Foundations and their approval state are on the Foundations board on this canvas.",
+              "content": "Decided 2026-12-14 from Pixlpin evidence, replacing the 2026-12-11 decision; redrawn 2026-12-16 in the current canvas composition. Approved by the owner 2026-12-18: five decision-driving references — Coinbase order review, Headspace account form, Klarna sign in, Spotify create account and Wise payments hub; Coinbase wallet, Klarna legal, Airbnb log-in and Wise convert are supporting. Approved copy lives in design/uniflow-components.pen as \"Button set\"; review history stays here.",
               "textGrowth": "fixed-width"
             },
             {
@@ -6941,6 +6941,33 @@
                               "fontWeight": "600",
                               "lineHeight": 1.2941176470588236,
                               "content": "Delete timetable"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "r0RWi",
+                          "name": "Button · light text action",
+                          "height": 48,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ONXnF",
+                              "name": "Button · light text action · label",
+                              "fill": "#315DEB",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2941176470588236,
+                              "content": "View timetable"
                             }
                           ]
                         }
@@ -7182,6 +7209,33 @@
                               "content": "Delete timetable"
                             }
                           ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "O6e3GC",
+                          "name": "Button · dark text action",
+                          "height": 48,
+                          "cornerRadius": 999,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SUWkE",
+                              "name": "Button · dark text action · label",
+                              "fill": "#9CB2FF",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2941176470588236,
+                              "content": "View timetable"
+                            }
+                          ]
                         }
                       ]
                     },
@@ -7294,7 +7348,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Primary #315DEB with white label 5.39:1; pressed #2749BC with white 7.59:1 and no shadow or size change; disabled #E6EAF0 with #5B6472 4.95:1. Secondary is tonal on light surfaces: #E8EEFF fill with #315DEB label 4.65:1. Destructive stays a text action in danger ink #B42318, no container. Inline is 32 tall; its hit region is padded to 44 pt iOS / 48 dp Android.",
+                      "content": "Primary #315DEB with white label 5.39:1; pressed #2749BC with white 7.59:1 and no shadow or size change; disabled #E6EAF0 with #5B6472 4.95:1. Secondary is tonal on light surfaces: #E8EEFF fill with #315DEB label 4.65:1. Destructive stays a text action in danger ink #B42318, no container. Non-destructive text action uses accent ink #315DEB, no container. Inline is 32 tall; its hit region is padded to 44 pt iOS / 48 dp Android.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -7330,7 +7384,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Primary #9CB2FF with #111827 label 8.64:1. Secondary is outlined, not tonal: 1 pt #6B7A90 border with #F2F4F7 label, because a tonal #1B2233 fill on the #1C1C1E card is not visible. Disabled #33363B with #A6ADBB 5.38:1, carried from the 2026-12-11 pairs. Danger text action #FF9A90, no container. The rounded dark rectangle is the product's dark card surface, not a board panel.",
+                      "content": "Primary #9CB2FF with #111827 label 8.64:1. Secondary is outlined, not tonal: 1 pt #6B7A90 border with #F2F4F7 label, because a tonal #1B2233 fill on the #1C1C1E card is not visible. Disabled #33363B with #A6ADBB 5.38:1, carried from the 2026-12-11 pairs. Danger text action #FF9A90; non-destructive text action #9CB2FF, no container. The rounded dark rectangle is the product's dark card surface, not a board panel.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -7509,7 +7563,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Large: 24 pt, recorded 2026-12-11. Inline: drawn at 16 pt; the 2026-12-14 record does not state inline padding. Flagged as unrecorded rather than claimed as a decision.",
+                      "content": "Large: 24 pt, recorded 2026-12-11. Inline: 16 pt, recorded 2026-12-18 from the drawn specimen and the spacing ladder.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -7587,7 +7641,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Accent dark #9CB2FF with #111827 label, 8.64:1, the pair recorded in the 2026-12-11 button decision. Family 1 records 9.22:1 dark without naming the ink; the difference is flagged on the reopen list. Dark pressed fill is not recorded and is not drawn.",
+                      "content": "Accent dark #9CB2FF with #111827 label, 8.64:1, the pair recorded in the 2026-12-11 button decision. The Foundation register's 9.22:1 note was corrected on 2026-12-18 to this measured pair. Dark pressed fill is not recorded and is not drawn.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -7743,7 +7797,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-14: text action is lowest emphasis, no container; destructive stays a text action in danger ink. Drawn in Family 1 danger #B42318 light / #FF9A90 dark. The ink of a non-destructive text action is open, so none is drawn.",
+                      "content": "Decided 2026-12-14: text action is lowest emphasis, no container; destructive stays a text action in danger ink. Non-destructive text action ink settled 2026-12-18 as accent ink #315DEB light / #9CB2FF dark, matching the notice banner text action; destructive stays danger #B42318 light / #FF9A90 dark.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -7866,7 +7920,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Text action has no container; destructive stays a text action in danger ink.",
+                      "content": "— Text action has no container; non-destructive uses accent ink, destructive stays a text action in danger ink.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -8005,7 +8059,7 @@
                   "fontSize": 15,
                   "fontWeight": "600",
                   "lineHeight": 1.33,
-                  "content": "Open — not drawn",
+                  "content": "Open — deferred, not drawn",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -8019,19 +8073,6 @@
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
                   "content": "— Filled destructive button: no reference in the set shows one; destructive stays a text action in danger ink.",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "F5GK30",
-                  "name": "Button panel · open · item 2",
-                  "width": 1144,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "— Ink of a non-destructive text action: no value recorded; none is drawn.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -8071,32 +8112,6 @@
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
                   "content": "— Dark pressed fill: the decision says the fill darkens, but only the light pair #315DEB → #2749BC is recorded.",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "PkQ7Q",
-                  "name": "Button panel · open · item 6",
-                  "width": 1144,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "— Inline horizontal padding: not recorded; the specimen is drawn at 16 pt.",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "WE2b5",
-                  "name": "Button panel · open · item 7",
-                  "width": 1144,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "— Dark disabled pair and dark primary label pair are carried from the 2026-12-11 decision; the 2026-12-14 record states only the light disabled pair and no dark label pair.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -8220,7 +8235,7 @@
                   "fontSize": 15,
                   "fontWeight": "600",
                   "lineHeight": 1.33,
-                  "content": "References — Pixlpin captures opened before the decision (2026-12-14; re-opened 2026-12-16)",
+                  "content": "References — five decision-driving captures and four supporting (Pixlpin, opened 2026-12-14; re-opened 2026-12-16)",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -8233,7 +8248,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "Logged out from Pixlpin, 480-wide library variants: anatomy evidence only, no measurement and no interaction or accessibility evidence. Provenance and full URLs are in design/references/manifest-2026-12-14.md.",
+                  "content": "Logged out from Pixlpin, 480-wide library variants: anatomy evidence only, no measurement and no interaction or accessibility evidence. Decision-driving: Coinbase order review, Headspace account form, Klarna sign in, Spotify create account, Wise payments hub. Supporting: Coinbase wallet, Klarna legal, Airbnb log-in, Wise convert. Provenance and full URLs are in design/references/manifest-2026-12-14.md.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -8364,7 +8379,7 @@
                           "fontSize": 11,
                           "fontWeight": "600",
                           "lineHeight": 1.45,
-                          "content": "Take — full-width filled primary; not the field.",
+                          "content": "Supporting — full-width filled primary; not the field.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -8499,7 +8514,7 @@
                           "fontSize": 11,
                           "fontWeight": "600",
                           "lineHeight": 1.45,
-                          "content": "Take — primary and secondary side by side.",
+                          "content": "Supporting — primary and secondary side by side.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -8625,7 +8640,7 @@
                           "fontSize": 11,
                           "fontWeight": "600",
                           "lineHeight": 1.45,
-                          "content": "Take — the bottom-pinned primary; not destructive.",
+                          "content": "Supporting — the bottom-pinned primary; not destructive.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -8760,7 +8775,7 @@
                           "fontSize": 11,
                           "fontWeight": "600",
                           "lineHeight": 1.45,
-                          "content": "Part — the pill primary; colour and fields not taken.",
+                          "content": "Supporting — the pill primary; colour and fields not taken.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -8855,7 +8870,7 @@
               "fontSize": 28,
               "fontWeight": "700",
               "lineHeight": 1.2,
-              "content": "Status label — in review",
+              "content": "Status label — in review 2026-12-18",
               "textGrowth": "fixed-width"
             },
             {
@@ -8868,7 +8883,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-14, withdraws the 2026-12-11 capsule status chip · references: Coinbase wallet transactions and Wise transaction list (Pixlpin, re-opened 2026-12-16) · component 4 of the frozen mobile set",
+              "content": "Decided 2026-12-14, withdraws the 2026-12-11 capsule status chip · references: Coinbase wallet transactions and Wise transaction list (Pixlpin, re-opened 2026-12-16) · component 4 of the frozen mobile set · held in review 2026-12-18: owner agreed to find a third shipped reference before approval; direction unchanged",
               "textGrowth": "fixed-width"
             },
             {
@@ -10606,7 +10621,7 @@
           "id": "FnBSt",
           "x": 5400,
           "y": 200,
-          "name": "Class row — in review 2026-12-16",
+          "name": "Class row — approved 2026-12-18",
           "width": 1240,
           "layout": "vertical",
           "gap": 48,
@@ -10622,7 +10637,7 @@
               "fontSize": 28,
               "fontWeight": "700",
               "lineHeight": 1.2,
-              "content": "Class row — in review",
+              "content": "Class row — approved 2026-12-18",
               "textGrowth": "fixed-width"
             },
             {
@@ -10635,7 +10650,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-11, amended 2026-12-14 · references: Apple Calendar day view, Coinbase wallet transactions and Wise transaction list (Pixlpin, re-opened 2026-12-16) · component 3 of the frozen mobile set",
+              "content": "Decided 2026-12-11, amended 2026-12-14 · references: Apple Calendar day view, Coinbase wallet transactions and Wise transaction list (Pixlpin, re-opened 2026-12-16) · component 3 of the frozen mobile set · approved by the owner 2026-12-18 · approved copy in design/uniflow-components.pen as \"Class row\"",
               "textGrowth": "fixed-width"
             },
             {
@@ -11271,7 +11286,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Course content carried under the class row: code and lecturer on one line (CS 201 · Dr A. Mensah). The schedule row board on this canvas carries time and venue for timetable rows; whether the course row is a variant of the class row or its own component is still open in the frozen set.",
+                      "content": "Course content carried under the class row: code and lecturer on one line (CS 201 · Dr A. Mensah). The schedule row board on this canvas carries time and venue for timetable rows. The course row is a variant of the class row with the same anatomy (owner decision 2026-12-18).",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -11310,7 +11325,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-11 from Apple Calendar day view and Weeklie; the rule is the course-identity slot and falls back to the approved Border, state-bearing #7D8798 light / #6B7A90 dark when no colour is assigned. The colour source per course is open and is drawn as the neutral fallback.",
+                      "content": "Decided 2026-12-11 from Apple Calendar day view and Weeklie; the rule is the course-identity slot and falls back to the approved Border, state-bearing #7D8798 light / #6B7A90 dark. Course identity colour source resolved 2026-12-18: neutral fallback for the pilot; reopen only if course colours become product data. Drawn as the neutral fallback.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -11615,7 +11630,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— The left rule is the course-identity slot; it uses the approved neutral state-bearing border colour when no colour is assigned, so it stays visible.",
+                      "content": "— The left rule is the course-identity slot; for the pilot it uses the approved neutral state-bearing border colour #7D8798 light / #6B7A90 dark.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -11793,33 +11808,7 @@
                   "fontSize": 15,
                   "fontWeight": "600",
                   "lineHeight": 1.33,
-                  "content": "Open",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "SiP5q",
-                  "name": "Class row panel · open · item 1",
-                  "width": 1144,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "— Colour source for the identity rule per course (course colour table, department assignment, or always neutral): not decided; drawn here in the neutral fallback.",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "VoGiY",
-                  "name": "Class row panel · open · item 2",
-                  "width": 1144,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "— Whether a course row is a variant of the class row or its own component; the frozen set carries it under the class row and leaves the variant question open.",
+                  "content": "Open — deferred",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -11907,7 +11896,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— The identity rule is drawn in the neutral fallback because the per-course colour source is open; trailing status words use their semantic inks.",
+                  "content": "— The identity rule is drawn in the approved neutral fallback #7D8798 light / #6B7A90 dark (owner decision 2026-12-18); trailing status words use their semantic inks.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -12179,7 +12168,7 @@
           "id": "ngI5z",
           "x": 6700,
           "y": 200,
-          "name": "Schedule row — in review 2026-12-16",
+          "name": "Schedule row — approved 2026-12-18",
           "width": 1240,
           "layout": "vertical",
           "gap": 48,
@@ -12195,7 +12184,7 @@
               "fontSize": 28,
               "fontWeight": "700",
               "lineHeight": 1.2,
-              "content": "Schedule row — in review",
+              "content": "Schedule row — approved 2026-12-18",
               "textGrowth": "fixed-width"
             },
             {
@@ -12208,7 +12197,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-11, amended 2026-12-14 · references: Apple Calendar day view, My Timetable, Class Timetable, Weeklie (re-opened 2026-12-16) · timetable row for Today and Timetable",
+              "content": "Decided 2026-12-11, amended 2026-12-14 · references: Apple Calendar day view, My Timetable, Class Timetable, Weeklie (re-opened 2026-12-16; retained provenance gap accepted 2026-12-18) · timetable row for Today and Timetable · approved by the owner 2026-12-18 · approved copy in design/uniflow-components.pen as \"Schedule row\"",
               "textGrowth": "fixed-width"
             },
             {
@@ -13120,7 +13109,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-11 from Apple Calendar day view and Weeklie: 4 pt left rule, no card, no shadow. The rule is the course-identity slot; the fallback is the approved Border, state-bearing #7D8798 light / #6B7A90 dark. No per-course colour source is assigned yet.",
+                      "content": "Decided 2026-12-11 from Apple Calendar day view and Weeklie: 4 pt left rule, no card, no shadow. The rule is the course-identity slot; the neutral fallback is the approved Border, state-bearing #7D8798 light / #6B7A90 dark. Course identity colour source resolved 2026-12-18: neutral fallback for the pilot; reopen only if course colours become product data.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -13425,7 +13414,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— The left rule is the course-identity slot; when no colour is assigned it falls back to the neutral state-bearing border colour.",
+                      "content": "— The left rule is the course-identity slot; for the pilot it uses the approved neutral state-bearing border colour #7D8798 light / #6B7A90 dark.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -13451,7 +13440,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— States always carry a word: Now (accent tint, accent rule, 'Now'), moved (label naming the move), cancelled (danger word, title in secondary ink).",
+                      "content": "— States always carry a word: Now (accent tint, accent rule, 'Now'), moved (label naming the move), cancelled (danger word, title in secondary ink). The default row carries no state word.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -13603,33 +13592,7 @@
                   "fontSize": 15,
                   "fontWeight": "600",
                   "lineHeight": 1.33,
-                  "content": "Open",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "wbKnt",
-                  "name": "Schedule row panel · open · item 1",
-                  "width": 1144,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "— Which colour source assigns the left rule per course; until decided every row uses the neutral fallback.",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "osaRO",
-                  "name": "Schedule row panel · open · item 2",
-                  "width": 1144,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "— Whether the default row carries a neutral status label or no label; drawn here with no label, while every named state carries its word.",
+                  "content": "Open — deferred",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -13657,6 +13620,17 @@
                   "lineHeight": 1.45,
                   "content": "— How the two-line clamp and ellipsis render under Dynamic Type and Android font scaling; the canvas shows the 88 pt wrapped specimen, not native clamping.",
                   "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "q3A4r",
+                  "name": "Schedule row panel · open · item 5",
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.38,
+                  "content": "— Android edge-to-edge inset placement under the system bars; the shared kit covers iPhone only."
                 }
               ]
             },
@@ -13779,7 +13753,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "References are shipped screens, not drawings; all four files were opened and viewed again on 2026-12-16 before this board was redrawn. Apple Calendar is the Pixlpin capture dated 2026-12-09 in its filename. My Timetable, Class Timetable and Weeklie were captured during the earlier reference study; their per-file access dates were not recorded, and that provenance gap is retained rather than papered over. Captures support anatomy judgements only; no pixel measurement is claimed.",
+                  "content": "References are shipped screens, not drawings; all four files were opened and viewed again on 2026-12-16 before this board was redrawn. Apple Calendar is the Pixlpin capture dated 2026-12-09 in its filename. My Timetable, Class Timetable and Weeklie were captured during the earlier reference study; their per-file access dates were not recorded, and that provenance gap is retained and accepted by the owner on 2026-12-18. Captures support anatomy judgements only; no pixel measurement is claimed.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -14061,7 +14035,7 @@
           "id": "CWn4e",
           "x": 8000,
           "y": 200,
-          "name": "Notice banner — in review 2026-12-16",
+          "name": "Notice banner — approved 2026-12-18",
           "width": 1240,
           "layout": "vertical",
           "gap": 48,
@@ -14077,7 +14051,7 @@
               "fontSize": 28,
               "fontWeight": "700",
               "lineHeight": 1.2,
-              "content": "Notice banner — in review 2026-12-16",
+              "content": "Notice banner — approved 2026-12-18",
               "textGrowth": "fixed-width"
             },
             {
@@ -14090,7 +14064,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-16 · references: Coinbase futures notice, Coinbase passkey notice, Coinbase custom alerts card, Airbnb location warning, Quizlet download success (opened 2026-12-16) · in-flow notice for offline, save-failed and one-time states",
+              "content": "Decided 2026-12-16 · approved by the owner 2026-12-18 · references: Coinbase futures notice, Coinbase passkey notice, Coinbase custom alerts card, Airbnb location warning, Quizlet download success (opened 2026-12-16) · in-flow notice for offline, save-failed and one-time states · approved copy in design/uniflow-components.pen as \"Notice banner\"",
               "textGrowth": "fixed-width"
             },
             {
@@ -15302,7 +15276,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-16: no fill, tint, radius or shadow; the page surface shows through. No warning, danger or success tint tokens are approved. Rejected Coinbase passkey tint, Coinbase alerts card, Airbnb floating card and Quizlet filled/shadowed bar.",
+                      "content": "Decided 2026-12-16: no fill, tint, radius or shadow; the page surface shows through. Owner decision 2026-12-18: notices stay untinted for the pilot; no warning, danger or success tint tokens are added. Rejected Coinbase passkey tint, Coinbase alerts card, Airbnb floating card and Quizlet filled/shadowed bar.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -15497,7 +15471,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-16: optional, max one, on its own line, Subhead 15/20 semibold accent ink #315DEB / #9CB2FF; danger ink only for destructive actions. Coinbase futures and passkey use text actions; Quizlet uses none.",
+                      "content": "Decided 2026-12-16: optional, max one, on its own line, Subhead 15/20 semibold accent ink #315DEB / #9CB2FF; danger ink only for destructive actions. Coinbase futures and passkey use text actions; Quizlet uses none. Owner decision 2026-12-18: keep one text action; one-time notices do not use a filled or tonal button. For offline, Retry stays optional in the component; whether offline auto-syncs is a workflow usage question, not a component decision.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -15711,7 +15685,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Title Body 17/22 semibold primary ink; body Footnote 13/18 regular secondary; optional one text action on its own line, Subhead 15/20 semibold accent ink (danger only for destructive).",
+                      "content": "— Title Body 17/22 semibold primary ink; body Footnote 13/18 regular secondary; optional one text action on its own line, Subhead 15/20 semibold accent ink (danger only for destructive). One-time notices never use a filled or tonal button.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -15902,46 +15876,7 @@
                   "fontSize": 15,
                   "fontWeight": "600",
                   "lineHeight": 1.33,
-                  "content": "Open",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "A6Kt8a",
-                  "name": "Notice banner panel · open · item 1",
-                  "width": 1144,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "— Semantic role map: warning, danger and success tint tokens are not approved; no tinted notice variant can be drawn until they are.",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "wvpFw",
-                  "name": "Notice banner panel · open · item 2",
-                  "width": 1144,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "— Whether offline offers a manual Retry action or relies on automatic sync; drawn with optional Retry.",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "jXl2N",
-                  "name": "Notice banner panel · open · item 3",
-                  "width": 1144,
-                  "fill": "#5B6472",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.45,
-                  "content": "— Whether one-time notices ever use a filled or tonal button instead of a text action; text action held for now.",
+                  "content": "Open — deferred",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -16081,7 +16016,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— This board records a new 2026-12-16 decision under the strict reference standard from five Pixlpin shipped screens; nothing is promoted until owner approval.",
+                  "content": "— This board records the 2026-12-16 decision under the strict reference standard from five Pixlpin shipped screens; approved by the owner 2026-12-18 and promoted to design/uniflow-components.pen.",
                   "textGrowth": "fixed-width"
                 },
                 {
