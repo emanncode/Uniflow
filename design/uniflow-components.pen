@@ -3805,12 +3805,14 @@
                       "type": "text",
                       "id": "ZbkJe",
                       "name": "Button set · usage",
+                      "width": "fill_container",
                       "fill": "#5B6472",
                       "fontFamily": "Inter",
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Actions at large 48 and inline 32. One filled primary per view; secondary is tonal on light surfaces and outlined in dark; text actions have no container. Destructive stays a text action in danger ink."
+                      "content": "Actions at large 48 and inline 32. One filled primary per view; secondary is tonal on light surfaces and outlined in dark; text actions have no container and are non-destructive only. Destructive confirmations use the filled danger button above Cancel.",
+                      "textGrowth": "fixed-width"
                     }
                   ]
                 },
@@ -3962,13 +3964,14 @@
                             {
                               "type": "frame",
                               "id": "arL7j",
-                              "name": "Button · light text destructive",
+                              "name": "Button · light danger",
                               "height": 48,
+                              "fill": "#B42318",
                               "cornerRadius": 999,
                               "gap": 8,
                               "padding": [
                                 0,
-                                12
+                                24
                               ],
                               "justifyContent": "center",
                               "alignItems": "center",
@@ -3976,8 +3979,8 @@
                                 {
                                   "type": "text",
                                   "id": "pwNlY",
-                                  "name": "Button · light text destructive · label",
-                                  "fill": "#B42318",
+                                  "name": "Button · light danger · label",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -4228,13 +4231,14 @@
                             {
                               "type": "frame",
                               "id": "GyatN",
-                              "name": "Button · dark text destructive",
+                              "name": "Button · dark danger",
                               "height": 48,
+                              "fill": "#FF9A90",
                               "cornerRadius": 999,
                               "gap": 8,
                               "padding": [
                                 0,
-                                12
+                                24
                               ],
                               "justifyContent": "center",
                               "alignItems": "center",
@@ -4242,8 +4246,8 @@
                                 {
                                   "type": "text",
                                   "id": "J2xxW",
-                                  "name": "Button · dark text destructive · label",
-                                  "fill": "#FF9A90",
+                                  "name": "Button · dark danger · label",
+                                  "fill": "#111827",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -4433,12 +4437,14 @@
                       "type": "text",
                       "id": "gs8c9",
                       "name": "Button set · values · line 6",
+                      "width": "fill_container",
                       "fill": "#5B6472",
                       "fontFamily": "Inter",
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Text action: no container, horizontal padding 12, label Headline 17/22 semibold. Non-destructive accent ink #315DEB light / #9CB2FF dark; destructive danger ink #B42318 light / #FF9A90 dark."
+                      "content": "Text action: no container, horizontal padding 12, label Headline 17/22 semibold, non-destructive accent ink #315DEB light / #9CB2FF dark. Danger button: filled pill 48, horizontal padding 24, light fill #B42318 with #FFFFFF label 6.57:1; dark fill #FF9A90 with #111827 label 8.68:1. Never a danger text action.",
+                      "textGrowth": "fixed-width"
                     }
                   ]
                 },
@@ -4473,7 +4479,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "One filled primary per view; everything else is secondary or a text action."
+                      "content": "One filled accent primary per view; everything else is secondary or a text action, except a destructive confirmation which pairs a filled danger button with Cancel."
                     },
                     {
                       "type": "text",
@@ -4506,7 +4512,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Text action has no container; non-destructive uses accent ink, destructive stays danger ink."
+                      "content": "Text action has no container and is non-destructive only; destructive confirmations use the filled danger button above Cancel."
                     },
                     {
                       "type": "text",
@@ -7900,7 +7906,7 @@
                                               "fontSize": 13,
                                               "fontWeight": "normal",
                                               "lineHeight": 1.38,
-                                              "content": "Showing saved timetable data. Changes will sync when you reconnect.",
+                                              "content": "Saved timetable · read-only",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -8021,7 +8027,7 @@
                                               "fontSize": 13,
                                               "fontWeight": "normal",
                                               "lineHeight": 1.38,
-                                              "content": "Your response stays on this device. Check your connection and try again.",
+                                              "content": "Check your connection and try again.",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -8142,7 +8148,7 @@
                                               "fontSize": 13,
                                               "fontWeight": "normal",
                                               "lineHeight": 1.38,
-                                              "content": "You can add or drop courses from 08:00.",
+                                              "content": "Add or drop from 08:00.",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -8375,7 +8381,7 @@
                                               "fontSize": 13,
                                               "fontWeight": "normal",
                                               "lineHeight": 1.38,
-                                              "content": "Showing saved timetable data. Changes will sync when you reconnect.",
+                                              "content": "Saved timetable · read-only",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -8496,7 +8502,7 @@
                                               "fontSize": 13,
                                               "fontWeight": "normal",
                                               "lineHeight": 1.38,
-                                              "content": "Your response stays on this device. Check your connection and try again.",
+                                              "content": "Check your connection and try again.",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -8617,7 +8623,7 @@
                                               "fontSize": 13,
                                               "fontWeight": "normal",
                                               "lineHeight": 1.38,
-                                              "content": "You can add or drop courses from 08:00.",
+                                              "content": "Add or drop from 08:00.",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -8813,12 +8819,14 @@
                       "type": "text",
                       "id": "s50edV",
                       "name": "Notice banner · values · line 4",
+                      "width": "fill_container",
                       "fill": "#5B6472",
                       "fontFamily": "Inter",
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Type: title Body 17/22 semibold primary #111827 / #F2F4F7; body Footnote 13/18 regular secondary #5B6472 / #A6ADBB, wraps freely and never truncates; action optional, max one, on its own line, Subhead 15/20 semibold accent ink #315DEB / #9CB2FF (danger ink only for destructive)."
+                      "content": "Type: title Body 17/22 semibold primary #111827 / #F2F4F7; body Footnote 13/18 regular secondary #5B6472 / #A6ADBB, wraps freely and never truncates; action optional, max one, on its own line, Subhead 15/20 semibold accent ink #315DEB / #9CB2FF; destructive confirmations use the filled danger button, never a notice text action.",
+                      "textGrowth": "fixed-width"
                     },
                     {
                       "type": "text",
@@ -8908,7 +8916,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Title Body 17/22 semibold primary ink; body Footnote 13/18 regular secondary; optional one text action on its own line, Subhead 15/20 semibold accent ink (danger only for destructive). One-time notices never use a filled or tonal button."
+                      "content": "Title Body 17/22 semibold primary ink; body Footnote 13/18 regular secondary; optional one text action on its own line, Subhead 15/20 semibold accent ink. One-time notices never use a filled or tonal button."
                     },
                     {
                       "type": "text",

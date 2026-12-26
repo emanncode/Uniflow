@@ -7335,7 +7335,7 @@
                       "fontSize": 15,
                       "fontWeight": "600",
                       "lineHeight": 1.33,
-                      "content": "Light — large 48: primary, pressed, disabled, tonal secondary, text action; inline 32 below",
+                      "content": "Light — large 48: primary, pressed, disabled, tonal secondary, danger button, text action; inline 32 below",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -7348,7 +7348,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Primary #315DEB with white label 5.39:1; pressed #2749BC with white 7.59:1 and no shadow or size change; disabled #E6EAF0 with #5B6472 4.95:1. Secondary is tonal on light surfaces: #E8EEFF fill with #315DEB label 4.65:1. Destructive stays a text action in danger ink #B42318, no container. Non-destructive text action uses accent ink #315DEB, no container. Inline is 32 tall; its hit region is padded to 44 pt iOS / 48 dp Android.",
+                      "content": "Primary #315DEB with white label 5.39:1; pressed #2749BC with white 7.59:1 and no shadow or size change; disabled #E6EAF0 with #5B6472 4.95:1. Secondary is tonal on light surfaces: #E8EEFF fill with #315DEB label 4.65:1. Danger button fills #B42318 with #FFFFFF label 6.57:1. Non-destructive text action uses accent ink #315DEB, no container. Inline is 32 tall; its hit region is padded to 44 pt iOS / 48 dp Android.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -7371,7 +7371,7 @@
                       "fontSize": 15,
                       "fontWeight": "600",
                       "lineHeight": 1.33,
-                      "content": "Dark — large 48: primary, outlined secondary, disabled, text action; inline 32 below",
+                      "content": "Dark — large 48: primary, outlined secondary, disabled, danger button, text action; inline 32 below",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -7384,7 +7384,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Primary #9CB2FF with #111827 label 8.64:1. Secondary is outlined, not tonal: 1 pt #6B7A90 border with #F2F4F7 label, because a tonal #1B2233 fill on the #1C1C1E card is not visible. Disabled #33363B with #A6ADBB 5.38:1, carried from the 2026-12-11 pairs. Danger text action #FF9A90; non-destructive text action #9CB2FF, no container. The rounded dark rectangle is the product's dark card surface, not a board panel.",
+                      "content": "Primary #9CB2FF with #111827 label 8.64:1. Secondary is outlined, not tonal: 1 pt #6B7A90 border with #F2F4F7 label, because a tonal #1B2233 fill on the #1C1C1E card is not visible. Disabled #33363B with #A6ADBB 5.38:1, carried from the 2026-12-11 pairs. Danger button fills #FF9A90 with #111827 label 8.68:1; non-destructive text action #9CB2FF, no container. The rounded dark rectangle is the product's dark card surface, not a board panel.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -7777,14 +7777,14 @@
                     {
                       "type": "text",
                       "id": "nqXnv",
-                      "name": "Row · Text action and destructive · key",
+                      "name": "Row · Text action and danger button · key",
                       "width": 250,
                       "fill": "#111827",
                       "fontFamily": "Inter",
                       "fontSize": 13,
                       "fontWeight": "600",
                       "lineHeight": 1.45,
-                      "content": "Text action and destructive",
+                      "content": "Row · Text action and danger button · key",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -7797,7 +7797,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-14: text action is lowest emphasis, no container; destructive stays a text action in danger ink. Non-destructive text action ink settled 2026-12-18 as accent ink #315DEB light / #9CB2FF dark, matching the notice banner text action; destructive stays danger #B42318 light / #FF9A90 dark.",
+                      "content": "Decided 2026-12-26 under grimlaw review: destructive confirmations use a 48 pt filled danger button plus Cancel, fill from the approved danger role #B42318 light / #FF9A90 dark, label #FFFFFF 6.57:1 / #111827 8.68:1. Text action stays non-destructive only, no container, accent ink #315DEB / #9CB2FF. Earlier destructive-as-text-action decision withdrawn.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -7881,7 +7881,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— One filled primary per view. Everything else is secondary or a text action.",
+                      "content": "— One filled accent primary per view. Everything else is secondary or a text action, except a destructive confirmation which pairs a filled danger button with Cancel.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -7920,7 +7920,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Text action has no container; non-destructive uses accent ink, destructive stays a text action in danger ink.",
+                      "content": "— Text action has no container and is non-destructive only; destructive confirmations use the filled danger button above Cancel.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -8072,7 +8072,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— Filled destructive button: no reference in the set shows one; destructive stays a text action in danger ink.",
+                  "content": "— Danger pressed fill: the light and dark danger button pair is recorded, but its pressed darkening pair is not; not drawn.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -8235,7 +8235,7 @@
                   "fontSize": 15,
                   "fontWeight": "600",
                   "lineHeight": 1.33,
-                  "content": "References — five decision-driving captures and four supporting (Pixlpin, opened 2026-12-14; re-opened 2026-12-16)",
+                  "content": "References — five decision-driving captures, four supporting captures, and destructive-button evidence (Pixlpin, opened 2026-12-14; re-opened 2026-12-16 and 2026-12-26)",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -8248,7 +8248,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "Logged out from Pixlpin, 480-wide library variants: anatomy evidence only, no measurement and no interaction or accessibility evidence. Decision-driving: Coinbase order review, Headspace account form, Klarna sign in, Spotify create account, Wise payments hub. Supporting: Coinbase wallet, Klarna legal, Airbnb log-in, Wise convert. Provenance and full URLs are in design/references/manifest-2026-12-14.md.",
+                  "content": "Logged out from Pixlpin, 480-wide library variants: anatomy evidence only, no measurement and no interaction or accessibility evidence. Decision-driving: Coinbase order review, Headspace account form, Klarna sign in, Spotify create account, Wise payments hub. Supporting: Coinbase wallet, Klarna legal, Airbnb log-in, Wise convert. Destructive-button evidence opened 2026-12-26: Cash App Remove goal and Netflix Remove From Row. Provenance and full URLs are in design/references/manifest-2026-12-14.md and manifest-2026-12-26.md.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -14169,7 +14169,7 @@
                                           "fontSize": 13,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.38,
-                                          "content": "Showing saved timetable. Reconnect to make changes.",
+                                          "content": "Saved timetable · read-only",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -14290,7 +14290,7 @@
                                           "fontSize": 13,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.38,
-                                          "content": "Your response stays on this device. Check your connection and try again.",
+                                          "content": "Check your connection and try again.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -14411,7 +14411,7 @@
                                           "fontSize": 13,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.38,
-                                          "content": "You can add or drop courses from 08:00.",
+                                          "content": "Add or drop from 08:00.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -14644,7 +14644,7 @@
                                           "fontSize": 13,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.38,
-                                          "content": "Showing saved timetable. Reconnect to make changes.",
+                                          "content": "Saved timetable · read-only",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -14765,7 +14765,7 @@
                                           "fontSize": 13,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.38,
-                                          "content": "Your response stays on this device. Check your connection and try again.",
+                                          "content": "Check your connection and try again.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -14886,7 +14886,7 @@
                                           "fontSize": 13,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.38,
-                                          "content": "You can add or drop courses from 08:00.",
+                                          "content": "Add or drop from 08:00.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -15471,7 +15471,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-16: optional, max one, on its own line, Subhead 15/20 semibold accent ink #315DEB / #9CB2FF; danger ink only for destructive actions. Coinbase futures and passkey use text actions; Quizlet uses none. Owner decision 2026-12-18: keep one text action; one-time notices do not use a filled or tonal button. For offline, Retry stays optional in the component; whether offline auto-syncs is a workflow usage question, not a component decision.",
+                      "content": "Decided 2026-12-16; reviewed 2026-12-26: optional, max one, on its own line, Subhead 15/20 semibold accent ink #315DEB / #9CB2FF. Coinbase futures and passkey use text actions; Quizlet uses none. Owner decision 2026-12-18: keep one text action; one-time notices do not use a filled or tonal button. Destructive confirmations use the filled danger button, not a notice action. For offline, Retry stays optional in the component; offline content is read-only and never queues mutations.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -15588,7 +15588,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Draft labels for the notice states: offline 'You're offline' / 'Showing saved timetable data. Changes will sync when you reconnect.' + Retry; save failed 'Status report not saved' / 'Your response stays on this device. Check your connection and try again.' + Try again; one-time 'Course selection opens 21 December' / 'You can add or drop courses from 08:00.' + View courses + dismiss X.",
+                      "content": "Reviewed copy labels for the notice states: offline 'You're offline' / 'Saved timetable · read-only' + Retry; save failed 'Status report not saved' / 'Check your connection and try again.' + Try again; one-time 'Course selection opens 21 December' / 'Add or drop from 08:00.' + View courses + dismiss X.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -15685,7 +15685,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Title Body 17/22 semibold primary ink; body Footnote 13/18 regular secondary; optional one text action on its own line, Subhead 15/20 semibold accent ink (danger only for destructive). One-time notices never use a filled or tonal button.",
+                      "content": "— Title Body 17/22 semibold primary ink; body Footnote 13/18 regular secondary; optional one text action on its own line, Subhead 15/20 semibold accent ink. One-time notices never use a filled or tonal button.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -15724,7 +15724,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Copy is draft until workflow copy review; the notice never truncates its body.",
+                      "content": "— Copy is short and plain: title names the state, optional body gives one short line of what to do, no explanatory sentences; specimen copy is draft pending workflow copy review; the notice never truncates its body.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -27342,6 +27342,36 @@
                                   "children": [
                                     {
                                       "type": "frame",
+                                      "id": "xGcTW",
+                                      "name": "Confirmation dialog · light — destructive · danger button",
+                                      "width": "fill_container",
+                                      "height": 48,
+                                      "fill": "#B42318",
+                                      "cornerRadius": 999,
+                                      "layout": "vertical",
+                                      "gap": 8,
+                                      "padding": [
+                                        0,
+                                        24
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "sGQnr",
+                                          "name": "Confirmation dialog · light — destructive · danger button · label",
+                                          "fill": "#FFFFFF",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 17,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.2941176470588236,
+                                          "content": "Delete timetable"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
                                       "id": "n7HeW1",
                                       "name": "Confirmation dialog · light — destructive · secondary",
                                       "width": "fill_container",
@@ -27366,34 +27396,6 @@
                                           "fontWeight": "600",
                                           "lineHeight": 1.2941176470588236,
                                           "content": "Cancel"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "frame",
-                                      "id": "xGcTW",
-                                      "name": "Confirmation dialog · light — destructive · danger text action",
-                                      "width": "fill_container",
-                                      "height": 48,
-                                      "cornerRadius": 999,
-                                      "layout": "vertical",
-                                      "padding": [
-                                        0,
-                                        12
-                                      ],
-                                      "justifyContent": "center",
-                                      "alignItems": "center",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "id": "sGQnr",
-                                          "name": "Confirmation dialog · light — destructive · danger text action · label",
-                                          "fill": "#B42318",
-                                          "fontFamily": "Inter",
-                                          "fontSize": 17,
-                                          "fontWeight": "600",
-                                          "lineHeight": 1.2941176470588236,
-                                          "content": "Delete timetable"
                                         }
                                       ]
                                     }
@@ -28457,6 +28459,36 @@
                                   "children": [
                                     {
                                       "type": "frame",
+                                      "id": "u34tFN",
+                                      "name": "Confirmation dialog · dark — destructive · danger button",
+                                      "width": "fill_container",
+                                      "height": 48,
+                                      "fill": "#FF9A90",
+                                      "cornerRadius": 999,
+                                      "layout": "vertical",
+                                      "gap": 8,
+                                      "padding": [
+                                        0,
+                                        24
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "eDpCm",
+                                          "name": "Confirmation dialog · dark — destructive · danger button · label",
+                                          "fill": "#111827",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 17,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.2941176470588236,
+                                          "content": "Delete timetable"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
                                       "id": "rNXUG",
                                       "name": "Confirmation dialog · dark — destructive · secondary",
                                       "width": "fill_container",
@@ -28482,34 +28514,6 @@
                                           "fontWeight": "600",
                                           "lineHeight": 1.2941176470588236,
                                           "content": "Cancel"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "frame",
-                                      "id": "u34tFN",
-                                      "name": "Confirmation dialog · dark — destructive · danger text action",
-                                      "width": "fill_container",
-                                      "height": 48,
-                                      "cornerRadius": 999,
-                                      "layout": "vertical",
-                                      "padding": [
-                                        0,
-                                        12
-                                      ],
-                                      "justifyContent": "center",
-                                      "alignItems": "center",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "id": "eDpCm",
-                                          "name": "Confirmation dialog · dark — destructive · danger text action · label",
-                                          "fill": "#FF9A90",
-                                          "fontFamily": "Inter",
-                                          "fontSize": 17,
-                                          "fontWeight": "600",
-                                          "lineHeight": 1.2941176470588236,
-                                          "content": "Delete timetable"
                                         }
                                       ]
                                     }
@@ -28586,7 +28590,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Sheet: rounded top 16 on #FFFFFF, approved modal close bar, Title 1 28/34 semibold #111827, Subhead 15/20 #5B6472, 56 pt detail rows with inset hairlines #E6EAF0, pinned 48 pt primary #315DEB with white label above an unpainted 34 pt safe area. Dialogs: 370 pt card on #FFFFFF radius 16 over #000000 40% scrim; Headline 17/22 semibold title, Subhead 15/20 #5B6472 body; primary #315DEB, secondary tonal #E8EEFF with #315DEB label, danger text action #B42318 with no container.",
+                      "content": "Sheet: rounded top 16 on #FFFFFF, approved modal close bar, Title 1 28/34 semibold #111827, Subhead 15/20 #5B6472, 56 pt detail rows with inset hairlines #E6EAF0, pinned 48 pt primary #315DEB with white label above an unpainted 34 pt safe area. Dialogs: 370 pt card on #FFFFFF radius 16 over #000000 40% scrim; Headline 17/22 semibold title, Subhead 15/20 #5B6472 body; primary #315DEB, secondary tonal #E8EEFF with #315DEB label, danger button filled #B42318 with #FFFFFF label.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -28622,7 +28626,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Sheet #1C1C1E with hairline #33363B; primary ink #F2F4F7, secondary #A6ADBB, accent #9CB2FF; primary button #9CB2FF with #111827 label; secondary outlined 1 pt #6B7A90 with #F2F4F7 label; danger #FF9A90; scrim proxy #000000 60% and shadow proxy #000000 50%. Contrast specimen only; product dark mode is not approved for the pilot.",
+                      "content": "Sheet #1C1C1E with hairline #33363B; primary ink #F2F4F7, secondary #A6ADBB, accent #9CB2FF; primary button #9CB2FF with #111827 label; secondary outlined 1 pt #6B7A90 with #F2F4F7 label; danger button filled #FF9A90 with #111827 label; scrim proxy #000000 60% and shadow proxy #000000 50%. Contrast specimen only; product dark mode is not approved for the pilot.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -28995,7 +28999,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: actions stack full width with 12 pt gap; one filled primary on top, secondary below — tonal #E8EEFF with accent ink #315DEB light, outlined 1 pt #6B7A90 with primary ink #F2F4F7 dark; pill 999, 48 pt, Hit region 44/48 cleared. Revolut stacks Confirm over Go back; Spotify places the filled pill above a lower text action.",
+                      "content": "Decided 2026-12-26: actions stack full width with 12 pt gap; filled primary on top, secondary below — tonal #E8EEFF with accent ink #315DEB light, outlined 1 pt #6B7A90 with primary ink #F2F4F7 dark; pill 999, 48 pt, hit region 44/48 cleared. Destructive confirmation replaces the primary with a filled danger button and keeps Cancel secondary below. Revolut stacks Confirm over Go back; Spotify places the filled pill above a lower text action.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -29010,14 +29014,14 @@
                     {
                       "type": "text",
                       "id": "EHg5O",
-                      "name": "Row · Destructive confirmation — danger text action · key",
+                      "name": "Row · Destructive confirmation — danger button · key",
                       "width": 250,
                       "fill": "#111827",
                       "fontFamily": "Inter",
                       "fontSize": 13,
                       "fontWeight": "600",
                       "lineHeight": 1.45,
-                      "content": "Destructive confirmation — danger text action",
+                      "content": "Row · Destructive confirmation — danger button",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -29030,7 +29034,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: destructive action is a 48 pt danger text action with no container in #B42318 light / #FF9A90 dark, placed below the secondary Cancel in the stack; never a filled or tonal danger button. Approved Button set decision; Apple Calendar shows Delete Event as a danger text action.",
+                      "content": "Decided 2026-12-26 under grimlaw review: destructive action is a 48 pt filled danger button placed above the secondary Cancel. Light fill #B42318 with #FFFFFF label 6.57:1; dark fill #FF9A90 with #111827 label 8.68:1; pill 999, hit region 44/48. Earlier danger-text-action decision from Apple Calendar withdrawn because grimlaw states.destructive-confirms requires a danger button and Cancel. Cash App Remove goal shows a filled danger pill with Cancel; Netflix Remove From Row shows a contained destructive button beside Cancel, though its neutral fill is not taken.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -29065,7 +29069,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: drawn are the bottom sheet light and dark, the standard confirmation with primary and secondary, and the destructive confirmation with secondary and danger text action. Pressed, disabled, loading and error states follow the approved Button set and are not redrawn.",
+                      "content": "Decided 2026-12-26: drawn are the bottom sheet light and dark, the standard confirmation with primary and secondary, and the destructive confirmation with filled danger button and secondary Cancel. Pressed, disabled, loading and error states follow the approved Button set and are not redrawn.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -29188,7 +29192,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Destructive confirmation keeps danger as a text action in danger ink; never a filled or tonal danger button.",
+                      "content": "— Destructive confirmation uses a 48 pt filled danger button above the secondary Cancel; danger is never a text action.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -29302,7 +29306,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Brand-green pill with bold text action below (Spotify): accent and approved button semantics replace the brand colour; destructive uses danger ink.",
+                      "content": "— Brand-green pill with lower bold text action (Spotify): accent and approved button semantics replace the brand colour; destructive uses the approved filled danger button above Cancel.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -29315,7 +29319,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Filled danger button: no approved filled destructive button exists; destructive stays a danger text action.",
+                      "content": "— Neutral dark fill with red text label (Netflix Remove From Row): reads as a neutral control beside Cancel; UniFlow uses the approved danger fill with contrasting label.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -29675,7 +29679,7 @@
                           "fontSize": 11,
                           "fontWeight": "600",
                           "lineHeight": 1.45,
-                          "content": "Take: rounded-top modal sheet, close control, bold title and danger as a text action. Reject: circular shadowed close pill, full-screen takeover and separate danger pill container.",
+                          "content": "Take: rounded-top modal sheet, close control and bold title. Reject: circular shadowed close pill, full-screen takeover, separate danger pill container and destructive action as a text action (superseded 2026-12-26 under grimlaw review).",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -29936,7 +29940,7 @@
                           "fontSize": 11,
                           "fontWeight": "600",
                           "lineHeight": 1.45,
-                          "content": "Take: centred white card over scrim, centred title/body, filled pill above a lower text action. Reject: brand-green accent and the lower action lacking approved danger/secondary semantics.",
+                          "content": "Take: centred white card over scrim, centred title/body, filled pill above lower action. Reject: brand-green accent, lower action without approved destructive semantics, and neutral danger styling.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -30022,23 +30026,36 @@
                           "alignItems": "center",
                           "children": [
                             {
-                              "type": "rectangle",
+                              "type": "frame",
                               "id": "FKxY2",
-                              "name": "Empty state · light — no saved courses with action · state block · 40 pt glyph slot (bookmark)",
-                              "width": 40,
-                              "height": 40,
-                              "stroke": "#7D8798",
-                              "strokeWidth": 1,
-                              "strokeDash": [
-                                3,
-                                3
-                              ],
-                              "cornerRadius": 2
+                              "name": "Empty state · light — no saved courses with action · state block · 56 pt round tinted icon",
+                              "width": 56,
+                              "height": 56,
+                              "fill": "#E8EEFF",
+                              "cornerRadius": 999,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "gWTsX",
+                                  "name": "Empty state · light — no saved courses with action · state block · 24 pt glyph slot (bookmark)",
+                                  "width": 24,
+                                  "height": 24,
+                                  "stroke": "#315DEB",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                }
+                              ]
                             },
                             {
                               "type": "frame",
                               "id": "GYb80",
-                              "name": "Empty state · light — no saved courses with action · state block · gap 12",
+                              "name": "Empty state · light — no saved courses with action · state block · gap 16",
                               "width": "fill_container",
                               "height": 16
                             },
@@ -30117,23 +30134,36 @@
                           "alignItems": "center",
                           "children": [
                             {
-                              "type": "rectangle",
+                              "type": "frame",
                               "id": "Xxt8R",
-                              "name": "Empty state · light — no notices text only · state block · 40 pt glyph slot (inbox)",
-                              "width": 40,
-                              "height": 40,
-                              "stroke": "#7D8798",
-                              "strokeWidth": 1,
-                              "strokeDash": [
-                                3,
-                                3
-                              ],
-                              "cornerRadius": 2
+                              "name": "Empty state · light — no notices text only · state block · 56 pt round tinted icon",
+                              "width": 56,
+                              "height": 56,
+                              "fill": "#E8EEFF",
+                              "cornerRadius": 999,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "o2jApn",
+                                  "name": "Empty state · light — no notices text only · state block · 24 pt glyph slot (inbox)",
+                                  "width": 24,
+                                  "height": 24,
+                                  "stroke": "#315DEB",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                }
+                              ]
                             },
                             {
                               "type": "frame",
                               "id": "b3Ryx7",
-                              "name": "Empty state · light — no notices text only · state block · gap 12",
+                              "name": "Empty state · light — no notices text only · state block · gap 16",
                               "width": "fill_container",
                               "height": 16
                             },
@@ -30294,23 +30324,36 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "rectangle",
+                                  "type": "frame",
                                   "id": "V7oO3t",
-                                  "name": "Full-page offline · light — no cached content · state block · 40 pt glyph slot (wifi-slash)",
-                                  "width": 40,
-                                  "height": 40,
-                                  "stroke": "#7D8798",
-                                  "strokeWidth": 1,
-                                  "strokeDash": [
-                                    3,
-                                    3
-                                  ],
-                                  "cornerRadius": 2
+                                  "name": "Full-page offline · light — no cached content · state block · 56 pt round tinted icon",
+                                  "width": 56,
+                                  "height": 56,
+                                  "fill": "#E6EAF0",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "HZOqh",
+                                      "name": "Full-page offline · light — no cached content · state block · 24 pt glyph slot (wifi-slash)",
+                                      "width": 24,
+                                      "height": 24,
+                                      "stroke": "#5B6472",
+                                      "strokeWidth": 1,
+                                      "strokeDash": [
+                                        3,
+                                        3
+                                      ],
+                                      "cornerRadius": 2
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
                                   "id": "vrZXc",
-                                  "name": "Full-page offline · light — no cached content · state block · gap 12",
+                                  "name": "Full-page offline · light — no cached content · state block · gap 16",
                                   "width": "fill_container",
                                   "height": 16
                                 },
@@ -30339,7 +30382,7 @@
                                   "fontWeight": "normal",
                                   "lineHeight": 1.3333333333333333,
                                   "textAlign": "center",
-                                  "content": "Connect to load your timetable for the first time.",
+                                  "content": "Connect to load your timetable.",
                                   "textGrowth": "fixed-width"
                                 },
                                 {
@@ -30594,7 +30637,7 @@
                                               "fontSize": 13,
                                               "fontWeight": "normal",
                                               "lineHeight": 1.3846153846153846,
-                                              "content": "Showing saved timetable. Reconnect to make changes.",
+                                              "content": "Saved timetable · read-only",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -30749,23 +30792,36 @@
                           "alignItems": "center",
                           "children": [
                             {
-                              "type": "rectangle",
+                              "type": "frame",
                               "id": "UwGf7",
-                              "name": "Empty state · dark — no saved courses with action · state block · 40 pt glyph slot (bookmark)",
-                              "width": 40,
-                              "height": 40,
-                              "stroke": "#6B7A90",
-                              "strokeWidth": 1,
-                              "strokeDash": [
-                                3,
-                                3
-                              ],
-                              "cornerRadius": 2
+                              "name": "Empty state · dark — no saved courses with action · state block · 56 pt round tinted icon",
+                              "width": 56,
+                              "height": 56,
+                              "fill": "#1B2233",
+                              "cornerRadius": 999,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "ruAO3",
+                                  "name": "Empty state · dark — no saved courses with action · state block · 24 pt glyph slot (bookmark)",
+                                  "width": 24,
+                                  "height": 24,
+                                  "stroke": "#9CB2FF",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                }
+                              ]
                             },
                             {
                               "type": "frame",
                               "id": "Vfjlq",
-                              "name": "Empty state · dark — no saved courses with action · state block · gap 12",
+                              "name": "Empty state · dark — no saved courses with action · state block · gap 16",
                               "width": "fill_container",
                               "height": 16
                             },
@@ -30844,23 +30900,36 @@
                           "alignItems": "center",
                           "children": [
                             {
-                              "type": "rectangle",
+                              "type": "frame",
                               "id": "S3pio",
-                              "name": "Empty state · dark — no notices text only · state block · 40 pt glyph slot (inbox)",
-                              "width": 40,
-                              "height": 40,
-                              "stroke": "#6B7A90",
-                              "strokeWidth": 1,
-                              "strokeDash": [
-                                3,
-                                3
-                              ],
-                              "cornerRadius": 2
+                              "name": "Empty state · dark — no notices text only · state block · 56 pt round tinted icon",
+                              "width": 56,
+                              "height": 56,
+                              "fill": "#1B2233",
+                              "cornerRadius": 999,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "i6zjA",
+                                  "name": "Empty state · dark — no notices text only · state block · 24 pt glyph slot (inbox)",
+                                  "width": 24,
+                                  "height": 24,
+                                  "stroke": "#9CB2FF",
+                                  "strokeWidth": 1,
+                                  "strokeDash": [
+                                    3,
+                                    3
+                                  ],
+                                  "cornerRadius": 2
+                                }
+                              ]
                             },
                             {
                               "type": "frame",
                               "id": "cRjvx",
-                              "name": "Empty state · dark — no notices text only · state block · gap 12",
+                              "name": "Empty state · dark — no notices text only · state block · gap 16",
                               "width": "fill_container",
                               "height": 16
                             },
@@ -31028,23 +31097,36 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "rectangle",
+                                  "type": "frame",
                                   "id": "TODkG",
-                                  "name": "Full-page offline · dark — no cached content · state block · 40 pt glyph slot (wifi-slash)",
-                                  "width": 40,
-                                  "height": 40,
-                                  "stroke": "#6B7A90",
-                                  "strokeWidth": 1,
-                                  "strokeDash": [
-                                    3,
-                                    3
-                                  ],
-                                  "cornerRadius": 2
+                                  "name": "Full-page offline · dark — no cached content · state block · 56 pt round tinted icon",
+                                  "width": 56,
+                                  "height": 56,
+                                  "fill": "#33363B",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "s6njmA",
+                                      "name": "Full-page offline · dark — no cached content · state block · 24 pt glyph slot (wifi-slash)",
+                                      "width": 24,
+                                      "height": 24,
+                                      "stroke": "#A6ADBB",
+                                      "strokeWidth": 1,
+                                      "strokeDash": [
+                                        3,
+                                        3
+                                      ],
+                                      "cornerRadius": 2
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
                                   "id": "Tb0IA",
-                                  "name": "Full-page offline · dark — no cached content · state block · gap 12",
+                                  "name": "Full-page offline · dark — no cached content · state block · gap 16",
                                   "width": "fill_container",
                                   "height": 16
                                 },
@@ -31080,7 +31162,7 @@
                                   "fontWeight": "normal",
                                   "lineHeight": 1.3333333333333333,
                                   "textAlign": "center",
-                                  "content": "Connect to load your timetable for the first time.",
+                                  "content": "Connect to load your timetable.",
                                   "textGrowth": "fixed-width"
                                 },
                                 {
@@ -31335,7 +31417,7 @@
                                               "fontSize": 13,
                                               "fontWeight": "normal",
                                               "lineHeight": 1.3846153846153846,
-                                              "content": "Showing saved timetable. Reconnect to make changes.",
+                                              "content": "Saved timetable · read-only",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -31496,7 +31578,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Empty and offline blocks: flat on canvas #F2F4F7, no card; 40 pt dashed slot #7D8798, Headline 17/22 semibold #111827 title, Subhead 15/20 #5B6472 body at 300 pt, optional 32 pt inline primary #315DEB with white label. Full-page offline uses the wifi-slash slot and no Notice banner. In-flow notice: approved Notice banner full-bleed under the header, warning rule #8A5A00, title 17/600 #111827, body 13/18 #5B6472, action 15/600 #315DEB, 1 pt hairline #E6EAF0, no dismiss X; cached content continues below.",
+                      "content": "Empty and offline blocks: flat on canvas #F2F4F7, no card; 56 pt round tinted icon with a 24 pt dashed glyph slot, 16 pt gap, Headline 17/22 semibold #111827 title, at most one short line of what to do, optional 32 pt inline primary #315DEB with white label. Empty/no-results icon uses accent tint #E8EEFF and accent glyph #315DEB; full-page offline uses neutral separator fill #E6EAF0 and secondary ink #5B6472 glyph and no Notice banner. In-flow notice: approved Notice banner full-bleed under the header, warning rule #8A5A00, title 17/600 #111827, body 13/18 #5B6472, action 15/600 #315DEB, 1 pt hairline #E6EAF0, no dismiss X; cached content continues below.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -31605,27 +31687,27 @@
                     {
                       "type": "text",
                       "id": "oGH9V",
-                      "name": "Row · Glyph slot — 40 pt dashed semantic slot · key",
+                      "name": "Row · Round tinted icon — 56 pt container with 24 pt glyph slot · key",
                       "width": 250,
                       "fill": "#111827",
                       "fontFamily": "Inter",
                       "fontSize": 13,
                       "fontWeight": "600",
                       "lineHeight": 1.45,
-                      "content": "Glyph slot — 40 pt dashed semantic slot",
+                      "content": "Round tinted icon — 56 pt container with 24 pt glyph slot",
                       "textGrowth": "fixed-width"
                     },
                     {
                       "type": "text",
                       "id": "bbknH",
-                      "name": "Row · Glyph slot — 40 pt dashed semantic slot · value",
+                      "name": "Row · Round tinted icon — 56 pt container with 24 pt glyph slot · value",
                       "width": 878,
                       "fill": "#5B6472",
                       "fontFamily": "Inter",
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Foundation, Family 5: 40 pt from the approved icon scale, dashed 1 pt [3,3] state border #7D8798 / #6B7A90, radius 2, standing in for a Font Awesome Free Classic Solid glyph (bookmark, inbox, wifi-slash). Klarna leads with an icon above the title; Netflix's circular outline is replaced by the approved dashed slot.",
+                      "content": "Decided 2026-12-26 under grimlaw review: one centred block leads with a 56 pt round tinted icon containing a 24 pt dashed glyph slot standing in for Font Awesome Free Classic Solid (bookmark, inbox, wifi-slash). Empty and no-results use accent tint #E8EEFF light / #1B2233 dark with accent glyph #315DEB / #9CB2FF. Offline uses neutral separator fill #E6EAF0 / #33363B with secondary ink glyph #5B6472 / #A6ADBB, 4.95:1 / 5.38:1. Cash App Remove goal opened 2026-12-26 shows the round tinted icon anatomy; Klarna and Spotify show the centred block.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -31660,7 +31742,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Foundation, Family 3: primary ink #111827 / #F2F4F7, centred, 12 pt below the glyph slot at 320 pt width. Klarna and Spotify both centre a bold statement line above the supporting sentence.",
+                      "content": "Foundation, Family 3: primary ink #111827 / #F2F4F7, centred, 16 pt below the round icon at 320 pt width. Klarna and Spotify both centre a bold statement line; explanatory body sentences are rejected under words.short-and-plain.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -31695,7 +31777,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Foundation, Family 3: secondary ink #5B6472 / #A6ADBB, centred, 4 pt below the title at 300 pt max width. Klarna and Spotify centre a short supporting sentence; no body copy is truncated.",
+                      "content": "Foundation, Family 3: secondary ink #5B6472 / #A6ADBB, centred at 300 pt max width, reserved for one short line of what to do; no explanatory sentences or hints. Full-page offline carries one line: 'Connect to load your timetable.'",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -31800,7 +31882,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: centred glyph, one-line statement and short explanation; action optional. Copy names the absence and what will appear; the specimen copy is synthetic pending workflow copy review. Headspace's empty canvas shows a sparse page is valid; its tinted explanation strip is rejected.",
+                      "content": "Decided 2026-12-26: centred 56 pt round tinted icon, one-line title naming the absence, optional single action where the user can act; explanatory sentences removed. Headspace's sparse canvas is valid; its tinted explanation strip and Klarna's long intro are rejected. Specimen copy is synthetic pending workflow copy review.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -31835,7 +31917,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: same anatomy with wifi-slash slot, title 'You're offline', one-sentence explanation and inline primary 'Try again'. Shown alone on the page; never stacked with the approved Notice banner because there is no cached content and two messages would repeat the state.",
+                      "content": "Decided 2026-12-26: same anatomy with neutral round tinted wifi-slash icon, title 'You're offline', one line of what to do 'Connect to load your timetable.' and inline primary 'Try again'. Shown alone on the page; never stacked with the approved Notice banner because there is no cached content and two messages would repeat the state.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -31870,7 +31952,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: when saved content is available, the approved Notice banner sits full-bleed directly under the screen header, pushes cached content down and keeps the page usable; title 'You're offline', warning 4 pt rule, wifi-slash 20 pt slot, no dismiss X, one optional text action 'Retry'. The full-page block never appears on the same screen.",
+                      "content": "Decided 2026-12-26: when saved content is available, the approved Notice banner sits full-bleed directly under the screen header, pushes cached content down and keeps the page usable; title 'You're offline', body 'Saved timetable · read-only', warning 4 pt rule, wifi-slash 20 pt slot, no dismiss X, one optional text action 'Retry'. The full-page block never appears on the same screen.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -31905,7 +31987,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19 from the workflow rule: offline content is read-only; server mutations require connection and are never queued. The banner specimen uses 'Showing saved timetable. Reconnect to make changes.' — the approved Notice banner's draft sync sentence predates this rule; component anatomy is unchanged.",
+                      "content": "Decided 2026-12-26 under the grimlaw review from the workflow rule: offline content is read-only; server mutations require connection and are never queued. The banner uses 'Saved timetable · read-only'; the earlier sync wording is withdrawn.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -32103,7 +32185,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Anatomy: 40 pt dashed semantic glyph slot, 12 pt gap, Headline 17/22 semibold title, 4 pt gap, Subhead 15/20 body centred at 300 pt max width, optional 24 pt gap to one inline primary action.",
+                      "content": "— Anatomy: 56 pt round tinted icon with a 24 pt dashed glyph slot, 16 pt gap, Headline 17/22 semibold title, at most one short line of what to do at 300 pt max width, optional 24 pt gap to one inline primary action.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -32116,7 +32198,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Copy states the absence and what happens next; never truncate the body; specimen copy is draft pending workflow copy review.",
+                      "content": "— Copy is short and plain: name the absence or state in one line and at most one short line of what to do; no explanatory sentences or hints; never truncate; specimen copy is draft pending workflow copy review.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -32129,7 +32211,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Full-page offline is only for no cached content: wifi-slash slot, 'You're offline', explanation and 'Try again'; no Notice banner on the same screen.",
+                      "content": "— Full-page offline is only for no cached content: neutral round tinted wifi-slash icon, 'You're offline', one line 'Connect to load your timetable.' and 'Try again'; no Notice banner on the same screen.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -32230,7 +32312,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Headspace tinted explanation strip: adds a tinted bar needing a new colour token and separates the explanation from the empty area; a centred block states what is missing and what comes next.",
+                      "content": "— Headspace tinted explanation strip: adds a tinted bar needing a new colour token and separates the explanation from the empty area; a centred block states what is missing in one title line and at most one short line of what to do.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -32256,7 +32338,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Klarna long page intro above the centred block: the intro explains the whole flow; the state block keeps one statement and one sentence.",
+                      "content": "— Klarna long page intro above the centred block: the intro explains the whole flow; the state block keeps one title line and at most one short line of what to do.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -32499,7 +32581,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— Dashed 40 pt slots stand in for Font Awesome Free Classic Solid glyphs (bookmark, inbox, wifi-slash); no icon is hand-drawn.",
+                  "content": "— 24 pt dashed glyph slots sit inside 56 pt round tinted icons and stand in for Font Awesome Free Classic Solid glyphs (bookmark, inbox, wifi-slash); no icon is hand-drawn.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -32525,7 +32607,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— The Notice banner specimen keeps approved anatomy and changes only the draft offline body copy to match read-only offline behaviour; 4 pt warning rule, 20 pt slot, 1 pt bottom hairline and no dismiss X are unchanged.",
+                  "content": "— The Notice banner specimen keeps approved anatomy and uses the reviewed short copy: offline 'Saved timetable · read-only', save failed 'Check your connection and try again.', one-time 'Add or drop from 08:00.'; 4 pt rule, 20 pt slot, 1 pt hairline and no dismiss X unchanged.",
                   "textGrowth": "fixed-width"
                 },
                 {
