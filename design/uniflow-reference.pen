@@ -2628,7 +2628,7 @@
                           "height": 32,
                           "stroke": "#315DEB",
                           "strokeWidth": 1,
-                          "fill": "#F6E4E4",
+                          "fill": "#E8EEFF",
                           "cornerRadius": 999,
                           "gap": 8,
                           "padding": [
@@ -2642,7 +2642,7 @@
                               "type": "text",
                               "id": "uhNEx",
                               "name": "Chip · Today selected · label",
-                              "fill": "#C44B50",
+                              "fill": "#315DEB",
                               "fontFamily": "Inter",
                               "fontSize": 15,
                               "fontWeight": "600",
@@ -2821,7 +2821,7 @@
                               "type": "text",
                               "id": "tBXq5",
                               "name": "Dark chip · Today selected · label",
-                              "fill": "#DB9396",
+                              "fill": "#9CB2FF",
                               "fontFamily": "Inter",
                               "fontSize": 15,
                               "fontWeight": "600",
@@ -4692,7 +4692,7 @@
                           "height": 44,
                           "stroke": "#E6EAF0",
                           "strokeWidth": 1,
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "cornerRadius": 8
                         },
                         {
@@ -4726,7 +4726,7 @@
                           "height": 44,
                           "stroke": "#E6EAF0",
                           "strokeWidth": 1,
-                          "fill": "#DB9396",
+                          "fill": "#9CB2FF",
                           "cornerRadius": 8
                         },
                         {
@@ -4796,7 +4796,7 @@
                           "height": 44,
                           "stroke": "#E6EAF0",
                           "strokeWidth": 1,
-                          "fill": "#F6E4E4",
+                          "fill": "#E8EEFF",
                           "cornerRadius": 8
                         },
                         {
@@ -5674,7 +5674,7 @@
                           "name": "Spacing · 4 · bar",
                           "width": 16,
                           "height": 12,
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "cornerRadius": 2
                         },
                         {
@@ -5705,7 +5705,7 @@
                           "name": "Spacing · 8 · bar",
                           "width": 32,
                           "height": 12,
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "cornerRadius": 2
                         },
                         {
@@ -5736,7 +5736,7 @@
                           "name": "Spacing · 12 · bar",
                           "width": 48,
                           "height": 12,
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "cornerRadius": 2
                         },
                         {
@@ -5767,7 +5767,7 @@
                           "name": "Spacing · 16 · bar",
                           "width": 64,
                           "height": 12,
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "cornerRadius": 2
                         },
                         {
@@ -5798,7 +5798,7 @@
                           "name": "Spacing · 24 · bar",
                           "width": 96,
                           "height": 12,
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "cornerRadius": 2
                         },
                         {
@@ -5829,7 +5829,7 @@
                           "name": "Spacing · 32 · bar",
                           "width": 128,
                           "height": 12,
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "cornerRadius": 2
                         },
                         {
@@ -5860,7 +5860,7 @@
                           "name": "Spacing · 48 · bar",
                           "width": 192,
                           "height": 12,
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "cornerRadius": 2
                         },
                         {
@@ -5891,7 +5891,7 @@
                           "name": "Spacing · 64 · bar",
                           "width": 256,
                           "height": 12,
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "cornerRadius": 2
                         },
                         {
@@ -6112,7 +6112,7 @@
                                   "name": "Shape · pill · box",
                                   "width": 160,
                                   "height": 96,
-                                  "fill": "#C44B50",
+                                  "fill": "#315DEB",
                                   "cornerRadius": 48
                                 },
                                 {
@@ -6732,19 +6732,6 @@
                   "textGrowth": "fixed-width"
                 }
               ]
-            },
-            {
-              "type": "text",
-              "id": "Aznqq",
-              "x": 48,
-              "y": 2950,
-              "name": "Palette change note — 2026-12-26",
-              "layoutPosition": "absolute",
-              "fill": "#111827",
-              "fontFamily": "Inter",
-              "fontSize": 14,
-              "fontWeight": "normal",
-              "content": "Palette change — 2026-12-26: accent #315DEB → #C44B50 (Airbnb red, measured from airbnb-explore-categories.webp, opened 2026-12-19). One accent only (one-consistent-theme, ALWAYS). Derived values: light accent tint #F6E4E4 (for tonal/secondary fills), dark accent #DB9396 (dark-mode specimens only; product dark mode not approved for pilot), pressed #A53F44 (light primary pressed state). All derived values labelled here; not measured from references."
             }
           ]
         },
@@ -6813,7 +6800,7 @@
                           "id": "aW4QI",
                           "name": "Button · light primary",
                           "height": 48,
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "cornerRadius": 999,
                           "gap": 8,
                           "padding": [
@@ -6841,7 +6828,7 @@
                           "id": "V28851",
                           "name": "Button · light primary pressed",
                           "height": 48,
-                          "fill": "#A53F44",
+                          "fill": "#2749BC",
                           "cornerRadius": 999,
                           "gap": 8,
                           "padding": [
@@ -6907,7 +6894,7 @@
                           "id": "qM8nb",
                           "name": "Button · light secondary tonal",
                           "height": 48,
-                          "fill": "#F6E4E4",
+                          "fill": "#E8EEFF",
                           "cornerRadius": 999,
                           "gap": 8,
                           "padding": [
@@ -6921,7 +6908,7 @@
                               "type": "text",
                               "id": "zurjq",
                               "name": "Button · light secondary tonal · label",
-                              "fill": "#C44B50",
+                              "fill": "#315DEB",
                               "fontFamily": "Inter",
                               "fontSize": 17,
                               "fontWeight": "600",
@@ -6975,7 +6962,7 @@
                               "type": "text",
                               "id": "ONXnF",
                               "name": "Button · light text action · label",
-                              "fill": "#C44B50",
+                              "fill": "#315DEB",
                               "fontFamily": "Inter",
                               "fontSize": 17,
                               "fontWeight": "600",
@@ -6999,7 +6986,7 @@
                           "id": "ixYp8",
                           "name": "Button · light inline primary",
                           "height": 32,
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "cornerRadius": 999,
                           "gap": 8,
                           "padding": [
@@ -7027,7 +7014,7 @@
                           "id": "yRDuW",
                           "name": "Button · light inline secondary tonal",
                           "height": 32,
-                          "fill": "#F6E4E4",
+                          "fill": "#E8EEFF",
                           "cornerRadius": 999,
                           "gap": 8,
                           "padding": [
@@ -7041,7 +7028,7 @@
                               "type": "text",
                               "id": "r9Lt0a",
                               "name": "Button · light inline secondary tonal · label",
-                              "fill": "#C44B50",
+                              "fill": "#315DEB",
                               "fontFamily": "Inter",
                               "fontSize": 15,
                               "fontWeight": "600",
@@ -7106,7 +7093,7 @@
                           "id": "kAqcf",
                           "name": "Button · dark primary",
                           "height": 48,
-                          "fill": "#DB9396",
+                          "fill": "#9CB2FF",
                           "cornerRadius": 999,
                           "gap": 8,
                           "padding": [
@@ -7241,7 +7228,7 @@
                               "type": "text",
                               "id": "SUWkE",
                               "name": "Button · dark text action · label",
-                              "fill": "#DB9396",
+                              "fill": "#9CB2FF",
                               "fontFamily": "Inter",
                               "fontSize": 17,
                               "fontWeight": "600",
@@ -7265,7 +7252,7 @@
                           "id": "rhLRi",
                           "name": "Button · dark inline primary",
                           "height": 32,
-                          "fill": "#DB9396",
+                          "fill": "#9CB2FF",
                           "cornerRadius": 999,
                           "gap": 8,
                           "padding": [
@@ -8970,7 +8957,7 @@
                               "type": "text",
                               "id": "CECxk",
                               "name": "Status row · light 1 · status label",
-                              "fill": "#C44B50",
+                              "fill": "#315DEB",
                               "fontFamily": "Inter",
                               "fontSize": 12,
                               "fontWeight": "600",
@@ -9270,7 +9257,7 @@
                           "type": "text",
                           "id": "M9u7Cb",
                           "name": "Detail status label · light Now",
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "600",
@@ -9305,7 +9292,7 @@
                           "type": "text",
                           "id": "VthoG",
                           "name": "Status label · glyph word light",
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "600",
@@ -9383,7 +9370,7 @@
                               "type": "text",
                               "id": "ZmvRT",
                               "name": "Status row · dark 1 · status label",
-                              "fill": "#DB9396",
+                              "fill": "#9CB2FF",
                               "fontFamily": "Inter",
                               "fontSize": 12,
                               "fontWeight": "600",
@@ -9683,7 +9670,7 @@
                           "type": "text",
                           "id": "XUiK2",
                           "name": "Detail status label · dark Now",
-                          "fill": "#DB9396",
+                          "fill": "#9CB2FF",
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "600",
@@ -9718,7 +9705,7 @@
                           "type": "text",
                           "id": "ReOB4",
                           "name": "Status label · glyph word dark",
-                          "fill": "#DB9396",
+                          "fill": "#9CB2FF",
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "600",
@@ -10737,7 +10724,7 @@
                           "type": "text",
                           "id": "USUaA",
                           "name": "Class row · light 1 default · status label",
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "600",
@@ -10963,7 +10950,7 @@
                           "type": "text",
                           "id": "lt3PX",
                           "name": "Class row · dark 1 default · status label",
-                          "fill": "#DB9396",
+                          "fill": "#9CB2FF",
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "600",
@@ -12296,7 +12283,7 @@
                       "name": "Schedule row · light 2 now",
                       "width": "fill_container",
                       "height": 72,
-                      "fill": "#F6E4E4",
+                      "fill": "#E8EEFF",
                       "gap": 16,
                       "alignItems": "center",
                       "children": [
@@ -12306,7 +12293,7 @@
                           "name": "Schedule row · light 2 now · 4 pt identity rule",
                           "width": 4,
                           "height": 72,
-                          "fill": "#C44B50"
+                          "fill": "#315DEB"
                         },
                         {
                           "type": "frame",
@@ -12348,7 +12335,7 @@
                           "type": "text",
                           "id": "qXDxy",
                           "name": "Schedule row · light 2 now · status label",
-                          "fill": "#C44B50",
+                          "fill": "#315DEB",
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "600",
@@ -12670,7 +12657,7 @@
                           "name": "Schedule row · dark 2 now · 4 pt identity rule",
                           "width": 4,
                           "height": 72,
-                          "fill": "#DB9396"
+                          "fill": "#9CB2FF"
                         },
                         {
                           "type": "frame",
@@ -12712,7 +12699,7 @@
                           "type": "text",
                           "id": "du0vU",
                           "name": "Schedule row · dark 2 now · status label",
-                          "fill": "#DB9396",
+                          "fill": "#9CB2FF",
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "600",
@@ -14192,7 +14179,7 @@
                                       "id": "RJbWd",
                                       "name": "Notice banner · light 1 offline · action",
                                       "width": "fill_container",
-                                      "fill": "#C44B50",
+                                      "fill": "#315DEB",
                                       "fontFamily": "Inter",
                                       "fontSize": 15,
                                       "fontWeight": "600",
@@ -14313,7 +14300,7 @@
                                       "id": "ckkIq",
                                       "name": "Notice banner · light 2 save failed · action",
                                       "width": "fill_container",
-                                      "fill": "#C44B50",
+                                      "fill": "#315DEB",
                                       "fontFamily": "Inter",
                                       "fontSize": 15,
                                       "fontWeight": "600",
@@ -14358,7 +14345,7 @@
                               "name": "Notice banner · light 3 one-time notice · 4 pt semantic rule",
                               "width": 4,
                               "height": 94,
-                              "fill": "#C44B50"
+                              "fill": "#315DEB"
                             },
                             {
                               "type": "frame",
@@ -14434,7 +14421,7 @@
                                       "id": "oyE7B",
                                       "name": "Notice banner · light 3 one-time notice · action",
                                       "width": "fill_container",
-                                      "fill": "#C44B50",
+                                      "fill": "#315DEB",
                                       "fontFamily": "Inter",
                                       "fontSize": 15,
                                       "fontWeight": "600",
@@ -14667,7 +14654,7 @@
                                       "id": "SQlzU",
                                       "name": "Notice banner · dark 1 offline · action",
                                       "width": "fill_container",
-                                      "fill": "#DB9396",
+                                      "fill": "#9CB2FF",
                                       "fontFamily": "Inter",
                                       "fontSize": 15,
                                       "fontWeight": "600",
@@ -14788,7 +14775,7 @@
                                       "id": "TRgN4",
                                       "name": "Notice banner · dark 2 save failed · action",
                                       "width": "fill_container",
-                                      "fill": "#DB9396",
+                                      "fill": "#9CB2FF",
                                       "fontFamily": "Inter",
                                       "fontSize": 15,
                                       "fontWeight": "600",
@@ -14833,7 +14820,7 @@
                               "name": "Notice banner · dark 3 one-time notice · 4 pt semantic rule",
                               "width": 4,
                               "height": 94,
-                              "fill": "#DB9396"
+                              "fill": "#9CB2FF"
                             },
                             {
                               "type": "frame",
@@ -14909,7 +14896,7 @@
                                       "id": "gAFED",
                                       "name": "Notice banner · dark 3 one-time notice · action",
                                       "width": "fill_container",
-                                      "fill": "#DB9396",
+                                      "fill": "#9CB2FF",
                                       "fontFamily": "Inter",
                                       "fontSize": 15,
                                       "fontWeight": "600",
@@ -16774,7 +16761,7 @@
                                   "type": "text",
                                   "id": "Nbaff",
                                   "name": "Screen header · light modal close bar · action label",
-                                  "fill": "#C44B50",
+                                  "fill": "#315DEB",
                                   "fontFamily": "Inter",
                                   "fontSize": 15,
                                   "fontWeight": "600",
@@ -17213,7 +17200,7 @@
                                   "type": "text",
                                   "id": "WFmxP",
                                   "name": "Screen header · dark modal close bar · action label",
-                                  "fill": "#DB9396",
+                                  "fill": "#9CB2FF",
                                   "fontFamily": "Inter",
                                   "fontSize": 15,
                                   "fontWeight": "600",
@@ -18828,7 +18815,7 @@
                                       "type": "text",
                                       "id": "KXzG4",
                                       "name": "Tab bar · light Today active Inbox unread · Today · label",
-                                      "fill": "#C44B50",
+                                      "fill": "#315DEB",
                                       "fontFamily": "Inter",
                                       "fontSize": 11,
                                       "fontWeight": "600",
@@ -18976,7 +18963,7 @@
                                               "name": "Tab bar · light Today active Inbox unread · Inbox · unread dot 8",
                                               "width": 8,
                                               "height": 8,
-                                              "fill": "#C44B50",
+                                              "fill": "#315DEB",
                                               "cornerRadius": 999
                                             }
                                           ]
@@ -19227,7 +19214,7 @@
                                       "type": "text",
                                       "id": "Gk4ux",
                                       "name": "Tab bar · light Inbox active · Inbox · label",
-                                      "fill": "#C44B50",
+                                      "fill": "#315DEB",
                                       "fontFamily": "Inter",
                                       "fontSize": 11,
                                       "fontWeight": "600",
@@ -19339,7 +19326,7 @@
                                       "type": "text",
                                       "id": "UVAQG",
                                       "name": "Tab bar · dark Today active Inbox unread · Today · label",
-                                      "fill": "#DB9396",
+                                      "fill": "#9CB2FF",
                                       "fontFamily": "Inter",
                                       "fontSize": 11,
                                       "fontWeight": "600",
@@ -19487,7 +19474,7 @@
                                               "name": "Tab bar · dark Today active Inbox unread · Inbox · unread dot 8",
                                               "width": 8,
                                               "height": 8,
-                                              "fill": "#DB9396",
+                                              "fill": "#9CB2FF",
                                               "cornerRadius": 999
                                             }
                                           ]
@@ -23289,7 +23276,7 @@
                                   "name": "Week strip · light Tuesday selected Thursday today · T9 · date circle selected 36",
                                   "width": 36,
                                   "height": 36,
-                                  "fill": "#C44B50",
+                                  "fill": "#315DEB",
                                   "cornerRadius": 999,
                                   "justifyContent": "center",
                                   "alignItems": "center",
@@ -23406,7 +23393,7 @@
                                       "type": "text",
                                       "id": "pW2lb",
                                       "name": "Week strip · light Tuesday selected Thursday today · T11 · date",
-                                      "fill": "#C44B50",
+                                      "fill": "#315DEB",
                                       "fontFamily": "Inter",
                                       "fontSize": 17,
                                       "fontWeight": "normal",
@@ -23421,7 +23408,7 @@
                                   "name": "Week strip · light Tuesday selected Thursday today · T11 · today dot 4",
                                   "width": 4,
                                   "height": 4,
-                                  "fill": "#C44B50",
+                                  "fill": "#315DEB",
                                   "cornerRadius": 999
                                 }
                               ]
@@ -23802,7 +23789,7 @@
                                   "name": "Week strip · light today selected · T11 · date circle selected 36",
                                   "width": 36,
                                   "height": 36,
-                                  "fill": "#C44B50",
+                                  "fill": "#315DEB",
                                   "cornerRadius": 999,
                                   "justifyContent": "center",
                                   "alignItems": "center",
@@ -23826,7 +23813,7 @@
                                   "name": "Week strip · light today selected · T11 · today dot 4",
                                   "width": 4,
                                   "height": 4,
-                                  "fill": "#C44B50",
+                                  "fill": "#315DEB",
                                   "cornerRadius": 999
                                 }
                               ]
@@ -24027,7 +24014,7 @@
                               "type": "text",
                               "id": "ptD0m",
                               "name": "Day section headers · light · today · label",
-                              "fill": "#C44B50",
+                              "fill": "#315DEB",
                               "fontFamily": "Inter",
                               "fontSize": 13,
                               "fontWeight": "600",
@@ -24201,7 +24188,7 @@
                                   "name": "Week strip · dark Tuesday selected Thursday today · T9 · date circle selected 36",
                                   "width": 36,
                                   "height": 36,
-                                  "fill": "#DB9396",
+                                  "fill": "#9CB2FF",
                                   "cornerRadius": 999,
                                   "justifyContent": "center",
                                   "alignItems": "center",
@@ -24318,7 +24305,7 @@
                                       "type": "text",
                                       "id": "A5BVG",
                                       "name": "Week strip · dark Tuesday selected Thursday today · T11 · date",
-                                      "fill": "#DB9396",
+                                      "fill": "#9CB2FF",
                                       "fontFamily": "Inter",
                                       "fontSize": 17,
                                       "fontWeight": "normal",
@@ -24333,7 +24320,7 @@
                                   "name": "Week strip · dark Tuesday selected Thursday today · T11 · today dot 4",
                                   "width": 4,
                                   "height": 4,
-                                  "fill": "#DB9396",
+                                  "fill": "#9CB2FF",
                                   "cornerRadius": 999
                                 }
                               ]
@@ -24714,7 +24701,7 @@
                                   "name": "Week strip · dark today selected · T11 · date circle selected 36",
                                   "width": 36,
                                   "height": 36,
-                                  "fill": "#DB9396",
+                                  "fill": "#9CB2FF",
                                   "cornerRadius": 999,
                                   "justifyContent": "center",
                                   "alignItems": "center",
@@ -24738,7 +24725,7 @@
                                   "name": "Week strip · dark today selected · T11 · today dot 4",
                                   "width": 4,
                                   "height": 4,
-                                  "fill": "#DB9396",
+                                  "fill": "#9CB2FF",
                                   "cornerRadius": 999
                                 }
                               ]
@@ -24939,7 +24926,7 @@
                               "type": "text",
                               "id": "LmHvi",
                               "name": "Day section headers · dark · today · label",
-                              "fill": "#DB9396",
+                              "fill": "#9CB2FF",
                               "fontFamily": "Inter",
                               "fontSize": 13,
                               "fontWeight": "600",
@@ -26802,7 +26789,7 @@
                                   "name": "Sheet · light — Session details · footer button",
                                   "width": "fill_container",
                                   "height": 48,
-                                  "fill": "#C44B50",
+                                  "fill": "#315DEB",
                                   "cornerRadius": 999,
                                   "layout": "vertical",
                                   "padding": [
@@ -27057,7 +27044,7 @@
                                       "name": "Confirmation dialog · light — Save changes · primary",
                                       "width": "fill_container",
                                       "height": 48,
-                                      "fill": "#C44B50",
+                                      "fill": "#315DEB",
                                       "cornerRadius": 999,
                                       "layout": "vertical",
                                       "padding": [
@@ -27086,7 +27073,7 @@
                                       "name": "Confirmation dialog · light — Save changes · secondary",
                                       "width": "fill_container",
                                       "height": 48,
-                                      "fill": "#F6E4E4",
+                                      "fill": "#E8EEFF",
                                       "cornerRadius": 999,
                                       "layout": "vertical",
                                       "padding": [
@@ -27100,7 +27087,7 @@
                                           "type": "text",
                                           "id": "V05QaC",
                                           "name": "Confirmation dialog · light — Save changes · secondary · label",
-                                          "fill": "#C44B50",
+                                          "fill": "#315DEB",
                                           "fontFamily": "Inter",
                                           "fontSize": 17,
                                           "fontWeight": "600",
@@ -27359,7 +27346,7 @@
                                       "name": "Confirmation dialog · light — destructive · secondary",
                                       "width": "fill_container",
                                       "height": 48,
-                                      "fill": "#F6E4E4",
+                                      "fill": "#E8EEFF",
                                       "cornerRadius": 999,
                                       "layout": "vertical",
                                       "padding": [
@@ -27373,7 +27360,7 @@
                                           "type": "text",
                                           "id": "wEGie",
                                           "name": "Confirmation dialog · light — destructive · secondary · label",
-                                          "fill": "#C44B50",
+                                          "fill": "#315DEB",
                                           "fontFamily": "Inter",
                                           "fontSize": 17,
                                           "fontWeight": "600",
@@ -27916,7 +27903,7 @@
                                   "name": "Sheet · dark — Session details · footer button",
                                   "width": "fill_container",
                                   "height": 48,
-                                  "fill": "#DB9396",
+                                  "fill": "#9CB2FF",
                                   "cornerRadius": 999,
                                   "layout": "vertical",
                                   "padding": [
@@ -28171,7 +28158,7 @@
                                       "name": "Confirmation dialog · dark — Save changes · primary",
                                       "width": "fill_container",
                                       "height": 48,
-                                      "fill": "#DB9396",
+                                      "fill": "#9CB2FF",
                                       "cornerRadius": 999,
                                       "layout": "vertical",
                                       "padding": [
@@ -30081,7 +30068,7 @@
                               "id": "c3cnJ",
                               "name": "Empty state · light — no saved courses with action · state block · action",
                               "height": 32,
-                              "fill": "#C44B50",
+                              "fill": "#315DEB",
                               "cornerRadius": 999,
                               "padding": [
                                 0,
@@ -30367,7 +30354,7 @@
                                   "id": "n1oEkR",
                                   "name": "Full-page offline · light — no cached content · state block · action",
                                   "height": 32,
-                                  "fill": "#C44B50",
+                                  "fill": "#315DEB",
                                   "cornerRadius": 999,
                                   "padding": [
                                     0,
@@ -30617,7 +30604,7 @@
                                           "id": "pR9yV",
                                           "name": "In-flow offline notice · light — cached content · Notice banner · action",
                                           "width": "fill_container",
-                                          "fill": "#C44B50",
+                                          "fill": "#315DEB",
                                           "fontFamily": "Inter",
                                           "fontSize": 15,
                                           "fontWeight": "600",
@@ -30706,7 +30693,7 @@
                                   "type": "text",
                                   "id": "iyy4c",
                                   "name": "In-flow offline notice · light — cached content · cached class row · status label",
-                                  "fill": "#C44B50",
+                                  "fill": "#315DEB",
                                   "fontFamily": "Inter",
                                   "fontSize": 12,
                                   "fontWeight": "600",
@@ -30808,7 +30795,7 @@
                               "id": "H7BIQ9",
                               "name": "Empty state · dark — no saved courses with action · state block · action",
                               "height": 32,
-                              "fill": "#DB9396",
+                              "fill": "#9CB2FF",
                               "cornerRadius": 999,
                               "padding": [
                                 0,
@@ -31108,7 +31095,7 @@
                                   "id": "HAY1H",
                                   "name": "Full-page offline · dark — no cached content · state block · action",
                                   "height": 32,
-                                  "fill": "#DB9396",
+                                  "fill": "#9CB2FF",
                                   "cornerRadius": 999,
                                   "padding": [
                                     0,
@@ -31358,7 +31345,7 @@
                                           "id": "Lbv8a",
                                           "name": "In-flow offline notice · dark — cached content · Notice banner · action",
                                           "width": "fill_container",
-                                          "fill": "#DB9396",
+                                          "fill": "#9CB2FF",
                                           "fontFamily": "Inter",
                                           "fontSize": 15,
                                           "fontWeight": "600",
@@ -31447,7 +31434,7 @@
                                   "type": "text",
                                   "id": "rjNAq",
                                   "name": "In-flow offline notice · dark — cached content · cached class row · status label",
-                                  "fill": "#DB9396",
+                                  "fill": "#9CB2FF",
                                   "fontFamily": "Inter",
                                   "fontSize": 12,
                                   "fontWeight": "600",
