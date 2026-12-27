@@ -29972,7 +29972,7 @@
               "fontSize": 28,
               "fontWeight": "700",
               "lineHeight": 1.2,
-              "content": "Empty and offline state — in review 2026-12-19",
+              "content": "Empty and offline state — in review 2026-12-19, revised 2026-12-26",
               "textGrowth": "fixed-width"
             },
             {
@@ -29985,7 +29985,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-19 · awaiting owner approval · references: Klarna empty cashback, Spotify no results, Headspace Favorites, Netflix downloads, Quizlet download success (opened 2026-12-19) · empty state, full-page offline block and in-flow Notice banner coexistence · in review, not promoted",
+              "content": "Decided 2026-12-19, revised 2026-12-26 · awaiting owner approval · references: Klarna empty cashback, Spotify no results, Headspace Favorites, Netflix downloads, Quizlet download success (opened 2026-12-19) · empty state, full-page offline block and in-flow Notice banner coexistence · loading, error and stale states drawn on the 2026-12-26 board · in review, not promoted",
               "textGrowth": "fixed-width"
             },
             {
@@ -32127,7 +32127,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Drawn 2026-12-19: empty state with optional action, empty state text only, full-page offline, and in-flow offline Notice banner with cached content, each in light and dark. Loading, error and stale-data states are not drawn.",
+                      "content": "Drawn 2026-12-19, revised 2026-12-26: empty state with optional action, empty state text only, full-page offline, and in-flow offline Notice banner with cached content, each in light and dark. Loading, full-page load error and refresh-failed stale states are drawn on the 2026-12-26 board 'Loading, error and stale state — in review 2026-12-26', light/dark except the light-only full-page error.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -32441,7 +32441,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— Loading, refresh and offline-after-load transitions are not drawn.",
+                  "content": "— Loading, full-page error and refresh-failed stale states are drawn on the 2026-12-26 board 'Loading, error and stale state — in review 2026-12-26'; offline-after-load transitions use the in-flow Notice banner and are not separately animated here.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -32999,6 +32999,2914 @@
                           "fontWeight": "600",
                           "lineHeight": 1.45,
                           "content": "Take: in-flow status strip under the header that pushes content down, leading with a status glyph. Reject: floating shadowed card strip and single-line layout with no rule; UniFlow routes in-flow notices to the approved Notice banner.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dlwv1",
+          "x": 17800,
+          "y": 200,
+          "name": "Loading, error and stale state — in review 2026-12-26",
+          "width": 1240,
+          "fill": "#FFFFFF00",
+          "layout": "vertical",
+          "gap": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "TvHeu",
+              "name": "Loading, error and stale · title",
+              "width": 1144,
+              "fill": "#111827",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "700",
+              "lineHeight": 1.2,
+              "content": "Loading, error and stale state — in review 2026-12-26",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "AsYsH",
+              "name": "Loading, error and stale · subtitle",
+              "width": 1144,
+              "fill": "#5B6472",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "normal",
+              "lineHeight": 1.33,
+              "content": "Decided 2026-12-26 · awaiting owner approval · references: 7-Eleven, ChatGPT, Gojek, Wise, Uber and Instacart skeleton captures; inDrive, Klarna, Binance, Notion and Duolingo error captures (opened 2026-12-26) · skeleton loading, full-page load error and refresh-failed stale Notice banner · in review, not promoted",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "QP0KA",
+              "name": "Loading, error and stale · specimen row",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VRITx",
+                  "name": "Loading, error and stale specimens · light",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "x83tEm",
+                      "name": "Skeleton loading · light — Student Today",
+                      "width": 402,
+                      "height": 560,
+                      "fill": "#F2F4F7",
+                      "cornerRadius": 12,
+                      "layout": "none",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "D3F6og",
+                          "x": 20,
+                          "y": 28,
+                          "name": "Skeleton loading · light — Student Today · header title",
+                          "width": 362,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "700",
+                          "lineHeight": 1.2,
+                          "content": "Today",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ox6u7",
+                          "x": 20,
+                          "y": 58,
+                          "name": "Skeleton loading · light — Student Today · header subtitle",
+                          "width": 362,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Tuesday · 8:12 AM",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HuZFV",
+                          "x": 16,
+                          "y": 96,
+                          "name": "Skeleton loading · light — Student Today · skeleton card — status card",
+                          "width": 370,
+                          "height": 84,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "layout": "none"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "eweHT",
+                          "x": 32,
+                          "y": 112,
+                          "name": "Skeleton loading · light — Student Today · status card placeholder bar",
+                          "width": 96,
+                          "height": 10,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "HVpUZ",
+                          "x": 32,
+                          "y": 132,
+                          "name": "Skeleton loading · light — Student Today · status card placeholder bar",
+                          "width": 230,
+                          "height": 12,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "V3ndQ",
+                          "x": 32,
+                          "y": 154,
+                          "name": "Skeleton loading · light — Student Today · status card placeholder bar",
+                          "width": 150,
+                          "height": 10,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vVrqS",
+                          "x": 16,
+                          "y": 196,
+                          "name": "Skeleton loading · light — Student Today · skeleton card — class row 1",
+                          "width": 370,
+                          "height": 84,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "layout": "none"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "nyKyY",
+                          "x": 32,
+                          "y": 212,
+                          "name": "Skeleton loading · light — Student Today · class row 1 placeholder bar",
+                          "width": 140,
+                          "height": 10,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "cf0Bd",
+                          "x": 32,
+                          "y": 232,
+                          "name": "Skeleton loading · light — Student Today · class row 1 placeholder bar",
+                          "width": 180,
+                          "height": 12,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "cqAlP",
+                          "x": 32,
+                          "y": 254,
+                          "name": "Skeleton loading · light — Student Today · class row 1 placeholder bar",
+                          "width": 220,
+                          "height": 10,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "frame",
+                          "id": "k7PGv",
+                          "x": 16,
+                          "y": 292,
+                          "name": "Skeleton loading · light — Student Today · skeleton card — class row 2",
+                          "width": 370,
+                          "height": 84,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "layout": "none"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "ii5xJ",
+                          "x": 32,
+                          "y": 308,
+                          "name": "Skeleton loading · light — Student Today · class row 2 placeholder bar",
+                          "width": 120,
+                          "height": 10,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "AeNLI",
+                          "x": 32,
+                          "y": 328,
+                          "name": "Skeleton loading · light — Student Today · class row 2 placeholder bar",
+                          "width": 200,
+                          "height": 12,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "Iz7vP",
+                          "x": 32,
+                          "y": 350,
+                          "name": "Skeleton loading · light — Student Today · class row 2 placeholder bar",
+                          "width": 160,
+                          "height": 10,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "frame",
+                          "id": "y0VSq5",
+                          "x": 16,
+                          "y": 432,
+                          "name": "Skeleton loading · light — Student Today · skeleton card — class row 3",
+                          "width": 370,
+                          "height": 84,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "layout": "none"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "y3etYj",
+                          "x": 32,
+                          "y": 448,
+                          "name": "Skeleton loading · light — Student Today · class row 3 placeholder bar",
+                          "width": 130,
+                          "height": 10,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "y7pV8p",
+                          "x": 32,
+                          "y": 468,
+                          "name": "Skeleton loading · light — Student Today · class row 3 placeholder bar",
+                          "width": 210,
+                          "height": 12,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "h3e2h",
+                          "x": 32,
+                          "y": 490,
+                          "name": "Skeleton loading · light — Student Today · class row 3 placeholder bar",
+                          "width": 140,
+                          "height": 10,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "OrIiQ",
+                          "x": 16,
+                          "y": 404,
+                          "name": "Skeleton loading · light — Student Today · section heading placeholder",
+                          "width": 120,
+                          "height": 12,
+                          "fill": "#E6EAF0",
+                          "cornerRadius": 4
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xXONW",
+                      "name": "Full-page load error · light — nothing cached",
+                      "width": 402,
+                      "height": 560,
+                      "fill": "#F2F4F7",
+                      "cornerRadius": 12,
+                      "layout": "none",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yJDWp",
+                          "x": 20,
+                          "y": 28,
+                          "name": "Full-page load error · light · header title",
+                          "width": 362,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "700",
+                          "lineHeight": 1.2,
+                          "content": "Today",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "yJUCI",
+                          "x": 20,
+                          "y": 58,
+                          "name": "Full-page load error · light · header subtitle",
+                          "width": 362,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Tuesday · 8:12 AM",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "h3xxa",
+                          "x": 173,
+                          "y": 188,
+                          "name": "Full-page load error · light · 56 pt round error tint",
+                          "width": 56,
+                          "height": 56,
+                          "fill": "#FFDFDD",
+                          "cornerRadius": 999,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "ru7l4",
+                              "x": 16,
+                              "y": 16,
+                              "name": "Full-page load error · light · 24 pt glyph slot",
+                              "width": 24,
+                              "height": 24,
+                              "stroke": "#B42318",
+                              "strokeWidth": 1,
+                              "strokeDash": [
+                                3,
+                                3
+                              ],
+                              "fill": "#FFFFFF00",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "EHUSA",
+                          "x": 41,
+                          "y": 260,
+                          "name": "Full-page load error · light · title",
+                          "width": 320,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 17,
+                          "fontWeight": "600",
+                          "lineHeight": 1.3,
+                          "textAlign": "center",
+                          "content": "Couldn't load your timetable",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "LaMwC",
+                          "x": 51,
+                          "y": 288,
+                          "name": "Full-page load error · light · what to do",
+                          "width": 300,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.33,
+                          "textAlign": "center",
+                          "content": "Check your connection and try again.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "F2il9O",
+                          "x": 51,
+                          "y": 316,
+                          "name": "Full-page load error · light · reassurance",
+                          "width": 300,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "textAlign": "center",
+                          "content": "Nothing you saved is lost.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "snBZk",
+                          "x": 151,
+                          "y": 352,
+                          "name": "Full-page load error · light · Try again action",
+                          "width": 100,
+                          "height": 32,
+                          "fill": "#315DEB",
+                          "cornerRadius": 999,
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "kC74e",
+                              "name": "Full-page load error · light · action label",
+                              "width": 68,
+                              "fill": "#FFFFFF",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "textAlign": "center",
+                              "content": "Try again",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "xmbiz",
+                          "x": 41,
+                          "y": 404,
+                          "name": "Full-page load error · light · reference",
+                          "width": 320,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "textAlign": "center",
+                          "content": "Reference: 7K2-9QD",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kYUcv",
+                      "name": "Refresh-failed stale Notice · light — cached content",
+                      "width": 402,
+                      "height": 470,
+                      "fill": "#F2F4F7",
+                      "cornerRadius": 12,
+                      "layout": "none",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "zq8k0",
+                          "x": 20,
+                          "y": 24,
+                          "name": "Refresh-failed stale Notice · light — cached content · header title",
+                          "width": 362,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "700",
+                          "lineHeight": 1.2,
+                          "content": "Today",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IksLV",
+                          "x": 20,
+                          "y": 54,
+                          "name": "Refresh-failed stale Notice · light — cached content · header subtitle",
+                          "width": 362,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Tuesday · 8:12 AM",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "Iymmt",
+                          "x": 0,
+                          "y": 88,
+                          "name": "Refresh-failed stale Notice · light — cached content · Notice · 4 pt danger rule",
+                          "width": 4,
+                          "height": 104,
+                          "fill": "#B42318"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "GueaB",
+                          "x": 16,
+                          "y": 98,
+                          "name": "Refresh-failed stale Notice · light — cached content · Notice · 20 pt glyph slot",
+                          "width": 20,
+                          "height": 20,
+                          "stroke": "#7D8798",
+                          "strokeWidth": 1,
+                          "strokeDash": [
+                            3,
+                            3
+                          ],
+                          "fill": "#FFFFFF00",
+                          "cornerRadius": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "dVZAA",
+                          "x": 44,
+                          "y": 96,
+                          "name": "Refresh-failed stale Notice · light — cached content · Notice · title",
+                          "width": 342,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 17,
+                          "fontWeight": "600",
+                          "lineHeight": 1.3,
+                          "content": "Couldn't refresh",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "P0Tc4K",
+                          "x": 44,
+                          "y": 122,
+                          "name": "Refresh-failed stale Notice · light — cached content · Notice · body",
+                          "width": 342,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Showing saved timetable · updated 8:12 AM",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "RTRd7",
+                          "x": 44,
+                          "y": 146,
+                          "name": "Refresh-failed stale Notice · light — cached content · Notice · action",
+                          "width": 342,
+                          "fill": "#315DEB",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.33,
+                          "content": "Try again",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "OHFNV",
+                          "x": 0,
+                          "y": 193,
+                          "name": "Refresh-failed stale Notice · light — cached content · Notice · 1 pt bottom hairline",
+                          "width": 402,
+                          "height": 1,
+                          "fill": "#E6EAF0"
+                        },
+                        {
+                          "type": "text",
+                          "id": "qbzJ6",
+                          "x": 20,
+                          "y": 213,
+                          "name": "Refresh-failed stale Notice · light — cached content · cached section label",
+                          "width": 362,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Current class",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Y63UMO",
+                          "x": 16,
+                          "y": 240,
+                          "name": "Refresh-failed stale Notice · light — cached content · cached class card",
+                          "width": 370,
+                          "height": 76,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "layout": "none"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Txn3J",
+                          "x": 32,
+                          "y": 256,
+                          "name": "Refresh-failed stale Notice · light — cached content · cached class title",
+                          "width": 338,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.33,
+                          "content": "CSC 204 · Computer Architecture",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cv3yl",
+                          "x": 32,
+                          "y": 278,
+                          "name": "Refresh-failed stale Notice · light — cached content · cached class meta",
+                          "width": 338,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Now · 9:00–10:00 · Block C · Room 2",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vcRNi",
+                          "x": 16,
+                          "y": 332,
+                          "name": "Refresh-failed stale Notice · light — cached content · cached class card",
+                          "width": 370,
+                          "height": 76,
+                          "stroke": "#E6EAF0",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "layout": "none"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KYtZR",
+                          "x": 32,
+                          "y": 348,
+                          "name": "Refresh-failed stale Notice · light — cached content · cached class title",
+                          "width": 338,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.33,
+                          "content": "MTH 202 · Linear Algebra",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "jKC3W",
+                          "x": 32,
+                          "y": 370,
+                          "name": "Refresh-failed stale Notice · light — cached content · cached class meta",
+                          "width": 338,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Next · 11:00–12:00 · Science Block",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "y8gfPF",
+                  "name": "Loading, error and stale specimens · dark",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "G2ZFjE",
+                      "name": "Skeleton loading · dark — Student Today",
+                      "width": 402,
+                      "height": 560,
+                      "fill": "#000000",
+                      "cornerRadius": 12,
+                      "layout": "none",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "XkWKa",
+                          "x": 20,
+                          "y": 28,
+                          "name": "Skeleton loading · dark — Student Today · header title",
+                          "width": 362,
+                          "fill": "#F2F4F7",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "700",
+                          "lineHeight": 1.2,
+                          "content": "Today",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "L4EXu",
+                          "x": 20,
+                          "y": 58,
+                          "name": "Skeleton loading · dark — Student Today · header subtitle",
+                          "width": 362,
+                          "fill": "#A6ADBB",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Tuesday · 8:12 AM",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Eiwfp",
+                          "x": 16,
+                          "y": 96,
+                          "name": "Skeleton loading · dark — Student Today · skeleton card — status card",
+                          "width": 370,
+                          "height": 84,
+                          "stroke": "#33363B",
+                          "strokeWidth": 1,
+                          "fill": "#1C1C1E",
+                          "cornerRadius": 12,
+                          "layout": "none"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "jYVWe",
+                          "x": 32,
+                          "y": 112,
+                          "name": "Skeleton loading · dark — Student Today · status card placeholder bar",
+                          "width": 96,
+                          "height": 10,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "dDSCe",
+                          "x": 32,
+                          "y": 132,
+                          "name": "Skeleton loading · dark — Student Today · status card placeholder bar",
+                          "width": 230,
+                          "height": 12,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "yZ1mj",
+                          "x": 32,
+                          "y": 154,
+                          "name": "Skeleton loading · dark — Student Today · status card placeholder bar",
+                          "width": 150,
+                          "height": 10,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "frame",
+                          "id": "o5PBP",
+                          "x": 16,
+                          "y": 196,
+                          "name": "Skeleton loading · dark — Student Today · skeleton card — class row 1",
+                          "width": 370,
+                          "height": 84,
+                          "stroke": "#33363B",
+                          "strokeWidth": 1,
+                          "fill": "#1C1C1E",
+                          "cornerRadius": 12,
+                          "layout": "none"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "h6R38R",
+                          "x": 32,
+                          "y": 212,
+                          "name": "Skeleton loading · dark — Student Today · class row 1 placeholder bar",
+                          "width": 140,
+                          "height": 10,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "a4Pi4G",
+                          "x": 32,
+                          "y": 232,
+                          "name": "Skeleton loading · dark — Student Today · class row 1 placeholder bar",
+                          "width": 180,
+                          "height": 12,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "h2AYDO",
+                          "x": 32,
+                          "y": 254,
+                          "name": "Skeleton loading · dark — Student Today · class row 1 placeholder bar",
+                          "width": 220,
+                          "height": 10,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TiVyX",
+                          "x": 16,
+                          "y": 292,
+                          "name": "Skeleton loading · dark — Student Today · skeleton card — class row 2",
+                          "width": 370,
+                          "height": 84,
+                          "stroke": "#33363B",
+                          "strokeWidth": 1,
+                          "fill": "#1C1C1E",
+                          "cornerRadius": 12,
+                          "layout": "none"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "zjyhk",
+                          "x": 32,
+                          "y": 308,
+                          "name": "Skeleton loading · dark — Student Today · class row 2 placeholder bar",
+                          "width": 120,
+                          "height": 10,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "ruwEs",
+                          "x": 32,
+                          "y": 328,
+                          "name": "Skeleton loading · dark — Student Today · class row 2 placeholder bar",
+                          "width": 200,
+                          "height": 12,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "oEwjk",
+                          "x": 32,
+                          "y": 350,
+                          "name": "Skeleton loading · dark — Student Today · class row 2 placeholder bar",
+                          "width": 160,
+                          "height": 10,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "frame",
+                          "id": "EAPQi",
+                          "x": 16,
+                          "y": 432,
+                          "name": "Skeleton loading · dark — Student Today · skeleton card — class row 3",
+                          "width": 370,
+                          "height": 84,
+                          "stroke": "#33363B",
+                          "strokeWidth": 1,
+                          "fill": "#1C1C1E",
+                          "cornerRadius": 12,
+                          "layout": "none"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "OjDtN",
+                          "x": 32,
+                          "y": 448,
+                          "name": "Skeleton loading · dark — Student Today · class row 3 placeholder bar",
+                          "width": 130,
+                          "height": 10,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "tIyQK",
+                          "x": 32,
+                          "y": 468,
+                          "name": "Skeleton loading · dark — Student Today · class row 3 placeholder bar",
+                          "width": 210,
+                          "height": 12,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "PNvk4",
+                          "x": 32,
+                          "y": 490,
+                          "name": "Skeleton loading · dark — Student Today · class row 3 placeholder bar",
+                          "width": 140,
+                          "height": 10,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "t3gZan",
+                          "x": 16,
+                          "y": 404,
+                          "name": "Skeleton loading · dark — Student Today · section heading placeholder",
+                          "width": 120,
+                          "height": 12,
+                          "fill": "#33363B",
+                          "cornerRadius": 4
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "w2LeM",
+                      "name": "Refresh-failed stale Notice · dark — cached content",
+                      "width": 402,
+                      "height": 470,
+                      "fill": "#000000",
+                      "cornerRadius": 12,
+                      "layout": "none",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HIlY6",
+                          "x": 20,
+                          "y": 24,
+                          "name": "Refresh-failed stale Notice · dark — cached content · header title",
+                          "width": 362,
+                          "fill": "#F2F4F7",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "700",
+                          "lineHeight": 1.2,
+                          "content": "Today",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "A4S48",
+                          "x": 20,
+                          "y": 54,
+                          "name": "Refresh-failed stale Notice · dark — cached content · header subtitle",
+                          "width": 362,
+                          "fill": "#A6ADBB",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Tuesday · 8:12 AM",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "O2HSz",
+                          "x": 0,
+                          "y": 88,
+                          "name": "Refresh-failed stale Notice · dark — cached content · Notice · 4 pt danger rule",
+                          "width": 4,
+                          "height": 104,
+                          "fill": "#FF9A90"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "p2TwfY",
+                          "x": 16,
+                          "y": 98,
+                          "name": "Refresh-failed stale Notice · dark — cached content · Notice · 20 pt glyph slot",
+                          "width": 20,
+                          "height": 20,
+                          "stroke": "#6B7A90",
+                          "strokeWidth": 1,
+                          "strokeDash": [
+                            3,
+                            3
+                          ],
+                          "fill": "#FFFFFF00",
+                          "cornerRadius": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "B2Ks8",
+                          "x": 44,
+                          "y": 96,
+                          "name": "Refresh-failed stale Notice · dark — cached content · Notice · title",
+                          "width": 342,
+                          "fill": "#F2F4F7",
+                          "fontFamily": "Inter",
+                          "fontSize": 17,
+                          "fontWeight": "600",
+                          "lineHeight": 1.3,
+                          "content": "Couldn't refresh",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "h48HJq",
+                          "x": 44,
+                          "y": 122,
+                          "name": "Refresh-failed stale Notice · dark — cached content · Notice · body",
+                          "width": 342,
+                          "fill": "#A6ADBB",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Showing saved timetable · updated 8:12 AM",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Zy5uC",
+                          "x": 44,
+                          "y": 146,
+                          "name": "Refresh-failed stale Notice · dark — cached content · Notice · action",
+                          "width": 342,
+                          "fill": "#9CB2FF",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.33,
+                          "content": "Try again",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "TI0V7",
+                          "x": 0,
+                          "y": 193,
+                          "name": "Refresh-failed stale Notice · dark — cached content · Notice · 1 pt bottom hairline",
+                          "width": 402,
+                          "height": 1,
+                          "fill": "#33363B"
+                        },
+                        {
+                          "type": "text",
+                          "id": "mvspw",
+                          "x": 20,
+                          "y": 213,
+                          "name": "Refresh-failed stale Notice · dark — cached content · cached section label",
+                          "width": 362,
+                          "fill": "#F2F4F7",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Current class",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iSjiH",
+                          "x": 16,
+                          "y": 240,
+                          "name": "Refresh-failed stale Notice · dark — cached content · cached class card",
+                          "width": 370,
+                          "height": 76,
+                          "stroke": "#33363B",
+                          "strokeWidth": 1,
+                          "fill": "#1C1C1E",
+                          "cornerRadius": 12,
+                          "layout": "none"
+                        },
+                        {
+                          "type": "text",
+                          "id": "YG2e5",
+                          "x": 32,
+                          "y": 256,
+                          "name": "Refresh-failed stale Notice · dark — cached content · cached class title",
+                          "width": 338,
+                          "fill": "#F2F4F7",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.33,
+                          "content": "CSC 204 · Computer Architecture",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oyukQ",
+                          "x": 32,
+                          "y": 278,
+                          "name": "Refresh-failed stale Notice · dark — cached content · cached class meta",
+                          "width": 338,
+                          "fill": "#A6ADBB",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Now · 9:00–10:00 · Block C · Room 2",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hA587",
+                          "x": 16,
+                          "y": 332,
+                          "name": "Refresh-failed stale Notice · dark — cached content · cached class card",
+                          "width": 370,
+                          "height": 76,
+                          "stroke": "#33363B",
+                          "strokeWidth": 1,
+                          "fill": "#1C1C1E",
+                          "cornerRadius": 12,
+                          "layout": "none"
+                        },
+                        {
+                          "type": "text",
+                          "id": "HiKER",
+                          "x": 32,
+                          "y": 348,
+                          "name": "Refresh-failed stale Notice · dark — cached content · cached class title",
+                          "width": 338,
+                          "fill": "#F2F4F7",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 1.33,
+                          "content": "MTH 202 · Linear Algebra",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "h85g7W",
+                          "x": 32,
+                          "y": 370,
+                          "name": "Refresh-failed stale Notice · dark — cached content · cached class meta",
+                          "width": 338,
+                          "fill": "#A6ADBB",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Next · 11:00–12:00 · Science Block",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "SHf6V",
+              "name": "Loading, error and stale · specimen captions",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VwIaF",
+                  "name": "Loading, error and stale caption · light",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "G0r7v",
+                      "name": "Loading, error and stale caption · light heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Light — skeleton loading, full-page load error, refresh-failed stale Notice banner",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vXijP",
+                      "name": "Loading, error and stale caption · light note",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Loading skeleton: canvas #F2F4F7, real header title stays, cards #FFFFFF with 1 pt #E6EAF0 edge, placeholder bars #E6EAF0; only shapes the real Today content has, one sweeping shimmer after 300 ms. Full-page error: flat centred block with 56 pt round #FFDFDD error tint, 24 pt dashed glyph slot #B42318, 17/22 semibold title, 15/20 what to do, one-line 'Nothing you saved is lost.', filled primary Try again #315DEB and a reference line; no cached content, so no Notice banner. Stale: cached content stays; approved Notice banner danger tone full-bleed under header with 4 pt #B42318 rule, 20 pt glyph slot #7D8798, title 17/600, body 13/18, one Try again text action #315DEB, 1 pt #E6EAF0 hairline, no dismiss X.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ghjj6",
+                  "name": "Loading, error and stale caption · dark",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "R3JfHo",
+                      "name": "Loading, error and stale caption · dark heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Dark — contrast checks only for loading and stale",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qXMJG",
+                      "name": "Loading, error and stale caption · dark note",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Canvas #000000; skeleton cards #1C1C1E with #33363B edge and placeholder bars #33363B; dark stale Notice keeps approved tokens: danger rule #FF9A90, title #F2F4F7, body #A6ADBB, action #9CB2FF, hairline #33363B, cached cards #1C1C1E with #F2F4F7 titles and #A6ADBB meta. Full-page dark error is not drawn: its soft-red error tint needs a real dark-mode reference and is not invented. Product dark mode is not approved for the pilot.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fBbxU",
+              "name": "Loading, error and stale · value sources",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "FwoIu",
+                  "name": "Loading, error and stale · value sources heading",
+                  "width": 1144,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Where each value comes from",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "MUPGC",
+                  "name": "Row · Surface and skeleton tokens",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bVghY",
+                      "name": "Row · Surface and skeleton tokens · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Surface and skeleton tokens",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FFfg4",
+                      "name": "Row · Surface and skeleton tokens · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-26: flat on the page canvas #F2F4F7 / #000000; no card around a state block. Loading cards use the approved card #FFFFFF / #1C1C1E and separator #E6EAF0 / #33363B for bars and edges; no new loading token. The full-page error icon uses the proposed soft-red tint #FFDFDD (next rows). The stale Notice banner adds no surface fill, tint or radius; the approved 4 pt rule and 1 pt hairline carry the boundary (Notice banner approved 2026-12-18).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Cm3Hs",
+                  "name": "Row · Skeleton loading anatomy",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OhvWF",
+                      "name": "Row · Skeleton loading anatomy · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Skeleton loading anatomy",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "braXz",
+                      "name": "Row · Skeleton loading anatomy · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-26 from 7-Eleven, ChatGPT, Gojek, Wise, Uber and Instacart captures: the page title and controls stay; rows keep the real Today shape (status card, class rows, section heading, card) inside the same cards; each placeholder block is a shape the real content has; no photo squares on text rows, no spinner, no top loader, no extra 'Searching...' line. 7-Eleven supplies the primary list-row pattern; ChatGPT supports a round leading slot where the real row has one; Gojek, Wise, Uber and Instacart show controls, tabs and card grids staying while only content placeholders wait.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pZmA2",
+                  "name": "Row · Full-page load error anatomy",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZnKQX",
+                      "name": "Row · Full-page load error anatomy · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Full-page load error anatomy",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZRfUr",
+                      "name": "Row · Full-page load error anatomy · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-26 from inDrive internet error, Binance connection failed and inDrive home-failed: flat on the page surface when no cached content exists; centred 56 pt round tinted icon with a 24 pt dashed glyph slot, 16 pt gap, one-line title 17/22 semibold, one-line what to do 15/20 regular, a 'Nothing you saved is lost.' line, a single filled Try again pill (32 pt visual, 44 pt hit target) and a reference line to quote. The reassurance and reference lines come from grimlaw states.a-tables-five-states-are-one-family, not from a screenshot. Reject the green Repeat fill and wording, dark-only palettes, mascots and tiny text-only Refresh actions.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XLjjz",
+                  "name": "Row · Error tint — measured from Duolingo",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qBavm",
+                      "name": "Row · Error tint — measured from Duolingo · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Error tint — measured from Duolingo",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "i8p9X",
+                      "name": "Row · Error tint — measured from Duolingo · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Proposed 2026-12-26 for review, not yet an approved foundation token: light error surface tint #FFDFDD sampled at pixel (240, 880) from the Duolingo error-panel capture references/pixlpin-2026-12-26/error-duolingo.webp (opened 2026-12-26), paired with the approved danger #B42318 for the 24 pt glyph slot and dashed stroke. Duolingo's saturated red filled GOT IT button is rejected; UniFlow's Try again uses the approved primary accent action. A dark soft-red tint has no real dark-mode reference yet, so the dark error specimen is withheld.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "V1pEN",
+                  "name": "Row · Stale refresh failure — Notice banner",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "x0PB3r",
+                      "name": "Row · Stale refresh failure — Notice banner · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Stale refresh failure — Notice banner",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "r6kp8f",
+                      "name": "Row · Stale refresh failure — Notice banner · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Decided 2026-12-26: stale means cached content is still on screen but a refresh failed, so the approved Notice banner uses its save-failed/danger tone in-flow directly under the header: 4 pt danger rule #B42318 / #FF9A90, 20 pt glyph slot, title 'Couldn't refresh' 17/600, body 'Showing saved timetable · updated 8:12 AM' 13/18, one text action 'Try again' 15/600 #315DEB / #9CB2FF, 1 pt hairline #E6EAF0 / #33363B, no dismiss X. Cached content stays visible below. If the device is offline, the offline warning tone on board rCb57 replaces it; the two never stack. A full-page error never appears while cached content exists.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LButn",
+                  "name": "Row · States drawn and withheld",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JrkT4",
+                      "name": "Row · States drawn and withheld · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "States drawn and withheld",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tR5zE",
+                      "name": "Row · States drawn and withheld · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Drawn on this board 2026-12-26: skeleton loading (light/dark), full-page load error (light only) and refresh-failed stale Notice banner (light/dark). Drawn on Empty and offline board rCb57: empty and no-results states, full-page offline and in-flow offline Notice banner. Withheld because they need real references or approval: dark full-page error tint, Android system spec and shimmer animation frames.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MMNot",
+                  "name": "Row · Motion and reduced motion",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zpZL9",
+                      "name": "Row · Motion and reduced motion · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Motion and reduced motion",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "X8q4gt",
+                      "name": "Row · Motion and reduced motion · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Policy from motion.skeletons-shimmer, motion.a-skeleton-is-quiet, motion.fluid-over-fady and motion.respect-reduced-motion: one sweeping highlight across one block, not a pulse or per-bar shimmers; nothing shown for loads under 300 ms; skip the title and controls already on screen; reduced motion shows the end state without movement. No animation is drawn on this static board; duration, easing and device frame rate remain unverified until a runtime check.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fRfJi",
+                  "name": "Row · Safe area and context",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bfU7V",
+                      "name": "Row · Safe area and context · key",
+                      "width": 250,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "lineHeight": 1.45,
+                      "content": "Safe area and context",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jBk0K",
+                      "name": "Row · Safe area and context · value",
+                      "width": 878,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Page specimens are 402 pt logical viewport frames with a 12 pt canvas corner radius; the 34 pt bottom safe area is an unpainted spacer where content runs near the bottom (rCb57 reference); no OS chrome is drawn. The loading skeleton specimen height is a standalone composition, not a device mockup.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "c7OJ4F",
+              "name": "Loading, error and stale panel · rules and rejected",
+              "width": 1144,
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Q8UCp",
+                  "name": "Loading, error and stale panel · rules",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "m9Kch",
+                      "name": "Loading, error and stale panel · rules heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Rules",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "h9844X",
+                      "name": "Loading, error and stale panel · rules · item 1",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— skeleton rows echo the real screen's shapes (status card, class rows, card) inside the same cards; the real title, controls and tab bar stay on screen.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rBkzI",
+                      "name": "Loading, error and stale panel · rules · item 2",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Loading shows one quiet shimmer sweep per block after 300 ms; no spinner, no top loader, no blank panel, no shimmer for loads under 300 ms; reduced motion shows the end state.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ky1y0",
+                      "name": "Loading, error and stale panel · rules · item 3",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Full-page load error sits flat on the canvas with a 56 pt round soft-red icon, one-line title, one line of what to do, 'Nothing you saved is lost.', one filled Try again and a reference number to quote.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HAmOq",
+                      "name": "Loading, error and stale panel · rules · item 4",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— A full-page error is only for no cached content; it never covers cached content and never stacks with the Notice banner.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NGPA9",
+                      "name": "Loading, error and stale panel · rules · item 5",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Stale refresh failure keeps cached content on screen and uses the approved Notice banner in-flow under the header in its danger tone; one optional text action, no dismiss X for a live failure.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jhM7A",
+                      "name": "Loading, error and stale panel · rules · item 6",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Retry is one action inside the block or banner; the reference line is plain body text below the action; no second button.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YxJN2",
+                      "name": "Loading, error and stale panel · rules · item 7",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— An error never asks the user to blindly repeat a possibly-saved action; recovery copy says check status before retrying where the outcome is unknown (wireframes 31 and 39).",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IyVD4",
+                      "name": "Loading, error and stale panel · rules · item 8",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Dark specimens are contrast checks only; product dark mode and the dark error tint are not approved for the pilot.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "N5rK3l",
+                  "name": "Loading, error and stale panel · rejected",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "c4mY9z",
+                      "name": "Loading, error and stale panel · rejected heading",
+                      "width": 560,
+                      "fill": "#111827",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 1.33,
+                      "content": "Rejected, with the reference that proposed it",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "W15mF",
+                      "name": "Loading, error and stale panel · rejected · item 1",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Coinbase and Headspace full-screen wait pages, including Coinbase dots over placeholder blocks: they replace the page with a blocking wait and lack list structure.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "cJ06y",
+                      "name": "Loading, error and stale panel · rejected · item 2",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Quizlet home feed floating white rounded-square spinner dimming content: blocks the screen and hides real content; loading must not overlay the page.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "H8rJEH",
+                      "name": "Loading, error and stale panel · rejected · item 3",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— ChatGPT 'Searching...' line above skeleton rows: adds conversational copy the real page does not have.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ADrSU",
+                      "name": "Loading, error and stale panel · rejected · item 4",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Instacart lone short row of placeholder bubbles: too little structure to show the list that is coming.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "v57Mx",
+                      "name": "Loading, error and stale panel · rejected · item 5",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— inDrive green filled 'Repeat' pill: uses a saturated colour outside the approved primary and the word 'Repeat'; use accent Try again.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yI02R",
+                      "name": "Loading, error and stale panel · rejected · item 6",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— inDrive home-failed as the full-page error: it sits over still-visible content; keep that placement for stale Notice banner, not full-page error. The failure circle icon supports error semantics.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "U0iRr",
+                      "name": "Loading, error and stale panel · rejected · item 7",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Binance dark full page with mascot and tiny text-only Refresh: dark-only palette and weak action; use the approved light surface and a filled Try again in the block.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "iLlYV",
+                      "name": "Loading, error and stale panel · rejected · item 8",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Klarna retry sheet: a sheet over dimmed UI asking for a store choice; full-page load error stays on the page without a sheet or close X.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MV2Ui",
+                      "name": "Loading, error and stale panel · rejected · item 9",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Notion network dialog and Duolingo red-filled primary action: reject modal interruption and saturated red primary fills; soft-red tint is only behind the error glyph.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "w0d6fL",
+                      "name": "Loading, error and stale panel · rejected · item 10",
+                      "width": 560,
+                      "fill": "#5B6472",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "— Tinder feature-level red banner as the page-load error: a feature strip ties the error to one feature; use the centred block for load failure and the approved Notice banner for stale.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "e0BYy",
+              "name": "Loading, error and stale panel · open",
+              "width": 1144,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "KiBs1",
+                  "name": "Loading, error and stale panel · open heading",
+                  "width": 1144,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Open — deferred",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "HgSy3",
+                  "name": "Loading, error and stale panel · open · item 1",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Owner approval of the light soft-red error tint token #FFDFDD (measured from the Duolingo capture on 2026-12-26) and a real dark-mode reference before any dark error specimen is drawn.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "vXgg5",
+                  "name": "Loading, error and stale panel · open · item 2",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Skeleton shimmer timing, duration, easing and reduced-motion end state still need a runtime check; nothing here was measured on a device.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ubfCe",
+                  "name": "Loading, error and stale panel · open · item 3",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Error copy, reference-number format (7K2-9QD is a placeholder), icon glyph choice for each state and localized string length still need owner/workflow copy review; dashed slots stand in for glyphs.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "xYw5a",
+                  "name": "Loading, error and stale panel · open · item 4",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Cached timestamp wording ('updated 8:12 AM') is illustrative; the real last-updated source belongs to implementation and is not defined here.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "GRjRW",
+                  "name": "Loading, error and stale panel · open · item 5",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Every page's skeleton follows its own real structure (history lines, figures, settings rows) by law; only the Today list is drawn on this board and other pages need their own check.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "oeTKl",
+                  "name": "Loading, error and stale panel · open · item 6",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Android edge-to-edge, 48 dp tap targets and Material conventions are not drawn.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "X8rXz",
+                  "name": "Loading, error and stale panel · open · item 7",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Dark specimens are contrast checks only; product dark mode is not approved for the pilot.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AXpXr",
+              "name": "Loading, error and stale panel · canvas notes",
+              "width": 1144,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "U1WUU",
+                  "name": "Loading, error and stale panel · canvas notes heading",
+                  "width": 1144,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Canvas notes",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ZISwE",
+                  "name": "Loading, error and stale panel · canvas notes · item 1",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Drawn in Inter as the canvas proxy for the platform system face (Linux; SF Pro not available); hierarchy judged at board scale only.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "EV92Y",
+                  "name": "Loading, error and stale panel · canvas notes · item 2",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Light specimens sit on canvas #F2F4F7 and dark specimens on #000000; the board itself is transparent like sibling boards and should be viewed on the page surface.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "lg9Lg",
+                  "name": "Loading, error and stale panel · canvas notes · item 3",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— 24 pt dashed glyph slots stand in for icon glyphs inside 56 pt icons and 20 pt dashed slots stand in for the approved Notice banner glyph; the slot shape is settled, glyph choice is not defined.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "WBMF7",
+                  "name": "Loading, error and stale panel · canvas notes · item 4",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Specimens are 402 pt logical viewport frames with 12 pt canvas radius and no OS chrome or device bezel; the board is 1240 px wide like sibling boards.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "AbKKt",
+                  "name": "Loading, error and stale panel · canvas notes · item 5",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— The soft-red tint #FFDFDD is a sampled proposal pending owner approval and token registration; it is not yet in approved foundations.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "qgdnH",
+                  "name": "Loading, error and stale panel · canvas notes · item 6",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— The stale Notice banner reuses approved Notice banner anatomy and tokens; its title, body and action copy is specimen copy pending review.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "A8Basf",
+                  "name": "Loading, error and stale panel · canvas notes · item 7",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— This board records a 2026-12-26 decision in review; nothing is promoted to design/uniflow-components.pen.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "g7vKT",
+              "name": "Loading, error and stale · provenance",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "VwYuv",
+                  "name": "Loading, error and stale panel · provenance heading",
+                  "width": 1144,
+                  "fill": "#111827",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "lineHeight": 1.33,
+                  "content": "Provenance — captures opened 2026-12-26",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "h7wy2v",
+                  "name": "Loading, error and stale panel · provenance note",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "References are shipped-screen captures, not drawings; the twelve files were opened and viewed on 2026-12-26 before this board was drawn. The skeleton captures and the inDrive, Binance, Klarna, Notion and Duolingo captures were downloaded on 2026-12-26 from logged-out Pixlpin search and feed pages as 480-wide -sm variants (anatomy evidence only, not interaction, accessibility or runtime evidence). Exact asset URLs and caveats are in design/references/manifest-2026-12-26.md under the Addendum. The light soft-red tint #FFDFDD was sampled from the Duolingo capture at pixel (240, 880); the full-page error structure, reassurance line and reference number are law-led composition, not copied from one screenshot.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "EjLvU",
+                  "name": "Loading, error and stale provenance row 1",
+                  "width": 1144,
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wn8PF",
+                      "name": "Loading, error and stale ref · 7-Eleven (iOS) — search results skeleton",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qsfky",
+                          "name": "Loading, error and stale ref · 7-Eleven (iOS) — search results skeleton · capture",
+                          "width": 360,
+                          "height": 812,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-26/loading-7-eleven-skeleton.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "AmHTd",
+                          "name": "Loading, error and stale ref · 7-Eleven (iOS) — search results skeleton · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "7-Eleven (iOS) — search results skeleton",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wNaNC",
+                          "name": "Loading, error and stale ref · 7-Eleven (iOS) — search results skeleton · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Search results loading under the real search field and Cancel: repeated list rows, each a rounded square thumbnail placeholder beside two text bars, separated by thin dividers.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oGjZY",
+                          "name": "Loading, error and stale ref · 7-Eleven (iOS) — search results skeleton · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take: rows shaped like the real list (square slot + two bars) inside the existing page controls with thin dividers. Primary list-skeleton reference.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ra4un",
+                      "name": "Loading, error and stale ref · ChatGPT (iOS) — search skeleton rows",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qfZu2",
+                          "name": "Loading, error and stale ref · ChatGPT (iOS) — search skeleton rows · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-26/loading-chatgpt-skeleton.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "j4rqM",
+                          "name": "Loading, error and stale ref · ChatGPT (iOS) — search skeleton rows · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "ChatGPT (iOS) — search skeleton rows",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Fwzuc",
+                          "name": "Loading, error and stale ref · ChatGPT (iOS) — search skeleton rows · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Search results loading under the real search field: repeated rows with a round avatar placeholder beside two text bars, plus a small Searching... line above.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "W314UU",
+                          "name": "Loading, error and stale ref · ChatGPT (iOS) — search skeleton rows · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take: round leading slot beside two bars where real rows have a circle. Reject: extra Searching... line; loading keeps only the real title and controls.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "D0O09",
+                      "name": "Loading, error and stale ref · Gojek (iOS) — home skeleton cards",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xWfSR",
+                          "name": "Loading, error and stale ref · Gojek (iOS) — home skeleton cards · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-26/loading-gojek-skeleton.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "uW4J4",
+                          "name": "Loading, error and stale ref · Gojek (iOS) — home skeleton cards · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Gojek (iOS) — GoTransit home skeleton",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AiSX9",
+                          "name": "Loading, error and stale ref · Gojek (iOS) — home skeleton cards · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "GoTransit home inside the Gojek app: pale skeleton brand header with a back control, one wide rounded card with a round placeholder and two bars, then two side-by-side cards with bar and round placeholders.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PaYNH",
+                          "name": "Loading, error and stale ref · Gojek (iOS) — home skeleton cards · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take: rounded card placeholders (circle + bars, wide block) match real content shapes. Reject: skeletonizing the brand header and back control instead of keeping real controls; app-specific geometry.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dT0cr",
+                  "name": "Loading, error and stale provenance row 2",
+                  "width": 1144,
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "umQjp",
+                      "name": "Loading, error and stale ref · Wise (iOS) — account home skeleton",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nuiXX",
+                          "name": "Loading, error and stale ref · Wise (iOS) — account home skeleton · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-26/loading-wise-skeleton.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "zg0JI",
+                          "name": "Loading, error and stale ref · Wise (iOS) — account home skeleton · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Wise (iOS) — account home skeleton",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Twxrh",
+                          "name": "Loading, error and stale ref · Wise (iOS) — account home skeleton · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Account home with top controls present: two side-by-side rounded cards with circle and bar placeholders, then list rows with a round placeholder and two bars; tab bar stays visible.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "jS08L",
+                          "name": "Loading, error and stale ref · Wise (iOS) — account home skeleton · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take: controls and tab bar stay; card grids and list rows show only the shapes the real content has.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "S7M2ph",
+                      "name": "Loading, error and stale ref · Uber (iOS) — home map skeleton",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "SPKwR",
+                          "name": "Loading, error and stale ref · Uber (iOS) — home map skeleton · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-26/loading-uber-skeleton.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "VeJqU",
+                          "name": "Loading, error and stale ref · Uber (iOS) — home map skeleton · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Uber (iOS) — home search skeleton",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "awjwd",
+                          "name": "Loading, error and stale ref · Uber (iOS) — home map skeleton · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Home header with Uber brand, Where to? search and Now control visible; below it short heading bars and large rounded rectangular content placeholders; bottom tab bar remains. No map is visible.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "X6qljO",
+                          "name": "Loading, error and stale ref · Uber (iOS) — home map skeleton · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take: search header and bottom tab bar stay real while wide rounded content blocks and heading bars match real card content. The map is not part of this capture and is not copied.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "dLgoI",
+                      "name": "Loading, error and stale ref · Instacart (iOS) — search category skeleton",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "kfZx3",
+                          "name": "Loading, error and stale ref · Instacart (iOS) — search category skeleton · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-26/loading-instacart-skeleton.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "l4Nbu4",
+                          "name": "Loading, error and stale ref · Instacart (iOS) — search category skeleton · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Instacart (iOS) — search category skeleton",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fw2G6",
+                          "name": "Loading, error and stale ref · Instacart (iOS) — search category skeleton · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Search field and category icons present; below them a row of circular placeholders on the page background.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PmzM1",
+                          "name": "Loading, error and stale ref · Instacart (iOS) — search category skeleton · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take: real controls stay above loading content. Reject as sole pattern: one short row of placeholders understates the list; use full row shapes like 7-Eleven.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WK9et",
+                  "name": "Loading, error and stale provenance row 3",
+                  "width": 1144,
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "n8HZz",
+                      "name": "Loading, error and stale ref · inDrive (iOS) — internet error full page",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ZtgHk",
+                          "name": "Loading, error and stale ref · inDrive (iOS) — internet error full page · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-26/error-indrive-internet.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "truCm",
+                          "name": "Loading, error and stale ref · inDrive (iOS) — internet error full page · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "inDrive (iOS) — internet error full page",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Q2vPMG",
+                          "name": "Loading, error and stale ref · inDrive (iOS) — internet error full page · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Plain full page: centred bold Error title, one-line cause about internet issues, and a filled Repeat pill below, with no illustration or container.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Bgs6Z",
+                          "name": "Loading, error and stale ref · inDrive (iOS) — internet error full page · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take: flat full-page centred title, one-line cause and single filled retry pill. Reject: bright green fill and the word Repeat; use approved primary accent and Try again, plus law-required reassurance and reference line.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rmUhK",
+                      "name": "Loading, error and stale ref · inDrive (iOS) — home failed panel",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "CPYaI",
+                          "name": "Loading, error and stale ref · inDrive (iOS) — home failed panel · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-26/error-indrive-home-failed.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "zFSQQ",
+                          "name": "Loading, error and stale ref · inDrive (iOS) — home failed panel · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "inDrive (iOS) — home failed panel",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "C4QSZI",
+                          "name": "Loading, error and stale ref · inDrive (iOS) — home failed panel · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Map stays visible; bottom sheet panel with red exclamation circle, Failed to load title, supporting line and filled Refresh button.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "a1MGpS",
+                          "name": "Loading, error and stale ref · inDrive (iOS) — home failed panel · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take: red error icon with a specific failure title and retry kept together. Reject: panel over still-visible content as the only error when the page cannot load; stale content uses the Notice banner.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f2JzNO",
+                      "name": "Loading, error and stale ref · Binance (iOS) — connection failed",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jfQWf",
+                          "name": "Loading, error and stale ref · Binance (iOS) — connection failed · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-26/error-binance-connection.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "gHpmE",
+                          "name": "Loading, error and stale ref · Binance (iOS) — connection failed · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Binance (iOS) — connection failed",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "j6DGsl",
+                          "name": "Loading, error and stale ref · Binance (iOS) — connection failed · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Dark full page with mascot glyph, Connection failed message and a small text-only Refresh action with an icon below.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "v4Dq8s",
+                          "name": "Loading, error and stale ref · Binance (iOS) — connection failed · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Take: short neutral cause line plus retry supports a minimal full-page error. Reject: dark-only palette, mascot and tiny text-only action; use a filled Try again.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "P7s8S",
+                  "name": "Loading, error and stale provenance row 4",
+                  "width": 1144,
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qFwPp",
+                      "name": "Loading, error and stale ref · Duolingo (iOS) — incorrect answer panel",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "TM3dv",
+                          "name": "Loading, error and stale ref · Duolingo (iOS) — incorrect answer panel · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-26/error-duolingo.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "vmgAS",
+                          "name": "Loading, error and stale ref · Duolingo (iOS) — incorrect answer panel · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Duolingo (iOS) — incorrect answer panel",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "OrIRe",
+                          "name": "Loading, error and stale ref · Duolingo (iOS) — incorrect answer panel · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Exercise screen with a soft red bottom panel: red circle x, red Incorrect title, correction line and a full-width filled red GOT IT button.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "v2WSC",
+                          "name": "Loading, error and stale ref · Duolingo (iOS) — incorrect answer panel · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Tint source only: sampled soft-red panel #FFDFDD for the error icon background. Reject: saturated red primary fill, blocking panel and bottom-sheet pattern; use the centred in-page error block with accent Try again.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EI2ef",
+                      "name": "Loading, error and stale ref · Klarna (iOS) — QR retry sheet",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "uJLjo",
+                          "name": "Loading, error and stale ref · Klarna (iOS) — QR retry sheet · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-26/error-klarna-retry.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "gmXBZ",
+                          "name": "Loading, error and stale ref · Klarna (iOS) — QR retry sheet · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Klarna (iOS) — QR retry sheet",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "i3x0Om",
+                          "name": "Loading, error and stale ref · Klarna (iOS) — QR retry sheet · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "White bottom sheet over a dimmed page: drag handle, close X, bold title, instruction paragraph, outlined Try again pill and filled Choose store button.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "x727nT",
+                          "name": "Loading, error and stale ref · Klarna (iOS) — QR retry sheet · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Context only, rejected for page error: modal sheet over dimmed content with two actions and a close X. Full-page load error stays on the page with one retry action.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "R1L7fr",
+                      "name": "Loading, error and stale ref · Notion (iOS) — network error alert",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "UyN3O",
+                          "name": "Loading, error and stale ref · Notion (iOS) — network error alert · capture",
+                          "width": 360,
+                          "height": 809,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "references/pixlpin-2026-12-26/error-notion-network.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "P3UJI",
+                          "name": "Loading, error and stale ref · Notion (iOS) — network error alert · app",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "lineHeight": 1.38,
+                          "content": "Notion (iOS) — network error alert",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "M1ALv",
+                          "name": "Loading, error and stale ref · Notion (iOS) — network error alert · what",
+                          "width": 360,
+                          "fill": "#5B6472",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Alert dialog over content: Network Error title, check your internet connection message, and side-by-side OK and Retry buttons.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ERdh9",
+                          "name": "Loading, error and stale ref · Notion (iOS) — network error alert · verdict",
+                          "width": 360,
+                          "fill": "#111827",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "lineHeight": 1.45,
+                          "content": "Reject: modal alert with two side-by-side actions interrupts the page; use the flat full-page error block with one Try again. Context only.",
                           "textGrowth": "fixed-width"
                         }
                       ]
