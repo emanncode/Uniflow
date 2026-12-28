@@ -1512,6 +1512,132 @@
                               "textGrowth": "fixed-width"
                             }
                           ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VTjlW",
+                          "name": "Role — Error tint, error glyph surface",
+                          "width": 242,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "M2Sr11",
+                              "name": "Role label — Error tint",
+                              "width": "fill_container",
+                              "fill": "#000000",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "lineHeight": 1.35,
+                              "content": "Error tint, error glyph surface",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "XCWXq",
+                              "name": "Swatches — Error tint",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "uU8bv",
+                                  "name": "Light — Error tint",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "bxBSN",
+                                      "name": "Light swatch — Error tint",
+                                      "width": "fill_container",
+                                      "height": 40,
+                                      "stroke": "#E9E9E9",
+                                      "strokeWidth": 1,
+                                      "fill": "#FFDFDD",
+                                      "cornerRadius": 8
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "W57ILn",
+                                      "name": "Light hex — Error tint",
+                                      "width": "fill_container",
+                                      "fill": "#626264",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.35,
+                                      "content": "Light #FFDFDD",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ZDIY0",
+                                  "name": "Dark — Error tint",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "A7IcXa",
+                                      "name": "Dark swatch — Error tint",
+                                      "width": "fill_container",
+                                      "height": 40,
+                                      "stroke": "#E9E9E9",
+                                      "strokeWidth": 1,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 8
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Ej7MH",
+                                      "name": "Dark hex — Error tint",
+                                      "width": "fill_container",
+                                      "fill": "#626264",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.35,
+                                      "content": "Dark — not approved",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "MWhE1",
+                              "name": "Measured — Error tint",
+                              "width": "fill_container",
+                              "fill": "#626264",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.35,
+                              "content": "Danger on tint 5.28:1; light only",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "cahtI",
+                              "name": "Use — Error tint",
+                              "width": "fill_container",
+                              "fill": "#626264",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.35,
+                              "content": "Error-glyph only; never a fill or Notice tint",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
                         }
                       ]
                     }
@@ -1527,7 +1653,7 @@
                   "fontSize": 11,
                   "fontWeight": "normal",
                   "lineHeight": 1.35,
-                  "content": "Ratios are light / dark on card. State-bearing border is 4.05:1 light on card, 3.61:1 on canvas and 3.59:1 dark. Hairline separator is decorative and never the only cue. Dark roles are derived pending a real shipped dark capture.",
+                  "content": "Ratios are light / dark on card. State-bearing border: 4.05:1 light on card, 3.61:1 on canvas, 3.59:1 dark. Hairline separator is decorative, never the only cue. Error tint is light-only: danger glyph #B42318 on #FFDFDD 5.28:1. Dark roles derived pending a shipped dark capture.",
                   "textGrowth": "fixed-width"
                 },
                 {

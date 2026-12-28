@@ -3956,7 +3956,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "Colour roles revised 2026-12-27 to Option B — Apple Calendar orchid, chosen by the owner from the three-option palette review board. Surface lavender #F2F1F6, white card, black ink, Apple Calendar orchid source #D143E3 and wash #F7E0FC are measured from the shipped screens; derived roles and the dark set are labelled in the register. Swatch, role, hex and the computed ratio are carried from the register table. Every swatch carries a 1 pt hairline edge so a light value stays visible against this page; it is the specimen edge, not a container.",
+                  "content": "Colour roles revised 2026-12-27 to Option B — Apple Calendar orchid, chosen by the owner from the three-option palette review board. Surface lavender #F2F1F6, white card, black ink, Apple Calendar orchid source #D143E3 and wash #F7E0FC are measured from the shipped screens; derived roles and the dark set are labelled in the register. The light error-glyph tint #FFDFDD was accepted by the owner on 2026-12-27 and added as a light-only token; no dark tint is approved. Swatch, role, hex and the computed ratio are carried from the register table. Every swatch carries a 1 pt hairline edge so a light value stays visible against this page; it is the specimen edge, not a container.",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -5171,6 +5171,110 @@
                       "fontWeight": "normal",
                       "lineHeight": 1.4,
                       "content": "5.93:1 / 11.52:1",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PGu7c",
+                  "name": "Colour · Error tint",
+                  "width": 1264,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nYZvK",
+                      "name": "Colour · Error tint · role",
+                      "width": 300,
+                      "fill": "#000000",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "500",
+                      "lineHeight": 1.4,
+                      "content": "Error tint, error glyph surface",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nNcJq",
+                      "name": "Colour · Error tint · light",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "T4LNs",
+                          "name": "Colour · Error tint · light swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E9E9E9",
+                          "strokeWidth": 1,
+                          "fill": "#FFDFDD",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "ztmqR",
+                          "name": "Colour · Error tint · light hex",
+                          "width": 110,
+                          "fill": "#000000",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "#FFDFDD",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "huIIF",
+                      "name": "Colour · Error tint · dark",
+                      "width": 230,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "grGwM",
+                          "name": "Colour · Error tint · dark swatch",
+                          "width": 44,
+                          "height": 44,
+                          "stroke": "#E9E9E9",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "EXbUH",
+                          "name": "Colour · Error tint · dark hex",
+                          "width": 110,
+                          "fill": "#000000",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4,
+                          "content": "Not approved",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "aJmds",
+                      "name": "Colour · Error tint · measured",
+                      "width": 320,
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4,
+                      "content": "5.28:1 danger on tint; light only",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -6472,7 +6576,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.5,
-                      "content": "— Family 1, colour: decided on delegation 2026-12-11; revised 2026-12-27 by owner selection to Option B — Apple Calendar orchid (palette board M1XcY9). The light palette is measured from Apple Calendar captures; the dark role set is derived and awaits a real shipped dark capture.",
+                      "content": "— Family 1, colour: decided on delegation 2026-12-11; revised 2026-12-27 by owner selection to Option B — Apple Calendar orchid (palette board M1XcY9). The light palette is measured from Apple Calendar captures; the dark role set is derived and awaits a real shipped dark capture. The light error-glyph tint #FFDFDD was accepted 2026-12-27; no dark error tint is approved.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -33043,7 +33147,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-26 · awaiting owner approval · references: 7-Eleven, ChatGPT, Gojek, Wise, Uber and Instacart skeleton captures; inDrive, Klarna, Binance, Notion and Duolingo error captures (opened 2026-12-26) · skeleton loading, full-page load error and refresh-failed stale Notice banner · in review, not promoted",
+              "content": "Decided 2026-12-26 · awaiting owner approval (light error tint #FFDFDD accepted 2026-12-27) · references: 7-Eleven, ChatGPT, Gojek, Wise, Uber and Instacart skeleton captures; inDrive, Klarna, Binance, Notion and Duolingo error captures (opened 2026-12-26) · skeleton loading, full-page load error and refresh-failed stale Notice banner · in review, not promoted",
               "textGrowth": "fixed-width"
             },
             {
@@ -34318,7 +34422,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-26: flat on the page canvas #F2F4F7 / #000000; no card around a state block. Loading cards use the approved card #FFFFFF / #1C1C1E and separator #E6EAF0 / #33363B for bars and edges; no new loading token. The full-page error icon uses the proposed soft-red tint #FFDFDD (next rows). The stale Notice banner adds no surface fill, tint or radius; the approved 4 pt rule and 1 pt hairline carry the boundary (Notice banner approved 2026-12-18).",
+                      "content": "Decided 2026-12-26: flat on the page canvas #F2F4F7 / #000000; no card around a state block. Loading cards use the approved card #FFFFFF / #1C1C1E and separator #E6EAF0 / #33363B for bars and edges; no new loading token. The full-page error icon uses the approved light-only soft-red tint #FFDFDD (next rows). The stale Notice banner adds no surface fill, tint or radius; the approved 4 pt rule and 1 pt hairline carry the boundary (Notice banner approved 2026-12-18).",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -34423,7 +34527,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Proposed 2026-12-26 for review, not yet an approved foundation token: light error surface tint #FFDFDD sampled at pixel (240, 880) from the Duolingo error-panel capture references/pixlpin-2026-12-26/error-duolingo.webp (opened 2026-12-26), paired with the approved danger #B42318 for the 24 pt glyph slot and dashed stroke. Duolingo's saturated red filled GOT IT button is rejected; UniFlow's Try again uses the approved primary accent action. A dark soft-red tint has no real dark-mode reference yet, so the dark error specimen is withheld.",
+                      "content": "Approved 2026-12-27 by owner acceptance (\"i accept the tint\"): light error surface tint #FFDFDD sampled at pixel (240, 880) from the Duolingo error-panel capture references/pixlpin-2026-12-26/error-duolingo.webp (opened 2026-12-26), paired with the approved danger #B42318 for the 24 pt glyph slot and dashed stroke; danger #B42318 on #FFDFDD is 5.28:1. Used only behind the full-page error glyph, never as a primary fill or Notice banner tint. Duolingo's saturated red filled GOT IT button is rejected; UniFlow's Try again uses the approved primary accent action. A dark soft-red tint has no real dark-mode reference yet, so the dark error specimen is withheld.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -34890,7 +34994,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— Owner approval of the light soft-red error tint token #FFDFDD (measured from the Duolingo capture on 2026-12-26) and a real dark-mode reference before any dark error specimen is drawn.",
+                  "content": "— Dark error tint: no real dark-mode reference yet; do not draw any dark error specimen until a real shipped dark capture is reviewed.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -35056,7 +35160,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— The soft-red tint #FFDFDD is a sampled proposal pending owner approval and token registration; it is not yet in approved foundations.",
+                  "content": "— The light soft-red tint #FFDFDD was measured from the Duolingo capture (2026-12-26) and accepted by the owner 2026-12-27; it is registered in Foundations as the error-glyph surface tint only. No dark error tint is approved.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -35082,7 +35186,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— This board records a 2026-12-26 decision in review; nothing is promoted to design/uniflow-components.pen.",
+                  "content": "— This board records a 2026-12-26 decision in review; the light error tint #FFDFDD was accepted 2026-12-27 and registered in Foundations. The remaining state directions and dark specimens stay in review, not promoted; palette values on this board predate the 2026-12-27 revision and await reconciliation.",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -35118,7 +35222,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "References are shipped-screen captures, not drawings; the twelve files were opened and viewed on 2026-12-26 before this board was drawn. The skeleton captures and the inDrive, Binance, Klarna, Notion and Duolingo captures were downloaded on 2026-12-26 from logged-out Pixlpin search and feed pages as 480-wide -sm variants (anatomy evidence only, not interaction, accessibility or runtime evidence). Exact asset URLs and caveats are in design/references/manifest-2026-12-26.md under the Addendum. The light soft-red tint #FFDFDD was sampled from the Duolingo capture at pixel (240, 880); the full-page error structure, reassurance line and reference number are law-led composition, not copied from one screenshot.",
+                  "content": "References are shipped-screen captures, not drawings; the twelve files were opened and viewed on 2026-12-26 before this board was drawn. The skeleton captures and the inDrive, Binance, Klarna, Notion and Duolingo captures were downloaded on 2026-12-26 from logged-out Pixlpin search and feed pages as 480-wide -sm variants (anatomy evidence only, not interaction, accessibility or runtime evidence). Exact asset URLs and caveats are in design/references/manifest-2026-12-26.md under the Addendum. The light soft-red tint #FFDFDD was sampled from the Duolingo capture at pixel (240, 880) and accepted by the owner 2026-12-27; the full-page error structure, reassurance line and reference number are law-led composition, not copied from one screenshot.",
                   "textGrowth": "fixed-width"
                 },
                 {
