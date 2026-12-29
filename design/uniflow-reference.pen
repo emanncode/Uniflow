@@ -43864,7 +43864,7 @@
           "id": "rHY6A",
           "x": -4120,
           "y": 200,
-          "name": "Dark palette verification — in review 2026-12-28",
+          "name": "Dark palette verification — approved 2026-12-29",
           "width": 1240,
           "fill": "#FFFFFF",
           "layout": "vertical",
@@ -43881,7 +43881,7 @@
               "fontSize": 28,
               "fontWeight": "700",
               "lineHeight": 1.2,
-              "content": "Dark palette verification — in review 2026-12-28",
+              "content": "Dark palette verification — approved 2026-12-29",
               "textGrowth": "fixed-width"
             },
             {
@@ -43894,7 +43894,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.45,
-              "content": "Option B — Apple Calendar orchid · derived dark roles checked against seven owner-supplied shipped Apple Calendar dark-mode iPhone captures (iOS 26, 2026-12-28) · 591 × 1280 WhatsApp JPEG, quality 70, no EXIF · measured 2026-12-28 · current promoted library is unchanged; the proposed dark set awaits owner approval",
+              "content": "Option B — Apple Calendar orchid · owner-approved dark roles 2026-12-29 (canvas #1C1C1E, not pure #000000) · checked against seven owner-supplied shipped Apple Calendar dark-mode iPhone captures (iOS 26, 2026-12-28) · 591 × 1280 WhatsApp JPEG, quality 70, no EXIF · promoted to design/uniflow-components.pen 2026-12-29",
               "textGrowth": "fixed-width"
             },
             {
@@ -44310,7 +44310,7 @@
                   "fontSize": 15,
                   "fontWeight": "600",
                   "lineHeight": 1.33,
-                  "content": "02 · Measured shipped dark values vs current derived roles and the proposed set",
+                  "content": "02 · Measured shipped dark values vs earlier derived roles and the approved set",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -44323,7 +44323,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "All contrast ratios are WCAG 2.2 relative-luminance recomputations from sRGB hex values. Shipped fills carry ±2 RGB tolerance from WhatsApp JPEG recompression; small text peaks carry ±2–4 RGB. “Proposed” is for owner review only and is not promoted to design/uniflow-components.pen.",
+                  "content": "All contrast ratios are WCAG 2.2 relative-luminance recomputations from sRGB hex values. Shipped fills carry ±2 RGB tolerance from WhatsApp JPEG recompression; small text peaks carry ±2–4 RGB. The approved dark set was promoted to design/uniflow-components.pen on 2026-12-29.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -44406,7 +44406,7 @@
                           "fontSize": 11,
                           "fontWeight": "600",
                           "lineHeight": 1.35,
-                          "content": "Proposed dark — for approval",
+                          "content": "Approved dark — 2026-12-29",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -44664,7 +44664,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "Not verified. Derived #0D0A0F is violet-tinted and sits at 29 % of the shipped sheet luminance. The approved light canvas #F2F1F6 matches Apple's grouped sheet, measured dark as #1C1C1E; Apple's full-screen month, year, day and search-calendar surfaces are pure #000000. Proposal uses #1C1C1E with card separation 1.22:1. Decide whether UniFlow should instead use #000000 to mirror the full-screen calendar view.",
+                          "content": "Not verified. Derived #0D0A0F is violet-tinted and sits at 29 % of the shipped sheet luminance. The approved light canvas #F2F1F6 matches Apple's grouped sheet, measured dark as #1C1C1E; Apple's full-screen month, year, day and search-calendar surfaces are pure #000000. Owner chose #1C1C1E on 2026-12-29, not pure #000000; card separation 1.22:1.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -44890,7 +44890,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "Not verified. Derived #19151C is 33 % of the measured card luminance; derived card-to-canvas contrast is 1.09:1 versus shipped 1.22:1. Proposal adopts #2C2C2E; the approved light #FFFFFF card is the direct counterpart of Apple's grouped card.",
+                          "content": "Not verified. Derived #19151C is 33 % of the measured card luminance; derived card-to-canvas contrast is 1.09:1 versus shipped 1.22:1. Approved #2C2C2E; the approved light #FFFFFF card is the direct counterpart of Apple's grouped card.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -45113,7 +45113,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "Derived off-white has 90 % of white luminance (16.24:1 on derived card vs 13.94:1 for white on measured card). Proposal uses measured #FFFFFF: 17.01:1 on canvas #1C1C1E and 13.94:1 on card #2C2C2E.",
+                          "content": "Derived off-white has 90 % of white luminance (16.24:1 on derived card vs 13.94:1 for white on measured card). Approved #FFFFFF: 17.01:1 on canvas #1C1C1E and 13.94:1 on card #2C2C2E.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -45391,7 +45391,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "Derived #A19EA3 is within ΔRGB (1, 3, 3) of the measured peak on card. Proposal uses measured #A2A1A6: 6.63:1 on canvas and 5.43:1 on card. Hour labels and out-of-month labels on black sit at ≈#8E8E90–#98989A.",
+                          "content": "Derived #A19EA3 is within ΔRGB (1, 3, 3) of the measured peak on card. Approved #A2A1A6: 6.63:1 on canvas and 5.43:1 on card. Hour labels and out-of-month labels on black sit at ≈#8E8E90–#98989A.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -45595,7 +45595,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "No validation or state border appears in the seven static captures. On measured card #2C2C2E, derived #716E73 falls to 2.77:1, below the 3:1 UI-component threshold. Proposal #8C8990 gives 4.05:1 on card — matching light #7E7E80 on white — and 4.94:1 on canvas. This remains a derived accessibility choice, not a shipped measurement.",
+                          "content": "No validation or state border appears in the seven static captures. On measured card #2C2C2E, derived #716E73 falls to 2.77:1, below the 3:1 UI-component threshold. Approved #8C8990 gives 4.05:1 on card — matching light #7E7E80 on white — and 4.94:1 on canvas. This remains a derived accessibility choice, not a shipped measurement.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -45847,7 +45847,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "Decorative hairlines only. Proposed #414143 gives 1.37:1 on card and 1.67:1 on canvas; grid and hour lines on black are ≈#2A2A2A (1.46:1 on black). Never used for state-bearing boundaries.",
+                          "content": "Decorative hairlines only. Approved #414143 gives 1.37:1 on card and 1.67:1 on canvas; grid and hour lines on black are ≈#2A2A2A (1.46:1 on black). Never used for state-bearing boundaries.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -46285,7 +46285,7 @@
                                       "fontSize": 11,
                                       "fontWeight": "500",
                                       "lineHeight": 1.35,
-                                      "content": "#F0B0F5 · unverified"
+                                      "content": "#F0B0F5 · approved, not captured"
                                     }
                                   ]
                                 }
@@ -46303,7 +46303,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "No pressed state appears in the captures. Derived lift retained for review only: 9.91:1 on canvas, 8.12:1 on card, 12.23:1 with black label. Needs a pressed-state reference or UniFlow runtime verification.",
+                          "content": "No pressed state appears in the captures. Approved as derived lift, not captured: 9.91:1 on canvas, 8.12:1 on card, 12.23:1 with black label. Needs a pressed-state reference or UniFlow runtime verification.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -46529,7 +46529,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "Measured shipped purple pill fill is #351039 (hue 294°, S 0.72, V 0.22); derived #2E1A34 is quieter and more muted (hue 286°, S 0.50). Accent #E58FED on proposed #351039 = 7.38:1. Intended for small tinted Now/event surfaces, not body text.",
+                          "content": "Measured shipped purple pill fill is #351039 (hue 294°, S 0.72, V 0.22); derived #2E1A34 is quieter and more muted (hue 286°, S 0.50). Accent #E58FED on approved #351039 = 7.38:1. Intended for small tinted Now/event surfaces, not body text.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -46752,7 +46752,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "Not a captured value — a contrast adaptation. White on #E58FED is 2.21:1; black is 9.48:1 on accent and 12.23:1 on pressed. Owner decision: accept black on lifted orchid, or revisit the accent fill so white can pass.",
+                          "content": "Not a captured value — a contrast adaptation. White on #E58FED is 2.21:1; black is 9.48:1 on accent and 12.23:1 on pressed. Owner approved black on lifted orchid on 2026-12-29.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -47142,7 +47142,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "Approved semantic tokens unchanged; not derived from Apple Calendar. On proposed surfaces (canvas #1C1C1E / card #2C2C2E): danger 8.33/6.82:1, success 9.29/7.61:1, warning 10.88/8.91:1.",
+                          "content": "Approved semantic tokens unchanged; not derived from Apple Calendar. On approved surfaces (canvas #1C1C1E / card #2C2C2E): danger 8.33/6.82:1, success 9.29/7.61:1, warning 10.88/8.91:1.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -47337,7 +47337,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "Keep the accepted light #FFDFDD error-glyph tint (accepted 2026-12-26) only; no dark error tint is approved or proposed until a real dark error state is referenced.",
+                          "content": "Keep the accepted light #FFDFDD error-glyph tint (accepted 2026-12-26) only; no dark error tint is approved until a real dark error state is referenced.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -47385,7 +47385,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "Review specimens at 402 × 316 pt. Left is the current promoted derived-dark mapping; right reflects the proposed measured-dark roles. Both keep the approved semantic signals and the lifted orchid #E58FED with black label on accent. These are review specimens only — not approved product screens and not promoted.",
+                  "content": "Review specimens at 402 × 316 pt. Left keeps the superseded derived-dark mapping for comparison; right reflects the approved measured-dark roles promoted on 2026-12-29. Both keep the approved semantic signals and the lifted orchid #E58FED with black label on accent. These are review specimens only — not approved product screens.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -47413,7 +47413,7 @@
                           "fontSize": 13,
                           "fontWeight": "600",
                           "lineHeight": 1.35,
-                          "content": "Current derived dark — promoted, not verified",
+                          "content": "Earlier derived dark — superseded 2026-12-29",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -47727,7 +47727,7 @@
                           "fontSize": 13,
                           "fontWeight": "600",
                           "lineHeight": 1.35,
-                          "content": "Proposed dark — measured roles, for owner approval",
+                          "content": "Approved dark — measured roles, promoted 2026-12-29",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -48213,7 +48213,7 @@
                           "fontSize": 12,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "Proposal adopts measured neutral surfaces, white primary, #A2A1A6 secondary, #414143 separator and #351039 tint; it keeps lifted accent #E58FED, pressed lift #F0B0F5, black label, derived border #8C8990 and unchanged semantics.",
+                          "content": "Approved set adopts measured neutral surfaces, white primary, #A2A1A6 secondary, #414143 separator and #351039 tint; it keeps lifted accent #E58FED, pressed lift #F0B0F5, black label, derived border #8C8990 and unchanged semantics.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -48288,7 +48288,7 @@
                           "fontSize": 12,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "UniFlow's canvas role could map to shipped #000000 full-screen calendar or #1C1C1E grouped sheet; the proposal chooses #1C1C1E as the direct counterpart of light #F2F1F6.",
+                          "content": "Canvas decision (resolved 2026-12-29): owner chose #1C1C1E (grouped-sheet level) over the measured #000000 full-screen alternative; #1C1C1E is the direct counterpart of light #F2F1F6.",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -48326,7 +48326,7 @@
                       "fontSize": 13,
                       "fontWeight": "600",
                       "lineHeight": 1.35,
-                      "content": "Decision requested — in review, not yet approved",
+                      "content": "Owner decision — approved 2026-12-29",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -48339,7 +48339,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Approve or amend the proposed dark set: canvas #1C1C1E, card #2C2C2E, primary text #FFFFFF, secondary text #A2A1A6, state-bearing border #8C8990, decorative separator #414143, functional accent #E58FED, pressed accent #F0B0F5, accent tint #351039, label on accent #000000; semantic danger / success / warning unchanged; no dark error tint. Alternatives: keep the current derived violet set (#0D0A0F / #19151C / #F5F2F7 / #A19EA3 / #716E73 / #343037 / #E58FED / #F0B0F5 / #2E1A34 / #000000), or adopt the measured neutral surfaces and text with full-screen #000000 as canvas. Until the owner decides, design/uniflow-components.pen stays unchanged at its promoted derived values; design/uniflow-reference.pen frame M1XcY9 remains the palette decision record.",
+                      "content": "Owner approved the proposed dark set on 2026-12-29: \"right, but it should be #1C1C1E not pure black\". Final dark set: canvas #1C1C1E, card #2C2C2E, primary text #FFFFFF, secondary text #A2A1A6, state-bearing border #8C8990, decorative separator #414143, functional accent #E58FED, pressed accent #F0B0F5, accent tint #351039, label on accent #000000; semantic danger / success / warning unchanged; no dark error tint. Promoted to design/uniflow-components.pen on 2026-12-29; design/uniflow-reference.pen frame M1XcY9 remains the palette decision record. Pressed state, state-bearing border, dark error tint, Android specimens and UniFlow device/runtime validation remain unverified.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -48375,7 +48375,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Evidence captures: design/references/owner-2026-12-28/IMG-20261228-WA0017.jpg through WA0023.jpg (7 files; SHA-256 hashes recorded in design/references/manifest-2026-12-28.md). Provenance, measurement method and addendum: design/references/manifest-2026-12-28.md. Contrast method: WCAG 2.2 relative luminance recomputed from sRGB hex values. Board opened 2026-12-28; status: in review, not approved.",
+                      "content": "Evidence captures: design/references/owner-2026-12-28/IMG-20261228-WA0017.jpg through WA0023.jpg (7 files; SHA-256 hashes recorded in design/references/manifest-2026-12-28.md). Provenance, measurement method and addendum: design/references/manifest-2026-12-28.md. Contrast method: WCAG 2.2 relative luminance recomputed from sRGB hex values. Board opened 2026-12-28; owner approved 2026-12-29 with canvas #1C1C1E; promoted to design/uniflow-components.pen 2026-12-29.",
                       "textGrowth": "fixed-width"
                     }
                   ]

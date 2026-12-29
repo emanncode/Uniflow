@@ -196,7 +196,7 @@
                                       "height": 40,
                                       "stroke": "#E9E9E9",
                                       "strokeWidth": 1,
-                                      "fill": "#0D0A0F",
+                                      "fill": "#1C1C1E",
                                       "cornerRadius": 8
                                     },
                                     {
@@ -209,7 +209,7 @@
                                       "fontSize": 11,
                                       "fontWeight": "normal",
                                       "lineHeight": 1.35,
-                                      "content": "Dark #0D0A0F",
+                                      "content": "Dark #1C1C1E",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -226,7 +226,7 @@
                               "fontSize": 11,
                               "fontWeight": "normal",
                               "lineHeight": 1.35,
-                              "content": "Measured lavender sheet; dark derived",
+                              "content": "Measured lavender sheet; dark grouped sheet",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -322,7 +322,7 @@
                                       "height": 40,
                                       "stroke": "#E9E9E9",
                                       "strokeWidth": 1,
-                                      "fill": "#19151C",
+                                      "fill": "#2C2C2E",
                                       "cornerRadius": 8
                                     },
                                     {
@@ -335,7 +335,7 @@
                                       "fontSize": 11,
                                       "fontWeight": "normal",
                                       "lineHeight": 1.35,
-                                      "content": "Dark #19151C",
+                                      "content": "Dark #2C2C2E",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -352,7 +352,7 @@
                               "fontSize": 11,
                               "fontWeight": "normal",
                               "lineHeight": 1.35,
-                              "content": "Measured white card; dark derived",
+                              "content": "Measured white card; dark grouped card",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -448,7 +448,7 @@
                                       "height": 40,
                                       "stroke": "#E9E9E9",
                                       "strokeWidth": 1,
-                                      "fill": "#F5F2F7",
+                                      "fill": "#FFFFFF",
                                       "cornerRadius": 8
                                     },
                                     {
@@ -461,7 +461,7 @@
                                       "fontSize": 11,
                                       "fontWeight": "normal",
                                       "lineHeight": 1.35,
-                                      "content": "Dark #F5F2F7",
+                                      "content": "Dark #FFFFFF",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -478,7 +478,7 @@
                               "fontSize": 11,
                               "fontWeight": "normal",
                               "lineHeight": 1.35,
-                              "content": "Measured 21.00:1 / 16.24:1",
+                              "content": "Measured 21.00:1 / 13.94:1",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -574,7 +574,7 @@
                                       "height": 40,
                                       "stroke": "#E9E9E9",
                                       "strokeWidth": 1,
-                                      "fill": "#A19EA3",
+                                      "fill": "#A2A1A6",
                                       "cornerRadius": 8
                                     },
                                     {
@@ -587,7 +587,7 @@
                                       "fontSize": 11,
                                       "fontWeight": "normal",
                                       "lineHeight": 1.35,
-                                      "content": "Dark #A19EA3",
+                                      "content": "Dark #A2A1A6",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -604,7 +604,7 @@
                               "fontSize": 11,
                               "fontWeight": "normal",
                               "lineHeight": 1.35,
-                              "content": "Measured 6.09:1 / 6.81:1",
+                              "content": "Measured 6.09:1 / 5.43:1",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -700,7 +700,7 @@
                                       "height": 40,
                                       "stroke": "#E9E9E9",
                                       "strokeWidth": 1,
-                                      "fill": "#716E73",
+                                      "fill": "#8C8990",
                                       "cornerRadius": 8
                                     },
                                     {
@@ -713,7 +713,7 @@
                                       "fontSize": 11,
                                       "fontWeight": "normal",
                                       "lineHeight": 1.35,
-                                      "content": "Dark #716E73",
+                                      "content": "Dark #8C8990",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -730,7 +730,7 @@
                               "fontSize": 11,
                               "fontWeight": "normal",
                               "lineHeight": 1.35,
-                              "content": "Measured 4.05:1 / 3.59:1",
+                              "content": "Contrast 4.05:1 / 4.05:1",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -826,7 +826,7 @@
                                       "height": 40,
                                       "stroke": "#E9E9E9",
                                       "strokeWidth": 1,
-                                      "fill": "#343037",
+                                      "fill": "#414143",
                                       "cornerRadius": 8
                                     },
                                     {
@@ -839,7 +839,7 @@
                                       "fontSize": 11,
                                       "fontWeight": "normal",
                                       "lineHeight": 1.35,
-                                      "content": "Dark #343037",
+                                      "content": "Dark #414143",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -856,7 +856,7 @@
                               "fontSize": 11,
                               "fontWeight": "normal",
                               "lineHeight": 1.35,
-                              "content": "Measured 1.21:1 / 1.39:1",
+                              "content": "Measured 1.21:1 / 1.37:1",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -1087,7 +1087,7 @@
                                       "height": 40,
                                       "stroke": "#E9E9E9",
                                       "strokeWidth": 1,
-                                      "fill": "#2E1A34",
+                                      "fill": "#351039",
                                       "cornerRadius": 8
                                     },
                                     {
@@ -1100,7 +1100,7 @@
                                       "fontSize": 11,
                                       "fontWeight": "normal",
                                       "lineHeight": 1.35,
-                                      "content": "Dark #2E1A34",
+                                      "content": "Dark #351039",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -1117,7 +1117,7 @@
                               "fontSize": 11,
                               "fontWeight": "normal",
                               "lineHeight": 1.35,
-                              "content": "Measured accent text 5.68:1 / 7.22:1",
+                              "content": "Measured accent text 5.68:1 / 7.38:1",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -1653,7 +1653,7 @@
                   "fontSize": 11,
                   "fontWeight": "normal",
                   "lineHeight": 1.35,
-                  "content": "Ratios are light / dark on card. State-bearing border: 4.05:1 light on card, 3.61:1 on canvas, 3.59:1 dark. Hairline separator is decorative, never the only cue. Error tint is light-only: danger glyph #B42318 on #FFDFDD 5.28:1. Dark roles derived pending a shipped dark capture.",
+                  "content": "Ratios are light / dark on card. State-bearing border: 4.05:1 light on card, 3.61:1 on canvas; dark 4.05:1 on card, 4.94:1 on canvas. Hairline separator is decorative, never the only cue. Error tint is light-only: danger glyph #B42318 on #FFDFDD 5.28:1; no dark error tint.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -1776,7 +1776,7 @@
                       "id": "G4ZgIL",
                       "name": "Applied — dark",
                       "width": "fill_container",
-                      "fill": "#19151C",
+                      "fill": "#2C2C2E",
                       "cornerRadius": 12,
                       "gap": 10,
                       "padding": 14,
@@ -1786,7 +1786,7 @@
                           "type": "text",
                           "id": "YLlal",
                           "name": "Applied label — dark",
-                          "fill": "#A19EA3",
+                          "fill": "#A2A1A6",
                           "fontFamily": "Inter",
                           "fontSize": 10,
                           "fontWeight": "700",
@@ -1823,7 +1823,7 @@
                           "type": "frame",
                           "id": "nKNNS",
                           "name": "Sample Now — dark",
-                          "fill": "#2E1A34",
+                          "fill": "#351039",
                           "cornerRadius": 8,
                           "padding": [
                             8,
@@ -2253,7 +2253,7 @@
                               "fontSize": 11,
                               "fontWeight": "normal",
                               "lineHeight": 1.38,
-                              "content": "Inside a group between equal surfaces; decorative only, never the only cue. #E9E9E9 / #343037.",
+                              "content": "Inside a group between equal surfaces; decorative only, never the only cue. #E9E9E9 / #414143.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -2297,7 +2297,7 @@
                               "fontSize": 11,
                               "fontWeight": "normal",
                               "lineHeight": 1.38,
-                              "content": "Only where two equal-colour surfaces meet. #7E7E80 / #716E73.",
+                              "content": "Only where two equal-colour surfaces meet. #7E7E80 / #8C8990.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -4245,7 +4245,7 @@
                       "id": "XuCK0",
                       "name": "Button specimens · dark card",
                       "width": 560,
-                      "fill": "#19151C",
+                      "fill": "#2C2C2E",
                       "cornerRadius": 16,
                       "layout": "vertical",
                       "gap": 16,
@@ -4292,7 +4292,7 @@
                               "id": "ihtPL",
                               "name": "Button · dark secondary outlined",
                               "height": 48,
-                              "stroke": "#716E73",
+                              "stroke": "#8C8990",
                               "strokeWidth": 1,
                               "cornerRadius": 999,
                               "gap": 8,
@@ -4307,7 +4307,7 @@
                                   "type": "text",
                                   "id": "XYWGQ",
                                   "name": "Button · dark secondary outlined · label",
-                                  "fill": "#F5F2F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -4321,7 +4321,7 @@
                               "id": "SlVGY",
                               "name": "Button · dark primary disabled",
                               "height": 48,
-                              "fill": "#343037",
+                              "fill": "#414143",
                               "cornerRadius": 999,
                               "gap": 8,
                               "padding": [
@@ -4335,7 +4335,7 @@
                                   "type": "text",
                                   "id": "MkMNm",
                                   "name": "Button · dark primary disabled · label",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -4452,7 +4452,7 @@
                               "id": "fZZxj",
                               "name": "Button · dark inline secondary outlined",
                               "height": 32,
-                              "stroke": "#716E73",
+                              "stroke": "#8C8990",
                               "strokeWidth": 1,
                               "cornerRadius": 999,
                               "gap": 8,
@@ -4467,7 +4467,7 @@
                                   "type": "text",
                                   "id": "u37qL",
                                   "name": "Button · dark inline secondary outlined · label",
-                                  "fill": "#F5F2F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 15,
                                   "fontWeight": "600",
@@ -4546,7 +4546,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Secondary: light tonal fill #F7E0FC, label #951DA5 5.68:1. Dark outlined: 1 pt #716E73 border, label #F5F2F7."
+                      "content": "Secondary: light tonal fill #F7E0FC, label #951DA5 5.68:1. Dark outlined: 1 pt #8C8990 border, label #FFFFFF."
                     },
                     {
                       "type": "text",
@@ -4557,7 +4557,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Disabled: light fill #E9E9E9, label #626264 5.01:1. Dark fill #343037, label #A19EA3 4.89:1. Loading retains its label and disables the control; spinner treatment is not part of this component."
+                      "content": "Disabled: light fill #E9E9E9, label #626264 5.01:1. Dark fill #414143, label #A2A1A6 3.97:1 (inactive). Loading retains its label and disables the control; spinner treatment is not part of this component."
                     },
                     {
                       "type": "text",
@@ -5156,7 +5156,7 @@
                       "id": "NPZ3Q",
                       "name": "Panel · dark",
                       "width": 340,
-                      "fill": "#19151C",
+                      "fill": "#2C2C2E",
                       "cornerRadius": 16,
                       "layout": "vertical",
                       "gap": 16,
@@ -5175,7 +5175,7 @@
                               "id": "EWbpT",
                               "name": "Dark field · default · label",
                               "width": 292,
-                              "fill": "#A19EA3",
+                              "fill": "#A2A1A6",
                               "fontFamily": "Inter",
                               "fontSize": 13,
                               "fontWeight": "600",
@@ -5189,7 +5189,7 @@
                               "name": "Dark field · default · box",
                               "width": "fill_container",
                               "height": 54,
-                              "stroke": "#716E73",
+                              "stroke": "#8C8990",
                               "strokeWidth": 1,
                               "cornerRadius": 8,
                               "padding": [
@@ -5204,7 +5204,7 @@
                                   "id": "xPbmX",
                                   "name": "Dark field · default · value",
                                   "width": 260,
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "normal",
@@ -5229,7 +5229,7 @@
                               "id": "Matl5",
                               "name": "Dark field · focused · label",
                               "width": 292,
-                              "fill": "#A19EA3",
+                              "fill": "#A2A1A6",
                               "fontFamily": "Inter",
                               "fontSize": 13,
                               "fontWeight": "600",
@@ -5258,7 +5258,7 @@
                                   "id": "DR0En",
                                   "name": "Dark field · focused · value",
                                   "width": 260,
-                                  "fill": "#F5F2F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "normal",
@@ -5283,7 +5283,7 @@
                               "id": "d1oGyn",
                               "name": "Dark field · error · label",
                               "width": 292,
-                              "fill": "#A19EA3",
+                              "fill": "#A2A1A6",
                               "fontFamily": "Inter",
                               "fontSize": 13,
                               "fontWeight": "600",
@@ -5312,7 +5312,7 @@
                                   "id": "hTiak",
                                   "name": "Dark field · error · value",
                                   "width": 260,
-                                  "fill": "#F5F2F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "normal",
@@ -5350,7 +5350,7 @@
                               "id": "eI0E7",
                               "name": "Dark field · select · label",
                               "width": 292,
-                              "fill": "#A19EA3",
+                              "fill": "#A2A1A6",
                               "fontFamily": "Inter",
                               "fontSize": 13,
                               "fontWeight": "600",
@@ -5364,7 +5364,7 @@
                               "name": "Dark field · select · box",
                               "width": "fill_container",
                               "height": 54,
-                              "stroke": "#716E73",
+                              "stroke": "#8C8990",
                               "strokeWidth": 1,
                               "cornerRadius": 8,
                               "padding": [
@@ -5379,7 +5379,7 @@
                                   "id": "OLq9i",
                                   "name": "Dark field · select · value",
                                   "width": 220,
-                                  "fill": "#F5F2F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "normal",
@@ -5393,7 +5393,7 @@
                                   "name": "Dark field · select · trailing icon slot 20",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "#716E73",
+                                  "stroke": "#8C8990",
                                   "strokeWidth": 1,
                                   "strokeDash": [
                                     3,
@@ -5451,7 +5451,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Field: no fill, 1 pt border #7E7E80 on white (4.05:1) / #716E73 on dark card (3.59:1); corner radius 8; horizontal padding 16; Body 17/22 regular value, 54 pt nominal height (never below 44 pt iOS / 48 dp Android)."
+                      "content": "Field: no fill, 1 pt border #7E7E80 on white (4.05:1) / #8C8990 on dark card (4.05:1); corner radius 8; horizontal padding 16; Body 17/22 regular value, 54 pt nominal height (never below 44 pt iOS / 48 dp Android)."
                     },
                     {
                       "type": "text",
@@ -5898,7 +5898,7 @@
                       "id": "OFZvk",
                       "name": "Chip panel · dark",
                       "width": 560,
-                      "fill": "#19151C",
+                      "fill": "#2C2C2E",
                       "cornerRadius": 16,
                       "layout": "vertical",
                       "gap": 16,
@@ -5917,7 +5917,7 @@
                               "id": "S4qhB",
                               "name": "Dark chip · All",
                               "height": 32,
-                              "stroke": "#716E73",
+                              "stroke": "#8C8990",
                               "strokeWidth": 1,
                               "cornerRadius": 999,
                               "gap": 8,
@@ -5932,7 +5932,7 @@
                                   "type": "text",
                                   "id": "bvDdy",
                                   "name": "Dark chip · All · label",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 15,
                                   "fontWeight": "600",
@@ -5946,7 +5946,7 @@
                               "id": "O3KTZ",
                               "name": "Dark chip · This week",
                               "height": 32,
-                              "stroke": "#716E73",
+                              "stroke": "#8C8990",
                               "strokeWidth": 1,
                               "cornerRadius": 999,
                               "gap": 8,
@@ -5961,7 +5961,7 @@
                                   "type": "text",
                                   "id": "hSA10",
                                   "name": "Dark chip · This week · label",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 15,
                                   "fontWeight": "600",
@@ -5975,7 +5975,7 @@
                               "id": "JNiW9",
                               "name": "Dark chip · Missed",
                               "height": 32,
-                              "stroke": "#716E73",
+                              "stroke": "#8C8990",
                               "strokeWidth": 1,
                               "cornerRadius": 999,
                               "gap": 8,
@@ -5990,7 +5990,7 @@
                                   "type": "text",
                                   "id": "caO7n",
                                   "name": "Dark chip · Missed · label",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 15,
                                   "fontWeight": "600",
@@ -6016,7 +6016,7 @@
                               "height": 32,
                               "stroke": "#E58FED",
                               "strokeWidth": 1,
-                              "fill": "#2E1A34",
+                              "fill": "#351039",
                               "cornerRadius": 999,
                               "gap": 8,
                               "padding": [
@@ -6044,7 +6044,7 @@
                               "id": "py0Wp",
                               "name": "Dark chip · All unselected",
                               "height": 32,
-                              "stroke": "#716E73",
+                              "stroke": "#8C8990",
                               "strokeWidth": 1,
                               "cornerRadius": 999,
                               "gap": 8,
@@ -6059,7 +6059,7 @@
                                   "type": "text",
                                   "id": "Ar3Ls",
                                   "name": "Dark chip · All unselected · label",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 15,
                                   "fontWeight": "600",
@@ -6116,7 +6116,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Unselected: 1 pt border #7E7E80 light / #716E73 dark, secondary ink, no fill."
+                      "content": "Unselected: 1 pt border #7E7E80 light / #8C8990 dark, secondary ink, no fill."
                     },
                     {
                       "type": "text",
@@ -6127,7 +6127,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Selected light: fill #F7E0FC, 1 pt #951DA5 border and #951DA5 ink 5.68:1. Selected dark: fill #2E1A34, 1 pt #E58FED border and #E58FED ink 7.22:1."
+                      "content": "Selected light: fill #F7E0FC, 1 pt #951DA5 border and #951DA5 ink 5.68:1. Selected dark: fill #351039, 1 pt #E58FED border and #E58FED ink 7.38:1."
                     },
                     {
                       "type": "text",
@@ -6501,7 +6501,7 @@
                       "id": "oiQRA",
                       "name": "Class row specimens · dark card",
                       "width": 560,
-                      "fill": "#19151C",
+                      "fill": "#2C2C2E",
                       "cornerRadius": 16,
                       "layout": "vertical",
                       "padding": 24,
@@ -6521,7 +6521,7 @@
                               "name": "Class row · dark 1 default · 4 pt identity rule",
                               "width": 4,
                               "height": 72,
-                              "fill": "#716E73"
+                              "fill": "#8C8990"
                             },
                             {
                               "type": "frame",
@@ -6536,7 +6536,7 @@
                                   "id": "S3Hd7c",
                                   "name": "Class row · dark 1 default · title",
                                   "width": "fill_container",
-                                  "fill": "#F5F2F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -6549,7 +6549,7 @@
                                   "id": "WsLay",
                                   "name": "Class row · dark 1 default · meta",
                                   "width": "fill_container",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 13,
                                   "fontWeight": "normal",
@@ -6578,7 +6578,7 @@
                           "name": "Class row · dark hairline 1",
                           "width": "fill_container",
                           "height": 1,
-                          "fill": "#343037"
+                          "fill": "#414143"
                         },
                         {
                           "type": "frame",
@@ -6595,7 +6595,7 @@
                               "name": "Class row · dark 2 wrapped title · 4 pt identity rule",
                               "width": 4,
                               "height": 88,
-                              "fill": "#716E73"
+                              "fill": "#8C8990"
                             },
                             {
                               "type": "frame",
@@ -6610,7 +6610,7 @@
                                   "id": "qRb2C",
                                   "name": "Class row · dark 2 wrapped title · title",
                                   "width": "fill_container",
-                                  "fill": "#F5F2F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -6623,7 +6623,7 @@
                                   "id": "ooLds",
                                   "name": "Class row · dark 2 wrapped title · meta",
                                   "width": "fill_container",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 13,
                                   "fontWeight": "normal",
@@ -6652,7 +6652,7 @@
                           "name": "Class row · dark hairline 2",
                           "width": "fill_container",
                           "height": 1,
-                          "fill": "#343037"
+                          "fill": "#414143"
                         },
                         {
                           "type": "frame",
@@ -6669,7 +6669,7 @@
                               "name": "Class row · dark 3 · 4 pt identity rule",
                               "width": 4,
                               "height": 72,
-                              "fill": "#716E73"
+                              "fill": "#8C8990"
                             },
                             {
                               "type": "frame",
@@ -6684,7 +6684,7 @@
                                   "id": "hYU3N",
                                   "name": "Class row · dark 3 · title",
                                   "width": "fill_container",
-                                  "fill": "#F5F2F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -6697,7 +6697,7 @@
                                   "id": "O034xm",
                                   "name": "Class row · dark 3 · meta",
                                   "width": "fill_container",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 13,
                                   "fontWeight": "normal",
@@ -6755,7 +6755,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Structure: title Body 17/22 semibold primary #000000 / #F5F2F7; meta Footnote 13/18 regular secondary #626264 / #A19EA3, one line never truncated; meta content is code · lecturer."
+                      "content": "Structure: title Body 17/22 semibold primary #000000 / #FFFFFF; meta Footnote 13/18 regular secondary #626264 / #A2A1A6, one line never truncated; meta content is code · lecturer."
                     },
                     {
                       "type": "text",
@@ -6766,7 +6766,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Identity rule: 4 pt left rule; neutral fallback #7E7E80 light / #716E73 dark when no course colour is assigned."
+                      "content": "Identity rule: 4 pt left rule; neutral fallback #7E7E80 light / #8C8990 dark when no course colour is assigned."
                     },
                     {
                       "type": "text",
@@ -6788,7 +6788,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Separator: 1 pt decorative hairline #E9E9E9 light / #343037 dark between rows inside a group only."
+                      "content": "Separator: 1 pt decorative hairline #E9E9E9 light / #414143 dark between rows inside a group only."
                     },
                     {
                       "type": "text",
@@ -6856,7 +6856,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "The left rule is the course-identity slot; for the pilot it uses the neutral state-bearing border colour #7E7E80 light / #716E73 dark."
+                      "content": "The left rule is the course-identity slot; for the pilot it uses the neutral state-bearing border colour #7E7E80 light / #8C8990 dark."
                     },
                     {
                       "type": "text",
@@ -7333,7 +7333,7 @@
                       "id": "nBOpN",
                       "name": "Schedule row specimens · dark card",
                       "width": 560,
-                      "fill": "#19151C",
+                      "fill": "#2C2C2E",
                       "cornerRadius": 16,
                       "layout": "vertical",
                       "padding": 24,
@@ -7353,7 +7353,7 @@
                               "name": "Schedule row · dark 1 default · 4 pt identity rule",
                               "width": 4,
                               "height": 72,
-                              "fill": "#716E73"
+                              "fill": "#8C8990"
                             },
                             {
                               "type": "frame",
@@ -7368,7 +7368,7 @@
                                   "id": "gg5cB",
                                   "name": "Schedule row · dark 1 default · title",
                                   "width": "fill_container",
-                                  "fill": "#F5F2F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -7381,7 +7381,7 @@
                                   "id": "iSMOF",
                                   "name": "Schedule row · dark 1 default · meta",
                                   "width": "fill_container",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 13,
                                   "fontWeight": "normal",
@@ -7399,7 +7399,7 @@
                           "name": "Schedule row · dark hairline 1",
                           "width": "fill_container",
                           "height": 1,
-                          "fill": "#343037"
+                          "fill": "#414143"
                         },
                         {
                           "type": "frame",
@@ -7407,7 +7407,7 @@
                           "name": "Schedule row · dark 2 now",
                           "width": "fill_container",
                           "height": 72,
-                          "fill": "#2E1A34",
+                          "fill": "#351039",
                           "gap": 16,
                           "alignItems": "center",
                           "children": [
@@ -7432,7 +7432,7 @@
                                   "id": "eNUVK",
                                   "name": "Schedule row · dark 2 now · title",
                                   "width": "fill_container",
-                                  "fill": "#F5F2F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -7445,7 +7445,7 @@
                                   "id": "MlaI5",
                                   "name": "Schedule row · dark 2 now · meta",
                                   "width": "fill_container",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 13,
                                   "fontWeight": "normal",
@@ -7474,7 +7474,7 @@
                           "name": "Schedule row · dark hairline 2",
                           "width": "fill_container",
                           "height": 1,
-                          "fill": "#343037"
+                          "fill": "#414143"
                         },
                         {
                           "type": "frame",
@@ -7491,7 +7491,7 @@
                               "name": "Schedule row · dark 3 changed · 4 pt identity rule",
                               "width": 4,
                               "height": 72,
-                              "fill": "#716E73"
+                              "fill": "#8C8990"
                             },
                             {
                               "type": "frame",
@@ -7506,7 +7506,7 @@
                                   "id": "t3EXJj",
                                   "name": "Schedule row · dark 3 changed · title",
                                   "width": "fill_container",
-                                  "fill": "#F5F2F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -7519,7 +7519,7 @@
                                   "id": "kn8MJ",
                                   "name": "Schedule row · dark 3 changed · meta",
                                   "width": "fill_container",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 13,
                                   "fontWeight": "normal",
@@ -7548,7 +7548,7 @@
                           "name": "Schedule row · dark hairline 3",
                           "width": "fill_container",
                           "height": 1,
-                          "fill": "#343037"
+                          "fill": "#414143"
                         },
                         {
                           "type": "frame",
@@ -7565,7 +7565,7 @@
                               "name": "Schedule row · dark 4 cancelled · 4 pt identity rule",
                               "width": 4,
                               "height": 72,
-                              "fill": "#716E73"
+                              "fill": "#8C8990"
                             },
                             {
                               "type": "frame",
@@ -7580,7 +7580,7 @@
                                   "id": "x9WRpJ",
                                   "name": "Schedule row · dark 4 cancelled · title",
                                   "width": "fill_container",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -7593,7 +7593,7 @@
                                   "id": "T5kswz",
                                   "name": "Schedule row · dark 4 cancelled · meta",
                                   "width": "fill_container",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 13,
                                   "fontWeight": "normal",
@@ -7622,7 +7622,7 @@
                           "name": "Schedule row · dark hairline 4",
                           "width": "fill_container",
                           "height": 1,
-                          "fill": "#343037"
+                          "fill": "#414143"
                         },
                         {
                           "type": "frame",
@@ -7639,7 +7639,7 @@
                               "name": "Schedule row · dark 5 wrapped title · 4 pt identity rule",
                               "width": 4,
                               "height": 88,
-                              "fill": "#716E73"
+                              "fill": "#8C8990"
                             },
                             {
                               "type": "frame",
@@ -7654,7 +7654,7 @@
                                   "id": "glmrq",
                                   "name": "Schedule row · dark 5 wrapped title · title",
                                   "width": "fill_container",
-                                  "fill": "#F5F2F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -7667,7 +7667,7 @@
                                   "id": "s3KXgy",
                                   "name": "Schedule row · dark 5 wrapped title · meta",
                                   "width": "fill_container",
-                                  "fill": "#A19EA3",
+                                  "fill": "#A2A1A6",
                                   "fontFamily": "Inter",
                                   "fontSize": 13,
                                   "fontWeight": "normal",
@@ -7725,7 +7725,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Structure: title Body 17/22 semibold primary #000000 / #F5F2F7; cancelled title secondary #626264 / #A19EA3; meta Footnote 13/18 regular secondary #626264 / #A19EA3, one line never truncated; meta content is time · venue."
+                      "content": "Structure: title Body 17/22 semibold primary #000000 / #FFFFFF; cancelled title secondary #626264 / #A2A1A6; meta Footnote 13/18 regular secondary #626264 / #A2A1A6, one line never truncated; meta content is time · venue."
                     },
                     {
                       "type": "text",
@@ -7736,7 +7736,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Identity rule: 4 pt left rule; neutral fallback #7E7E80 light / #716E73 dark when no course colour is assigned."
+                      "content": "Identity rule: 4 pt left rule; neutral fallback #7E7E80 light / #8C8990 dark when no course colour is assigned."
                     },
                     {
                       "type": "text",
@@ -7758,7 +7758,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Separator: 1 pt decorative hairline #E9E9E9 light / #343037 dark between rows inside a group only."
+                      "content": "Separator: 1 pt decorative hairline #E9E9E9 light / #414143 dark between rows inside a group only."
                     },
                     {
                       "type": "text",
@@ -7769,7 +7769,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "States: Now uses Accent tint #F7E0FC light / #2E1A34 dark with accent rule and word #951DA5 / #E58FED; moved uses warning label #8A5A00 / #F5C87A naming the move; cancelled uses danger word #B42318 / #FF9A90 with title in secondary ink. The default row carries no state word."
+                      "content": "States: Now uses Accent tint #F7E0FC light / #351039 dark with accent rule and word #951DA5 / #E58FED; moved uses warning label #8A5A00 / #F5C87A naming the move; cancelled uses danger word #B42318 / #FF9A90 with title in secondary ink. The default row carries no state word."
                     },
                     {
                       "type": "text",
@@ -7837,7 +7837,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "The left rule is the course-identity slot; for the pilot it uses the neutral state-bearing border colour #7E7E80 light / #716E73 dark."
+                      "content": "The left rule is the course-identity slot; for the pilot it uses the neutral state-bearing border colour #7E7E80 light / #8C8990 dark."
                     },
                     {
                       "type": "text",
@@ -8414,7 +8414,7 @@
                       "id": "io78n",
                       "name": "Notice banner specimens · dark card",
                       "width": 560,
-                      "fill": "#19151C",
+                      "fill": "#2C2C2E",
                       "cornerRadius": 16,
                       "layout": "vertical",
                       "gap": 24,
@@ -8460,7 +8460,7 @@
                                       "name": "Notice banner · dark 1 offline · glyph slot 20 (wifi-slash)",
                                       "width": 20,
                                       "height": 20,
-                                      "stroke": "#716E73",
+                                      "stroke": "#8C8990",
                                       "strokeWidth": 1,
                                       "strokeDash": [
                                         3,
@@ -8489,7 +8489,7 @@
                                               "id": "YN5ei",
                                               "name": "Notice banner · dark 1 offline · title",
                                               "width": "fill_container",
-                                              "fill": "#F5F2F7",
+                                              "fill": "#FFFFFF",
                                               "fontFamily": "Inter",
                                               "fontSize": 17,
                                               "fontWeight": "600",
@@ -8502,7 +8502,7 @@
                                               "id": "K7l1u",
                                               "name": "Notice banner · dark 1 offline · body",
                                               "width": "fill_container",
-                                              "fill": "#A19EA3",
+                                              "fill": "#A2A1A6",
                                               "fontFamily": "Inter",
                                               "fontSize": 13,
                                               "fontWeight": "normal",
@@ -8537,7 +8537,7 @@
                               "name": "Notice banner · dark 1 offline · 1 pt bottom hairline",
                               "width": "fill_container",
                               "height": 1,
-                              "fill": "#343037"
+                              "fill": "#414143"
                             }
                           ]
                         },
@@ -8581,7 +8581,7 @@
                                       "name": "Notice banner · dark 2 save failed · glyph slot 20 (circle-exclamation)",
                                       "width": 20,
                                       "height": 20,
-                                      "stroke": "#716E73",
+                                      "stroke": "#8C8990",
                                       "strokeWidth": 1,
                                       "strokeDash": [
                                         3,
@@ -8610,7 +8610,7 @@
                                               "id": "xkm5p",
                                               "name": "Notice banner · dark 2 save failed · title",
                                               "width": "fill_container",
-                                              "fill": "#F5F2F7",
+                                              "fill": "#FFFFFF",
                                               "fontFamily": "Inter",
                                               "fontSize": 17,
                                               "fontWeight": "600",
@@ -8623,7 +8623,7 @@
                                               "id": "yW7XA",
                                               "name": "Notice banner · dark 2 save failed · body",
                                               "width": "fill_container",
-                                              "fill": "#A19EA3",
+                                              "fill": "#A2A1A6",
                                               "fontFamily": "Inter",
                                               "fontSize": 13,
                                               "fontWeight": "normal",
@@ -8658,7 +8658,7 @@
                               "name": "Notice banner · dark 2 save failed · 1 pt bottom hairline",
                               "width": "fill_container",
                               "height": 1,
-                              "fill": "#343037"
+                              "fill": "#414143"
                             }
                           ]
                         },
@@ -8702,7 +8702,7 @@
                                       "name": "Notice banner · dark 3 one-time notice · glyph slot 20 (circle-info)",
                                       "width": 20,
                                       "height": 20,
-                                      "stroke": "#716E73",
+                                      "stroke": "#8C8990",
                                       "strokeWidth": 1,
                                       "strokeDash": [
                                         3,
@@ -8731,7 +8731,7 @@
                                               "id": "GmweB",
                                               "name": "Notice banner · dark 3 one-time notice · title",
                                               "width": "fill_container",
-                                              "fill": "#F5F2F7",
+                                              "fill": "#FFFFFF",
                                               "fontFamily": "Inter",
                                               "fontSize": 17,
                                               "fontWeight": "600",
@@ -8744,7 +8744,7 @@
                                               "id": "XjG8N",
                                               "name": "Notice banner · dark 3 one-time notice · body",
                                               "width": "fill_container",
-                                              "fill": "#A19EA3",
+                                              "fill": "#A2A1A6",
                                               "fontFamily": "Inter",
                                               "fontSize": 13,
                                               "fontWeight": "normal",
@@ -8775,7 +8775,7 @@
                                       "name": "Notice banner · dark 3 one-time notice · dismiss slot 20 (xmark)",
                                       "width": 20,
                                       "height": 20,
-                                      "stroke": "#716E73",
+                                      "stroke": "#8C8990",
                                       "strokeWidth": 1,
                                       "strokeDash": [
                                         3,
@@ -8793,7 +8793,7 @@
                               "name": "Notice banner · dark 3 one-time notice · 1 pt bottom hairline",
                               "width": "fill_container",
                               "height": 1,
-                              "fill": "#343037"
+                              "fill": "#414143"
                             }
                           ]
                         },
@@ -8837,7 +8837,7 @@
                                       "name": "Notice banner · dark 4 compact offline · glyph slot 20 (wifi-slash)",
                                       "width": 20,
                                       "height": 20,
-                                      "stroke": "#716E73",
+                                      "stroke": "#8C8990",
                                       "strokeWidth": 1,
                                       "strokeDash": [
                                         3,
@@ -8858,7 +8858,7 @@
                                           "id": "orwpF",
                                           "name": "Notice banner · dark 4 compact offline · title",
                                           "width": "fill_container",
-                                          "fill": "#F5F2F7",
+                                          "fill": "#FFFFFF",
                                           "fontFamily": "Inter",
                                           "fontSize": 17,
                                           "fontWeight": "600",
@@ -8878,7 +8878,7 @@
                               "name": "Notice banner · dark 4 compact offline · 1 pt bottom hairline",
                               "width": "fill_container",
                               "height": 1,
-                              "fill": "#343037"
+                              "fill": "#414143"
                             }
                           ]
                         }
@@ -8917,7 +8917,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Surface: no fill, tint, radius or shadow; the page surface shows through; 4 pt semantic left rule and 1 pt bottom hairline #E9E9E9 / #343037."
+                      "content": "Surface: no fill, tint, radius or shadow; the page surface shows through; 4 pt semantic left rule and 1 pt bottom hairline #E9E9E9 / #414143."
                     },
                     {
                       "type": "text",
@@ -8951,7 +8951,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Type: title Body 17/22 semibold primary #000000 / #F5F2F7; body Footnote 13/18 regular secondary #626264 / #A19EA3, wraps freely and never truncates; action optional, max one, on its own line, Subhead 15/20 semibold accent ink #951DA5 / #E58FED; destructive confirmations use the filled danger button, never a notice text action.",
+                      "content": "Type: title Body 17/22 semibold primary #000000 / #FFFFFF; body Footnote 13/18 regular secondary #626264 / #A2A1A6, wraps freely and never truncates; action optional, max one, on its own line, Subhead 15/20 semibold accent ink #951DA5 / #E58FED; destructive confirmations use the filled danger button, never a notice text action.",
                       "textGrowth": "fixed-width"
                     },
                     {
