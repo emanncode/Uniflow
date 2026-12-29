@@ -16543,7 +16543,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-19 · awaiting owner approval · references: Apple Calendar month list, Apple Calendar day view, Coinbase wallet, Klarna sign-in, Headspace create account (opened 2026-12-19) · top bar and root title for the mobile pilot · in review, not promoted",
+              "content": "Decided 2026-12-19 · awaiting owner approval · references: Apple Calendar month list, Apple Calendar day view, Coinbase wallet, Klarna sign-in, Headspace create account (opened 2026-12-19) · top bar and root title for the mobile pilot · palette reworked 2026-12-29 to the approved light/dark roles · in review, not promoted",
               "textGrowth": "fixed-width"
             },
             {
@@ -16566,7 +16566,7 @@
                       "id": "J3x8G",
                       "name": "Screen header · light root large title",
                       "width": 402,
-                      "fill": "#F2F4F7",
+                      "fill": "#F2F1F6",
                       "cornerRadius": 12,
                       "layout": "vertical",
                       "children": [
@@ -16611,7 +16611,7 @@
                                   "name": "Screen header · light root large title · trailing control · glyph slot 20 (circle-user)",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "#7D8798",
+                                  "stroke": "#7E7E80",
                                   "strokeWidth": 1,
                                   "strokeDash": [
                                     3,
@@ -16640,7 +16640,7 @@
                               "id": "PAgzN",
                               "name": "Screen header · light root large title · root title",
                               "width": "fill_container",
-                              "fill": "#111827",
+                              "fill": "#000000",
                               "fontFamily": "Inter",
                               "fontSize": 34,
                               "fontWeight": "normal",
@@ -16653,7 +16653,7 @@
                               "id": "ZDz4F",
                               "name": "Screen header · light root large title · subtitle",
                               "width": "fill_container",
-                              "fill": "#5B6472",
+                              "fill": "#626264",
                               "fontFamily": "Inter",
                               "fontSize": 15,
                               "fontWeight": "normal",
@@ -16677,7 +16677,7 @@
                       "id": "QXcQN",
                       "name": "Screen header · light pushed back bar",
                       "width": 402,
-                      "fill": "#F2F4F7",
+                      "fill": "#F2F1F6",
                       "cornerRadius": 12,
                       "layout": "vertical",
                       "children": [
@@ -16708,7 +16708,7 @@
                                   "name": "Screen header · light pushed back bar · back control · glyph slot 20 (chevron-left)",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "#7D8798",
+                                  "stroke": "#7E7E80",
                                   "strokeWidth": 1,
                                   "strokeDash": [
                                     3,
@@ -16731,7 +16731,7 @@
                                   "type": "text",
                                   "id": "E3ppE",
                                   "name": "Screen header · light pushed back bar · bar title",
-                                  "fill": "#111827",
+                                  "fill": "#000000",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -16755,7 +16755,7 @@
                                   "name": "Screen header · light pushed back bar · trailing control · glyph slot 20 (ellipsis)",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "#7D8798",
+                                  "stroke": "#7E7E80",
                                   "strokeWidth": 1,
                                   "strokeDash": [
                                     3,
@@ -16773,7 +16773,7 @@
                           "name": "Screen header · light pushed back bar · 1 pt bottom hairline",
                           "width": "fill_container",
                           "height": 1,
-                          "fill": "#E6EAF0"
+                          "fill": "#E9E9E9"
                         },
                         {
                           "type": "frame",
@@ -16789,7 +16789,7 @@
                       "id": "z1Mx2",
                       "name": "Screen header · light modal close bar",
                       "width": 402,
-                      "fill": "#F2F4F7",
+                      "fill": "#F2F1F6",
                       "cornerRadius": 12,
                       "layout": "vertical",
                       "children": [
@@ -16820,7 +16820,7 @@
                                   "name": "Screen header · light modal close bar · close control · glyph slot 20 (xmark)",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "#7D8798",
+                                  "stroke": "#7E7E80",
                                   "strokeWidth": 1,
                                   "strokeDash": [
                                     3,
@@ -16843,7 +16843,7 @@
                                   "type": "text",
                                   "id": "CTsYO",
                                   "name": "Screen header · light modal close bar · bar title",
-                                  "fill": "#111827",
+                                  "fill": "#000000",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -16865,7 +16865,7 @@
                                   "type": "text",
                                   "id": "Nbaff",
                                   "name": "Screen header · light modal close bar · action label",
-                                  "fill": "#315DEB",
+                                  "fill": "#951DA5",
                                   "fontFamily": "Inter",
                                   "fontSize": 15,
                                   "fontWeight": "600",
@@ -16882,7 +16882,7 @@
                           "name": "Screen header · light modal close bar · 1 pt bottom hairline",
                           "width": "fill_container",
                           "height": 1,
-                          "fill": "#E6EAF0"
+                          "fill": "#E9E9E9"
                         },
                         {
                           "type": "frame",
@@ -16898,7 +16898,7 @@
                       "id": "fOv69",
                       "name": "Screen header · light collapsed root bar",
                       "width": 402,
-                      "fill": "#F2F4F7",
+                      "fill": "#F2F1F6",
                       "cornerRadius": 12,
                       "layout": "vertical",
                       "children": [
@@ -16934,7 +16934,7 @@
                                   "type": "text",
                                   "id": "l1lyRg",
                                   "name": "Screen header · light collapsed root bar · bar title",
-                                  "fill": "#111827",
+                                  "fill": "#000000",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -16958,7 +16958,7 @@
                                   "name": "Screen header · light collapsed root bar · trailing control · glyph slot 20 (circle-user)",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "#7D8798",
+                                  "stroke": "#7E7E80",
                                   "strokeWidth": 1,
                                   "strokeDash": [
                                     3,
@@ -16976,7 +16976,7 @@
                           "name": "Screen header · light collapsed root bar · 1 pt bottom hairline",
                           "width": "fill_container",
                           "height": 1,
-                          "fill": "#E6EAF0"
+                          "fill": "#E9E9E9"
                         },
                         {
                           "type": "frame",
@@ -16994,7 +16994,7 @@
                   "id": "U5XMy",
                   "name": "Screen header specimens · dark canvas",
                   "width": 560,
-                  "fill": "#000000",
+                  "fill": "#1C1C1E",
                   "cornerRadius": 16,
                   "layout": "vertical",
                   "gap": 24,
@@ -17005,7 +17005,7 @@
                       "id": "g41FEN",
                       "name": "Screen header · dark root large title",
                       "width": 402,
-                      "fill": "#000000",
+                      "fill": "#1C1C1E",
                       "cornerRadius": 12,
                       "layout": "vertical",
                       "children": [
@@ -17050,7 +17050,7 @@
                                   "name": "Screen header · dark root large title · trailing control · glyph slot 20 (circle-user)",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "#6B7A90",
+                                  "stroke": "#8C8990",
                                   "strokeWidth": 1,
                                   "strokeDash": [
                                     3,
@@ -17079,7 +17079,7 @@
                               "id": "Uaeey",
                               "name": "Screen header · dark root large title · root title",
                               "width": "fill_container",
-                              "fill": "#F2F4F7",
+                              "fill": "#FFFFFF",
                               "fontFamily": "Inter",
                               "fontSize": 34,
                               "fontWeight": "normal",
@@ -17092,7 +17092,7 @@
                               "id": "yvAW2",
                               "name": "Screen header · dark root large title · subtitle",
                               "width": "fill_container",
-                              "fill": "#A6ADBB",
+                              "fill": "#A2A1A6",
                               "fontFamily": "Inter",
                               "fontSize": 15,
                               "fontWeight": "normal",
@@ -17116,7 +17116,7 @@
                       "id": "Ltrqw",
                       "name": "Screen header · dark pushed back bar",
                       "width": 402,
-                      "fill": "#000000",
+                      "fill": "#1C1C1E",
                       "cornerRadius": 12,
                       "layout": "vertical",
                       "children": [
@@ -17147,7 +17147,7 @@
                                   "name": "Screen header · dark pushed back bar · back control · glyph slot 20 (chevron-left)",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "#6B7A90",
+                                  "stroke": "#8C8990",
                                   "strokeWidth": 1,
                                   "strokeDash": [
                                     3,
@@ -17170,7 +17170,7 @@
                                   "type": "text",
                                   "id": "G1lFx",
                                   "name": "Screen header · dark pushed back bar · bar title",
-                                  "fill": "#F2F4F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -17194,7 +17194,7 @@
                                   "name": "Screen header · dark pushed back bar · trailing control · glyph slot 20 (ellipsis)",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "#6B7A90",
+                                  "stroke": "#8C8990",
                                   "strokeWidth": 1,
                                   "strokeDash": [
                                     3,
@@ -17212,7 +17212,7 @@
                           "name": "Screen header · dark pushed back bar · 1 pt bottom hairline",
                           "width": "fill_container",
                           "height": 1,
-                          "fill": "#33363B"
+                          "fill": "#414143"
                         },
                         {
                           "type": "frame",
@@ -17228,7 +17228,7 @@
                       "id": "d0Le42",
                       "name": "Screen header · dark modal close bar",
                       "width": 402,
-                      "fill": "#000000",
+                      "fill": "#1C1C1E",
                       "cornerRadius": 12,
                       "layout": "vertical",
                       "children": [
@@ -17259,7 +17259,7 @@
                                   "name": "Screen header · dark modal close bar · close control · glyph slot 20 (xmark)",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "#6B7A90",
+                                  "stroke": "#8C8990",
                                   "strokeWidth": 1,
                                   "strokeDash": [
                                     3,
@@ -17282,7 +17282,7 @@
                                   "type": "text",
                                   "id": "kq0Tt",
                                   "name": "Screen header · dark modal close bar · bar title",
-                                  "fill": "#F2F4F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -17304,7 +17304,7 @@
                                   "type": "text",
                                   "id": "WFmxP",
                                   "name": "Screen header · dark modal close bar · action label",
-                                  "fill": "#9CB2FF",
+                                  "fill": "#E58FED",
                                   "fontFamily": "Inter",
                                   "fontSize": 15,
                                   "fontWeight": "600",
@@ -17321,7 +17321,7 @@
                           "name": "Screen header · dark modal close bar · 1 pt bottom hairline",
                           "width": "fill_container",
                           "height": 1,
-                          "fill": "#33363B"
+                          "fill": "#414143"
                         },
                         {
                           "type": "frame",
@@ -17337,7 +17337,7 @@
                       "id": "zXmBQ",
                       "name": "Screen header · dark collapsed root bar",
                       "width": 402,
-                      "fill": "#000000",
+                      "fill": "#1C1C1E",
                       "cornerRadius": 12,
                       "layout": "vertical",
                       "children": [
@@ -17373,7 +17373,7 @@
                                   "type": "text",
                                   "id": "b4kWG1",
                                   "name": "Screen header · dark collapsed root bar · bar title",
-                                  "fill": "#F2F4F7",
+                                  "fill": "#FFFFFF",
                                   "fontFamily": "Inter",
                                   "fontSize": 17,
                                   "fontWeight": "600",
@@ -17397,7 +17397,7 @@
                                   "name": "Screen header · dark collapsed root bar · trailing control · glyph slot 20 (circle-user)",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "#6B7A90",
+                                  "stroke": "#8C8990",
                                   "strokeWidth": 1,
                                   "strokeDash": [
                                     3,
@@ -17415,7 +17415,7 @@
                           "name": "Screen header · dark collapsed root bar · 1 pt bottom hairline",
                           "width": "fill_container",
                           "height": 1,
-                          "fill": "#33363B"
+                          "fill": "#414143"
                         },
                         {
                           "type": "frame",
@@ -17468,7 +17468,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Root: Large Title 34/41 regular #111827 at 16 pt inset, optional Subhead 15/20 #5B6472 subtitle, trailing circle-user slot. Pushed and collapsed: bar title Headline 17/22 semibold centered, chevron-left or ellipsis slot, 1 pt #E6EAF0 hairline. Modal: close xmark slot and one Subhead 15/20 semibold accent #315DEB text action. Surface is the approved light canvas #F2F4F7; no fill, blur or shadow.",
+                      "content": "Root: Large Title 34/41 regular #000000 at 16 pt inset, optional Subhead 15/20 #626264 subtitle, trailing circle-user slot. Pushed and collapsed: bar title Headline 17/22 semibold centered, chevron-left or ellipsis slot, 1 pt #E9E9E9 hairline. Modal: close xmark slot and one Subhead 15/20 semibold accent #951DA5 text action. Surface is the approved light canvas #F2F1F6; no fill, blur or shadow.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17491,7 +17491,7 @@
                       "fontSize": 15,
                       "fontWeight": "600",
                       "lineHeight": 1.33,
-                      "content": "Dark — same anatomy on #000000",
+                      "content": "Dark — same anatomy on #1C1C1E",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -17504,7 +17504,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Canvas dark #000000, primary ink #F2F4F7, secondary #A6ADBB, accent #9CB2FF, hairline #33363B, glyph slots #6B7A90. No dark mode is approved for the pilot; this specimen checks contrast only.",
+                      "content": "Canvas dark #1C1C1E, primary ink #FFFFFF, secondary #A2A1A6, accent #E58FED, hairline #414143, glyph slots #8C8990. Approved dark roles (2026-12-29); this specimen checks contrast only.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17737,7 +17737,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: optional one line under the root title, 4 pt gap, secondary ink #5B6472 / #A6ADBB; wraps freely. Carries context such as the day and date.",
+                      "content": "Decided 2026-12-19: optional one line under the root title, 4 pt gap, secondary ink #626264 / #A2A1A6; wraps freely. Carries context such as the day and date.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17877,7 +17877,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: compact pushed, modal and collapsed bars carry one full-width 1 pt #E6EAF0 / #33363B hairline; the root large-title header has none (Foundation, Family 1 — Separator, decorative).",
+                      "content": "Decided 2026-12-19: compact pushed, modal and collapsed bars carry one full-width 1 pt #E9E9E9 / #414143 hairline; the root large-title header has none (Foundation, Family 1 — Separator, decorative).",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -18326,7 +18326,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— Dark mode is a contrast specimen only; product dark mode is not approved for the pilot.",
+                  "content": "— Approved dark roles apply (2026-12-29); this board checks the light and dark specimens at canvas scale only — dark-mode runtime and device behavior are not verified.",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -18375,7 +18375,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— Light specimens sit on the approved canvas #F2F4F7 inside a 402 pt wide strip; dark specimens sit on the dark canvas #000000. Both strips are product surfaces, not board panels.",
+                  "content": "— Light specimens sit on the approved canvas #F2F1F6 inside a 402 pt wide strip; dark specimens sit on the approved dark canvas #1C1C1E. Both strips are product surfaces, not board panels.",
                   "textGrowth": "fixed-width"
                 },
                 {
