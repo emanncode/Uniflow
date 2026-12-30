@@ -16514,7 +16514,7 @@
           "id": "OZB9e",
           "x": 9400,
           "y": 200,
-          "name": "Screen header — in review 2026-12-19",
+          "name": "Screen header — approved 2026-12-30",
           "width": 1240,
           "layout": "vertical",
           "gap": 48,
@@ -16530,7 +16530,7 @@
               "fontSize": 28,
               "fontWeight": "700",
               "lineHeight": 1.2,
-              "content": "Screen header — in review 2026-12-19",
+              "content": "Screen header — approved 2026-12-30",
               "textGrowth": "fixed-width"
             },
             {
@@ -16543,7 +16543,7 @@
               "fontSize": 15,
               "fontWeight": "normal",
               "lineHeight": 1.33,
-              "content": "Decided 2026-12-19 · awaiting owner approval · references: Apple Calendar month list, Apple Calendar day view, Coinbase wallet, Klarna sign-in, Headspace create account (opened 2026-12-19) · top bar and root title for the mobile pilot · palette reworked 2026-12-29 to the approved light/dark roles · in review, not promoted",
+              "content": "Decided 2026-12-19 · approved by owner 2026-12-30 with amendment: header actions and buttons elevated, titles flat · references: Apple Calendar month list, Apple Calendar day view, Coinbase wallet, Klarna sign-in, Headspace create account (opened 2026-12-19); Apple Calendar event detail (contextual, opened 2026-12-19); owner-supplied Apple Calendar dark captures (opened 2026-12-28) · top bar and root title for the mobile pilot · palette reworked 2026-12-29 to the approved light/dark roles · actions/buttons elevated and titles flat 2026-12-30 · promoted to design/uniflow-components.pen 2026-12-30",
               "textGrowth": "fixed-width"
             },
             {
@@ -16578,7 +16578,7 @@
                           "height": 44,
                           "padding": [
                             0,
-                            4
+                            12
                           ],
                           "alignItems": "center",
                           "children": [
@@ -16606,18 +16606,43 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "rectangle",
-                                  "id": "cf2ib",
-                                  "name": "Screen header · light root large title · trailing control · glyph slot 20 (circle-user)",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "#7E7E80",
+                                  "type": "frame",
+                                  "id": "fuVPn",
+                                  "name": "Screen header · light root large title · trailing control · elevated surface",
+                                  "width": 36,
+                                  "height": 36,
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0000001F",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 2
+                                    },
+                                    "blur": 8
+                                  },
+                                  "stroke": "#E9E9E9",
                                   "strokeWidth": 1,
-                                  "strokeDash": [
-                                    3,
-                                    3
-                                  ],
-                                  "cornerRadius": 2
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "cf2ib",
+                                      "name": "Screen header · light root large title · trailing control · glyph slot 20 (circle-user)",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "#7E7E80",
+                                      "strokeWidth": 1,
+                                      "strokeDash": [
+                                        3,
+                                        3
+                                      ],
+                                      "cornerRadius": 2
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -16689,7 +16714,7 @@
                           "height": 44,
                           "padding": [
                             0,
-                            4
+                            12
                           ],
                           "alignItems": "center",
                           "children": [
@@ -16703,18 +16728,43 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "rectangle",
-                                  "id": "dp4r9",
-                                  "name": "Screen header · light pushed back bar · back control · glyph slot 20 (chevron-left)",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "#7E7E80",
+                                  "type": "frame",
+                                  "id": "ZOGNO",
+                                  "name": "Screen header · light pushed back bar · back control · elevated surface",
+                                  "width": 36,
+                                  "height": 36,
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0000001F",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 2
+                                    },
+                                    "blur": 8
+                                  },
+                                  "stroke": "#E9E9E9",
                                   "strokeWidth": 1,
-                                  "strokeDash": [
-                                    3,
-                                    3
-                                  ],
-                                  "cornerRadius": 2
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "dp4r9",
+                                      "name": "Screen header · light pushed back bar · back control · glyph slot 20 (chevron-left)",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "#7E7E80",
+                                      "strokeWidth": 1,
+                                      "strokeDash": [
+                                        3,
+                                        3
+                                      ],
+                                      "cornerRadius": 2
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -16750,18 +16800,43 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "rectangle",
-                                  "id": "TudJl",
-                                  "name": "Screen header · light pushed back bar · trailing control · glyph slot 20 (ellipsis)",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "#7E7E80",
+                                  "type": "frame",
+                                  "id": "qHW1k",
+                                  "name": "Screen header · light pushed back bar · trailing control · elevated surface",
+                                  "width": 36,
+                                  "height": 36,
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0000001F",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 2
+                                    },
+                                    "blur": 8
+                                  },
+                                  "stroke": "#E9E9E9",
                                   "strokeWidth": 1,
-                                  "strokeDash": [
-                                    3,
-                                    3
-                                  ],
-                                  "cornerRadius": 2
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "TudJl",
+                                      "name": "Screen header · light pushed back bar · trailing control · glyph slot 20 (ellipsis)",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "#7E7E80",
+                                      "strokeWidth": 1,
+                                      "strokeDash": [
+                                        3,
+                                        3
+                                      ],
+                                      "cornerRadius": 2
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -16801,7 +16876,7 @@
                           "height": 44,
                           "padding": [
                             0,
-                            4
+                            12
                           ],
                           "alignItems": "center",
                           "children": [
@@ -16815,18 +16890,43 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "rectangle",
-                                  "id": "O1NpN",
-                                  "name": "Screen header · light modal close bar · close control · glyph slot 20 (xmark)",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "#7E7E80",
+                                  "type": "frame",
+                                  "id": "p1dgdK",
+                                  "name": "Screen header · light modal close bar · close control · elevated surface",
+                                  "width": 36,
+                                  "height": 36,
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0000001F",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 2
+                                    },
+                                    "blur": 8
+                                  },
+                                  "stroke": "#E9E9E9",
                                   "strokeWidth": 1,
-                                  "strokeDash": [
-                                    3,
-                                    3
-                                  ],
-                                  "cornerRadius": 2
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "O1NpN",
+                                      "name": "Screen header · light modal close bar · close control · glyph slot 20 (xmark)",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "#7E7E80",
+                                      "strokeWidth": 1,
+                                      "strokeDash": [
+                                        3,
+                                        3
+                                      ],
+                                      "cornerRadius": 2
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -16862,15 +16962,44 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "text",
-                                  "id": "Nbaff",
-                                  "name": "Screen header · light modal close bar · action label",
-                                  "fill": "#951DA5",
-                                  "fontFamily": "Inter",
-                                  "fontSize": 15,
-                                  "fontWeight": "600",
-                                  "lineHeight": 1.333,
-                                  "content": "Edit"
+                                  "type": "frame",
+                                  "id": "de47P",
+                                  "name": "Screen header · light modal close bar · trailing text action · elevated surface",
+                                  "width": 44,
+                                  "height": 36,
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0000001F",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 2
+                                    },
+                                    "blur": 8
+                                  },
+                                  "stroke": "#E9E9E9",
+                                  "strokeWidth": 1,
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 999,
+                                  "padding": [
+                                    0,
+                                    8
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Nbaff",
+                                      "name": "Screen header · light modal close bar · action label",
+                                      "fill": "#951DA5",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 15,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.333,
+                                      "content": "Edit"
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -16910,7 +17039,7 @@
                           "height": 44,
                           "padding": [
                             0,
-                            4
+                            12
                           ],
                           "alignItems": "center",
                           "children": [
@@ -16953,18 +17082,43 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "rectangle",
-                                  "id": "wSc3b",
-                                  "name": "Screen header · light collapsed root bar · trailing control · glyph slot 20 (circle-user)",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "#7E7E80",
+                                  "type": "frame",
+                                  "id": "c2ooO",
+                                  "name": "Screen header · light collapsed root bar · trailing control · elevated surface",
+                                  "width": 36,
+                                  "height": 36,
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0000001F",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 2
+                                    },
+                                    "blur": 8
+                                  },
+                                  "stroke": "#E9E9E9",
                                   "strokeWidth": 1,
-                                  "strokeDash": [
-                                    3,
-                                    3
-                                  ],
-                                  "cornerRadius": 2
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "wSc3b",
+                                      "name": "Screen header · light collapsed root bar · trailing control · glyph slot 20 (circle-user)",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "#7E7E80",
+                                      "strokeWidth": 1,
+                                      "strokeDash": [
+                                        3,
+                                        3
+                                      ],
+                                      "cornerRadius": 2
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -17017,7 +17171,7 @@
                           "height": 44,
                           "padding": [
                             0,
-                            4
+                            12
                           ],
                           "alignItems": "center",
                           "children": [
@@ -17045,18 +17199,33 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "rectangle",
-                                  "id": "y2F0Pr",
-                                  "name": "Screen header · dark root large title · trailing control · glyph slot 20 (circle-user)",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "#8C8990",
+                                  "type": "frame",
+                                  "id": "W7t5xE",
+                                  "name": "Screen header · dark root large title · trailing control · elevated surface",
+                                  "width": 36,
+                                  "height": 36,
+                                  "stroke": "#414143",
                                   "strokeWidth": 1,
-                                  "strokeDash": [
-                                    3,
-                                    3
-                                  ],
-                                  "cornerRadius": 2
+                                  "fill": "#2C2C2E",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "y2F0Pr",
+                                      "name": "Screen header · dark root large title · trailing control · glyph slot 20 (circle-user)",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "#8C8990",
+                                      "strokeWidth": 1,
+                                      "strokeDash": [
+                                        3,
+                                        3
+                                      ],
+                                      "cornerRadius": 2
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -17128,7 +17297,7 @@
                           "height": 44,
                           "padding": [
                             0,
-                            4
+                            12
                           ],
                           "alignItems": "center",
                           "children": [
@@ -17142,18 +17311,33 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "rectangle",
-                                  "id": "C2klJi",
-                                  "name": "Screen header · dark pushed back bar · back control · glyph slot 20 (chevron-left)",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "#8C8990",
+                                  "type": "frame",
+                                  "id": "p6eBSJ",
+                                  "name": "Screen header · dark pushed back bar · back control · elevated surface",
+                                  "width": 36,
+                                  "height": 36,
+                                  "stroke": "#414143",
                                   "strokeWidth": 1,
-                                  "strokeDash": [
-                                    3,
-                                    3
-                                  ],
-                                  "cornerRadius": 2
+                                  "fill": "#2C2C2E",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "C2klJi",
+                                      "name": "Screen header · dark pushed back bar · back control · glyph slot 20 (chevron-left)",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "#8C8990",
+                                      "strokeWidth": 1,
+                                      "strokeDash": [
+                                        3,
+                                        3
+                                      ],
+                                      "cornerRadius": 2
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -17189,18 +17373,33 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "rectangle",
-                                  "id": "AmyxX",
-                                  "name": "Screen header · dark pushed back bar · trailing control · glyph slot 20 (ellipsis)",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "#8C8990",
+                                  "type": "frame",
+                                  "id": "v4n6tG",
+                                  "name": "Screen header · dark pushed back bar · trailing control · elevated surface",
+                                  "width": 36,
+                                  "height": 36,
+                                  "stroke": "#414143",
                                   "strokeWidth": 1,
-                                  "strokeDash": [
-                                    3,
-                                    3
-                                  ],
-                                  "cornerRadius": 2
+                                  "fill": "#2C2C2E",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "AmyxX",
+                                      "name": "Screen header · dark pushed back bar · trailing control · glyph slot 20 (ellipsis)",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "#8C8990",
+                                      "strokeWidth": 1,
+                                      "strokeDash": [
+                                        3,
+                                        3
+                                      ],
+                                      "cornerRadius": 2
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -17240,7 +17439,7 @@
                           "height": 44,
                           "padding": [
                             0,
-                            4
+                            12
                           ],
                           "alignItems": "center",
                           "children": [
@@ -17254,18 +17453,33 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "rectangle",
-                                  "id": "Vpl2b",
-                                  "name": "Screen header · dark modal close bar · close control · glyph slot 20 (xmark)",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "#8C8990",
+                                  "type": "frame",
+                                  "id": "cI4su",
+                                  "name": "Screen header · dark modal close bar · close control · elevated surface",
+                                  "width": 36,
+                                  "height": 36,
+                                  "stroke": "#414143",
                                   "strokeWidth": 1,
-                                  "strokeDash": [
-                                    3,
-                                    3
-                                  ],
-                                  "cornerRadius": 2
+                                  "fill": "#2C2C2E",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "Vpl2b",
+                                      "name": "Screen header · dark modal close bar · close control · glyph slot 20 (xmark)",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "#8C8990",
+                                      "strokeWidth": 1,
+                                      "strokeDash": [
+                                        3,
+                                        3
+                                      ],
+                                      "cornerRadius": 2
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -17301,15 +17515,34 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "text",
-                                  "id": "WFmxP",
-                                  "name": "Screen header · dark modal close bar · action label",
-                                  "fill": "#E58FED",
-                                  "fontFamily": "Inter",
-                                  "fontSize": 15,
-                                  "fontWeight": "600",
-                                  "lineHeight": 1.333,
-                                  "content": "Edit"
+                                  "type": "frame",
+                                  "id": "RPSKs",
+                                  "name": "Screen header · dark modal close bar · trailing text action · elevated surface",
+                                  "width": 44,
+                                  "height": 36,
+                                  "stroke": "#414143",
+                                  "strokeWidth": 1,
+                                  "fill": "#2C2C2E",
+                                  "cornerRadius": 999,
+                                  "padding": [
+                                    0,
+                                    8
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "WFmxP",
+                                      "name": "Screen header · dark modal close bar · action label",
+                                      "fill": "#E58FED",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 15,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.333,
+                                      "content": "Edit"
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -17349,7 +17582,7 @@
                           "height": 44,
                           "padding": [
                             0,
-                            4
+                            12
                           ],
                           "alignItems": "center",
                           "children": [
@@ -17392,18 +17625,33 @@
                               "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "rectangle",
-                                  "id": "lBpXg",
-                                  "name": "Screen header · dark collapsed root bar · trailing control · glyph slot 20 (circle-user)",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "#8C8990",
+                                  "type": "frame",
+                                  "id": "KhzYz",
+                                  "name": "Screen header · dark collapsed root bar · trailing control · elevated surface",
+                                  "width": 36,
+                                  "height": 36,
+                                  "stroke": "#414143",
                                   "strokeWidth": 1,
-                                  "strokeDash": [
-                                    3,
-                                    3
-                                  ],
-                                  "cornerRadius": 2
+                                  "fill": "#2C2C2E",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "id": "lBpXg",
+                                      "name": "Screen header · dark collapsed root bar · trailing control · glyph slot 20 (circle-user)",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "#8C8990",
+                                      "strokeWidth": 1,
+                                      "strokeDash": [
+                                        3,
+                                        3
+                                      ],
+                                      "cornerRadius": 2
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -17468,7 +17716,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Root: Large Title 34/41 regular #000000 at 16 pt inset, optional Subhead 15/20 #626264 subtitle, trailing circle-user slot. Pushed and collapsed: bar title Headline 17/22 semibold centered, chevron-left or ellipsis slot, 1 pt #E9E9E9 hairline. Modal: close xmark slot and one Subhead 15/20 semibold accent #951DA5 text action. Surface is the approved light canvas #F2F1F6; no fill, blur or shadow.",
+                      "content": "Root: Large Title 34/41 regular #000000 at 16 pt inset, optional Subhead 15/20 #626264 subtitle, trailing circle-user slot. Pushed and collapsed: bar title Headline 17/22 semibold centered, chevron-left or ellipsis slot, 1 pt #E9E9E9 hairline. Modal: close xmark slot and one Subhead 15/20 semibold accent #951DA5 Edit pill. Bar surface and all titles stay flat on approved canvas #F2F1F6: no fill, tint, blur, shadow or border. Elevated actions/buttons: 36 pt high surface (36 pt circle or 44 × 36 text pill) inside the 44 × 44 hit region; #FFFFFF fill, 1 pt #E9E9E9 rim, soft #0000001F shadow 0 2 8; icon slots #7E7E80 4.05:1, accent label 7.01:1 on #FFFFFF.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17491,7 +17739,7 @@
                       "fontSize": 15,
                       "fontWeight": "600",
                       "lineHeight": 1.33,
-                      "content": "Dark — same anatomy on #1C1C1E",
+                      "content": "Dark — same anatomy on #1C1C1E; controls elevated with #2C2C2E fill and #414143 rim",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -17504,7 +17752,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Canvas dark #1C1C1E, primary ink #FFFFFF, secondary #A2A1A6, accent #E58FED, hairline #414143, glyph slots #8C8990. Approved dark roles (2026-12-29); this specimen checks contrast only.",
+                      "content": "Canvas dark #1C1C1E, primary ink #FFFFFF, secondary #A2A1A6, accent #E58FED, hairline #414143, glyph slots #8C8990. Bar and titles stay flat. Elevated actions/buttons: #2C2C2E card fill and 1 pt #414143 rim, no shadow; icon slots 4.05:1, accent label 6.29:1 on #2C2C2E. Approved dark roles (2026-12-29), elevated action/button amendment (2026-12-30); light/dark contrast checked only — runtime and device behavior unverified.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17597,7 +17845,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: 44 pt bar on the platform minimum touch target; controls occupy 44 × 44 pt with 20 pt glyphs (Foundation, Family 4 — Spacing; Family 5 — Icons).",
+                      "content": "Decided 2026-12-19, amended 2026-12-30: 44 pt bar on the platform minimum touch target; controls keep 44 × 44 pt hit regions with 20 pt glyphs. The visible elevated surface is 36 pt high inside the hit region, with a 12 pt bar inset so the 36 pt circle starts at the 16 pt screen inset (Foundation, Family 4 — Spacing; Family 5 — Icons).",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17632,7 +17880,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: bare 20 pt chevron-left (pushed) or xmark (modal) in primary ink inside the 44 pt hit region; no container, fill or shadow. Coinbase and Headspace draw a bare back chevron; Klarna draws a bare X. Apple's pill carrying the parent name is rejected.",
+                      "content": "Decided 2026-12-19, amended 2026-12-30: leading back (chevron-left) or close (xmark) sits in a 36 pt elevated circle inside the 44 pt hit region with a 20 pt glyph; light #FFFFFF fill, 1 pt #E9E9E9 rim, soft #0000001F shadow; dark #2C2C2E fill, 1 pt #414143 rim. Coinbase and Headspace establish the leading placement; Apple Calendar's parent-name pill is rejected. The icon glyph slot is drawn dashed #7E7E80 / #8C8990; the intended glyph uses primary ink #000000 / #FFFFFF.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17667,7 +17915,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: one line, centered between the two 44 pt slots, ellipsised when too long; names the current screen. Coinbase centers 'USD' and Klarna centers the modal title; Apple Calendar shows no bar title when the large title is visible.",
+                      "content": "Decided 2026-12-19: one line, centered between the two 44 pt slots, ellipsised when too long; names the current screen. Title text stays flat with no container, fill or shadow. Coinbase centers 'USD' and Klarna centers the modal title; Apple Calendar shows no bar title when the large title is visible.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17702,7 +17950,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: 16 pt screen inset, wraps to at most two lines, never ellipsised. Apple Calendar's 'December' and Coinbase's 'My balance' anchor the screen with a large title (Foundation, Family 3 — Type).",
+                      "content": "Decided 2026-12-19: 16 pt screen inset, wraps to at most two lines, never ellipsised. Title text stays flat with no container or shadow. Apple Calendar's 'December' and Coinbase's 'My balance' anchor the screen with a large title (Foundation, Family 3 — Type).",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17737,7 +17985,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: optional one line under the root title, 4 pt gap, secondary ink #626264 / #A2A1A6; wraps freely. Carries context such as the day and date.",
+                      "content": "Decided 2026-12-19: optional one line under the root title, 4 pt gap, secondary ink #626264 / #A2A1A6; wraps freely. Stays flat with the title. Carries context such as the day and date.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17772,7 +18020,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: at most one trailing action in the 44 pt slot: a 20 pt icon or one Subhead 15/20 semibold accent text action. Navigation surfaces may only push, pop, dismiss or open another surface — never save, submit, delete or import. Coinbase and Apple use icon actions; Headspace uses a text action.",
+                      "content": "Decided 2026-12-19, amended 2026-12-30: at most one elevated trailing action in the 44 pt slot: a 36 pt circle with a 20 pt icon or a 44 × 36 pill with one Subhead 15/20 semibold accent text action (#951DA5 7.01:1 light on #FFFFFF; #E58FED 6.29:1 dark on #2C2C2E). Light fill #FFFFFF, 1 pt #E9E9E9 rim, soft #0000001F shadow; dark #2C2C2E fill, 1 pt #414143 rim. Navigation surfaces may only push, pop, dismiss or open another surface — never save, submit, delete or import. Coinbase and Apple use icon actions; Headspace uses a text action.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17807,7 +18055,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: 8 pt between bar and root title, 4 pt between title and subtitle, 24 pt between the header and the first page section; 16 pt screen edge inset (Foundation, Family 4 — Spacing).",
+                      "content": "Decided 2026-12-19: 8 pt between bar and root title, 4 pt between title and subtitle, 24 pt between the header and the first page section; 16 pt screen edge inset (Foundation, Family 4 — Spacing). Bar and titles remain flat; only actions and buttons are elevated.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17842,7 +18090,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: the screen canvas shows through; no fill, tint, blur, shadow or side border. Elevation is sheet-only (Foundation, Family 2). Rejected: Apple's translucent floating pill and Klarna's shadowed circles.",
+                      "content": "Decided 2026-12-19, amended 2026-12-30: the header bar and title area are flat on the approved canvas #F2F1F6 / #1C1C1E with no fill, tint, blur, shadow or side border. Only header actions and buttons are elevated: opaque card fill #FFFFFF / #2C2C2E, 1 pt #E9E9E9 / #414143 rim, light-only soft shadow. Rejected: translucent glass or material.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17912,7 +18160,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Decided 2026-12-19: when the root large title scrolls off, a 44 pt pinned bar with canvas fill, centered Headline title, the trailing action and the bottom hairline takes over. Mirrors Apple Calendar's large-title collapse without a material.",
+                      "content": "Decided 2026-12-19: when the root large title scrolls off, a 44 pt pinned bar with canvas fill, centered Headline title, the trailing elevated action and the bottom hairline takes over. Bar and title stay flat; the action stays elevated. Mirrors Apple Calendar's large-title collapse without a material.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17947,7 +18195,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Foundation, Family 5: Font Awesome Free Classic Solid, 20 pt inline. Intended glyphs chevron-left, xmark, ellipsis and circle-user are drawn as dashed 20 pt size boxes because the approved glyphs are not in the canvas libraries.",
+                      "content": "Foundation, Family 5: Font Awesome Free Classic Solid, 20 pt inline. Intended glyphs chevron-left, xmark, ellipsis and circle-user are drawn as dashed 20 pt size boxes (#7E7E80 light / #8C8990 dark) because the approved glyphs are not in the canvas icon libraries.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -18057,7 +18305,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Flat on the canvas colour: no fill, tint, blur, shadow or border; compact bars carry one 1 pt bottom hairline only.",
+                      "content": "— Bar and titles are flat on the canvas colour: no fill, tint, blur, shadow or border on the bar or title; compact bars carry one 1 pt bottom hairline only. Actions and buttons are the single exception: elevated 36 pt-high circles/pills inside their 44 pt hit regions, opaque card fill, 1 pt rim, light-only soft shadow.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -18119,7 +18367,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Floating translucent glass pills for back and actions (Apple Calendar): introduces a material and elevation outside the settled foundations; the header stays flat.",
+                      "content": "— Translucent glass or liquid material behind header controls (Apple Calendar; owner dark captures): elevation uses opaque card fill, a 1 pt rim and a soft light shadow only — no blur, glass, tint or material; the bar and titles stay flat.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -18171,7 +18419,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Shadowed circular control buttons with containers (Klarna): elevation and container chrome are not in the settled anatomy.",
+                      "content": "— Bare, containerless header actions (Coinbase, Headspace): superseded by the owner's 2026-12-30 amendment; actions and buttons in the Screen header are elevated while titles stay flat.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -18197,7 +18445,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "— Multiple trailing icon actions (Apple Calendar's three-icon pill): one trailing action max; other destinations live in the screen body or tab bar.",
+                      "content": "— Multiple trailing icon actions grouped in one pill (Apple Calendar's three-icon pill): one trailing action max; the elevated surface carries a single action, other destinations live in the screen body or tab bar.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -18248,7 +18496,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— Pressed, focused and disabled states for header controls are not referenced or drawn; deferred to the button state-coverage pass.",
+                  "content": "— Pressed, focused and disabled states for header controls (including the elevated surface) are not referenced or drawn; deferred to the button state-coverage pass.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -18326,7 +18574,20 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— Approved dark roles apply (2026-12-29); this board checks the light and dark specimens at canvas scale only — dark-mode runtime and device behavior are not verified.",
+                  "content": "— Approved dark roles apply (2026-12-29); dark elevated controls use #2C2C2E fill and a #414143 rim with no shadow, mirroring the owner dark captures. This board checks light and dark specimens at canvas scale only — dark-mode runtime and device behavior are not verified.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Cw4Cz",
+                  "name": "Screen header panel · open · item 8",
+                  "width": 1144,
+                  "fill": "#5B6472",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.45,
+                  "content": "— Header-control elevation uses a canvas proxy: 1 pt rim plus light outer shadow #0000001F (12% black), offset 0 2, blur 8; no elevation colour or shadow token is approved in Foundations. Settle the token and verify the shadow on device before implementation.",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -18388,7 +18649,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— Dashed 20 pt boxes are size slots for Font Awesome Free Classic Solid glyphs not present in the canvas icon libraries; intended glyph names are written in the notes.",
+                  "content": "— Dashed 20 pt boxes are size slots for Font Awesome Free Classic Solid glyphs not present in the canvas icon libraries; the slots use #7E7E80 light / #8C8990 dark on the elevated card fill and intended glyph names are written in the notes.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -18401,7 +18662,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— The 44 × 44 pt control boxes are the drawn hit regions; padded native targets of 44 pt iOS / 48 dp Android are recorded behaviour, not extra chrome.",
+                  "content": "— The 44 × 44 pt control slots are the drawn hit regions; the 36 pt elevated surface sits inside, with the glyph centered in it. Padded native targets of 44 pt iOS / 48 dp Android are recorded behaviour, not extra chrome.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -18414,7 +18675,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "— This board records the 2026-12-19 decision in review; nothing is promoted to design/uniflow-components.pen until the owner approves it. Checked as a rendered screenshot at board scale only.",
+                  "content": "— This board records the 2026-12-19 decision, amended and approved by the owner 2026-12-30; promoted to design/uniflow-components.pen 2026-12-30. The elevated surfaces and light shadow are canvas proxies checked as rendered screenshots at board scale only.",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -18450,7 +18711,7 @@
                   "fontSize": 13,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "References are shipped-screen captures, not drawings; all five files were opened and viewed on 2026-12-19 before this board was drawn. The two Apple Calendar files carry the retained provenance gap (Pixlpin set, file date 2026-12-09, no per-file URL recorded); Pixlpin screen URLs and sizes are in design/references/manifest-2026-12-19.md.",
+                  "content": "References are shipped-screen captures, not drawings; all five files were opened and viewed on 2026-12-19 before this board was drawn. The two Apple Calendar files carry the retained provenance gap (Pixlpin set, file date 2026-12-09, no per-file URL recorded); Pixlpin screen URLs and sizes are in design/references/manifest-2026-12-19.md. The owner's 2026-12-30 elevation amendment was checked against the contextual Apple Calendar event-detail capture (opened 2026-12-19) and the owner-supplied Apple Calendar dark captures in design/references/owner-2026-12-28/ (opened 2026-12-28; manifest-2026-12-28.md).",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -18518,7 +18779,7 @@
                           "fontSize": 11,
                           "fontWeight": "600",
                           "lineHeight": 1.45,
-                          "content": "Take: large title under a plain top row and a single leading control. Reject: translucent floating pills and three trailing actions.",
+                          "content": "Take: large title under a plain top row, a single leading control, elevated pill surface (opaque equivalent used here) and a trailing action slot. Reject: translucent glass, three trailing actions, and no hairline rule for compact bars.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -18581,7 +18842,7 @@
                           "fontSize": 11,
                           "fontWeight": "600",
                           "lineHeight": 1.45,
-                          "content": "Take: compact bar without a large title on a dense screen. Reject: parent name carried in the back control.",
+                          "content": "Take: compact bar without a large title on a dense screen and elevated pill controls. Reject: parent name carried in the back control.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -18644,7 +18905,7 @@
                           "fontSize": 11,
                           "fontWeight": "600",
                           "lineHeight": 1.45,
-                          "content": "Take: bare back arrow, centered bar title, large title, 1 pt hairline. Reject: two titles stacked.",
+                          "content": "Take: bare back arrow placement, centered bar title, large title, 1 pt hairline. Reject: two titles stacked; bare action controls are superseded for UniFlow by the 2026-12-30 elevation amendment.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -18716,7 +18977,7 @@
                           "fontSize": 11,
                           "fontWeight": "600",
                           "lineHeight": 1.45,
-                          "content": "Take: modal close control and centered bar title with one trailing action. Reject: shadowed circular floating buttons.",
+                          "content": "Take: modal close control, centered bar title, one trailing action and elevated circular control. Reject: the accent link under the title and browser chrome; the shadowed circle is now elevation evidence under the 2026-12-30 amendment.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -18779,7 +19040,7 @@
                           "fontSize": 11,
                           "fontWeight": "600",
                           "lineHeight": 1.45,
-                          "content": "Take: bare back chevron and one trailing text action. Reject: long trailing link competing with the screen title.",
+                          "content": "Take: leading back placement and one short trailing text action. Reject: the long trailing link competing with the screen title; bare controls are superseded by the 2026-12-30 elevation amendment.",
                           "textGrowth": "fixed-width"
                         }
                       ]

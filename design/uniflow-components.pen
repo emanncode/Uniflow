@@ -1934,7 +1934,7 @@
                           "fontSize": 13,
                           "fontWeight": "normal",
                           "lineHeight": 1.38,
-                          "content": "Grouped settings and forms sit on a card; timetable and schedule rows use a 4 pt left rule. Sheets and modals are the only elevated surfaces; cards stay flat with no shadow.",
+                          "content": "Grouped settings and forms sit on a card; timetable and schedule rows use a 4 pt left rule. Sheets, modals and Screen header actions/buttons are the only elevated surfaces; cards stay flat with no shadow.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -2337,7 +2337,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.38,
-                          "content": "Flat · default — cards, rows and inputs stay flat with no shadow.",
+                          "content": "Flat · default — cards, rows, inputs and all header title areas stay flat with no shadow.",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -2363,7 +2363,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.38,
-                          "content": "Sheet · sheets and modals are the only surfaces that may be elevated.",
+                          "content": "Sheet · sheets, modals and Screen header action/button controls are the only surfaces that may be elevated.",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -2376,7 +2376,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.38,
-                          "content": "Never use shadow on a card or for decoration.",
+                          "content": "Never use shadow on a card, body control or for decoration; only Screen header actions/buttons carry the scoped elevation.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -3899,6 +3899,1428 @@
             },
             {
               "type": "frame",
+              "id": "hNtqI",
+              "name": "Screen header",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Q1QcaY",
+                  "name": "Screen header · heading",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LtwML",
+                      "name": "Screen header · title",
+                      "fill": "#000000",
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "600",
+                      "lineHeight": 1.27,
+                      "content": "Screen header"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rskkX",
+                      "name": "Screen header · usage",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Top bar and root title for every screen. Actions and buttons are elevated controls; the bar and all titles stay flat.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "J35zwx",
+                  "name": "Screen header · specimens",
+                  "width": 1144,
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "v5Cylh",
+                      "name": "Screen header specimens · light",
+                      "width": 402,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "YPyfV",
+                          "name": "Screen header · light root large title",
+                          "width": 402,
+                          "fill": "#F2F1F6",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Z4gQE0",
+                              "name": "Screen header · light root large title · bar",
+                              "width": "fill_container",
+                              "height": 44,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "VyAiO",
+                                  "name": "Screen header · light root large title · leading space",
+                                  "width": 44,
+                                  "height": 44
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "dekh4",
+                                  "name": "Screen header · light root large title · center space",
+                                  "width": "fill_container",
+                                  "height": 44
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "zHpb4",
+                                  "name": "Screen header · light root large title · trailing control",
+                                  "width": 44,
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "GFYYq",
+                                      "name": "Screen header · light root large title · trailing control · elevated surface",
+                                      "width": 36,
+                                      "height": 36,
+                                      "effect": {
+                                        "type": "shadow",
+                                        "shadowType": "outer",
+                                        "color": "#0000001F",
+                                        "offset": {
+                                          "x": 0,
+                                          "y": 2
+                                        },
+                                        "blur": 8
+                                      },
+                                      "stroke": "#E9E9E9",
+                                      "strokeWidth": 1,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "ewRda",
+                                          "name": "Screen header · light root large title · trailing control · glyph slot 20 (circle-user)",
+                                          "width": 20,
+                                          "height": 20,
+                                          "stroke": "#7E7E80",
+                                          "strokeWidth": 1,
+                                          "strokeDash": [
+                                            3,
+                                            3
+                                          ],
+                                          "cornerRadius": 2
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "h8jdtb",
+                              "name": "Screen header · light root large title · title block",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": [
+                                0,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "v2pTve",
+                                  "name": "Screen header · light root large title · root title",
+                                  "width": "fill_container",
+                                  "fill": "#000000",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 34,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.206,
+                                  "content": "Today",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "YlXab",
+                                  "name": "Screen header · light root large title · subtitle",
+                                  "width": "fill_container",
+                                  "fill": "#626264",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.333,
+                                  "content": "Tuesday · 12 December",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "rKy5N",
+                              "name": "Screen header · light root large title · bottom space",
+                              "width": "fill_container",
+                              "height": 24
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RyQdM",
+                          "name": "Screen header · light pushed back bar",
+                          "width": 402,
+                          "fill": "#F2F1F6",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "y5PXKA",
+                              "name": "Screen header · light pushed back bar · bar",
+                              "width": "fill_container",
+                              "height": 44,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "h6voM",
+                                  "name": "Screen header · light pushed back bar · back control",
+                                  "width": 44,
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "bIBnR",
+                                      "name": "Screen header · light pushed back bar · back control · elevated surface",
+                                      "width": 36,
+                                      "height": 36,
+                                      "effect": {
+                                        "type": "shadow",
+                                        "shadowType": "outer",
+                                        "color": "#0000001F",
+                                        "offset": {
+                                          "x": 0,
+                                          "y": 2
+                                        },
+                                        "blur": 8
+                                      },
+                                      "stroke": "#E9E9E9",
+                                      "strokeWidth": 1,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "rnHEA",
+                                          "name": "Screen header · light pushed back bar · back control · glyph slot 20 (chevron-left)",
+                                          "width": 20,
+                                          "height": 20,
+                                          "stroke": "#7E7E80",
+                                          "strokeWidth": 1,
+                                          "strokeDash": [
+                                            3,
+                                            3
+                                          ],
+                                          "cornerRadius": 2
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "IlzgU",
+                                  "name": "Screen header · light pushed back bar · title slot",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Az89M",
+                                      "name": "Screen header · light pushed back bar · bar title",
+                                      "fill": "#000000",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.294,
+                                      "content": "Course detail"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "wZiNA",
+                                  "name": "Screen header · light pushed back bar · trailing control",
+                                  "width": 44,
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "M0ZZe",
+                                      "name": "Screen header · light pushed back bar · trailing control · elevated surface",
+                                      "width": 36,
+                                      "height": 36,
+                                      "effect": {
+                                        "type": "shadow",
+                                        "shadowType": "outer",
+                                        "color": "#0000001F",
+                                        "offset": {
+                                          "x": 0,
+                                          "y": 2
+                                        },
+                                        "blur": 8
+                                      },
+                                      "stroke": "#E9E9E9",
+                                      "strokeWidth": 1,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "ucQLI",
+                                          "name": "Screen header · light pushed back bar · trailing control · glyph slot 20 (ellipsis)",
+                                          "width": 20,
+                                          "height": 20,
+                                          "stroke": "#7E7E80",
+                                          "strokeWidth": 1,
+                                          "strokeDash": [
+                                            3,
+                                            3
+                                          ],
+                                          "cornerRadius": 2
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "A0EISe",
+                              "name": "Screen header · light pushed back bar · 1 pt bottom hairline",
+                              "width": "fill_container",
+                              "height": 1,
+                              "fill": "#E9E9E9"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "TazAY",
+                              "name": "Screen header · light pushed back bar · bottom space",
+                              "width": "fill_container",
+                              "height": 16
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "p6RGK",
+                          "name": "Screen header · light modal close bar",
+                          "width": 402,
+                          "fill": "#F2F1F6",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "zIdqD",
+                              "name": "Screen header · light modal close bar · bar",
+                              "width": "fill_container",
+                              "height": 44,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "yyath",
+                                  "name": "Screen header · light modal close bar · close control",
+                                  "width": 44,
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "IZbiA",
+                                      "name": "Screen header · light modal close bar · close control · elevated surface",
+                                      "width": 36,
+                                      "height": 36,
+                                      "effect": {
+                                        "type": "shadow",
+                                        "shadowType": "outer",
+                                        "color": "#0000001F",
+                                        "offset": {
+                                          "x": 0,
+                                          "y": 2
+                                        },
+                                        "blur": 8
+                                      },
+                                      "stroke": "#E9E9E9",
+                                      "strokeWidth": 1,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "Ds7IW",
+                                          "name": "Screen header · light modal close bar · close control · glyph slot 20 (xmark)",
+                                          "width": 20,
+                                          "height": 20,
+                                          "stroke": "#7E7E80",
+                                          "strokeWidth": 1,
+                                          "strokeDash": [
+                                            3,
+                                            3
+                                          ],
+                                          "cornerRadius": 2
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "j59Ufj",
+                                  "name": "Screen header · light modal close bar · title slot",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "ZcvsZ",
+                                      "name": "Screen header · light modal close bar · bar title",
+                                      "fill": "#000000",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.294,
+                                      "content": "Confirm selection"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "QRVuy",
+                                  "name": "Screen header · light modal close bar · trailing text action",
+                                  "width": 44,
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "E80P9",
+                                      "name": "Screen header · light modal close bar · trailing text action · elevated surface",
+                                      "width": 44,
+                                      "height": 36,
+                                      "effect": {
+                                        "type": "shadow",
+                                        "shadowType": "outer",
+                                        "color": "#0000001F",
+                                        "offset": {
+                                          "x": 0,
+                                          "y": 2
+                                        },
+                                        "blur": 8
+                                      },
+                                      "stroke": "#E9E9E9",
+                                      "strokeWidth": 1,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 999,
+                                      "padding": [
+                                        0,
+                                        8
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "qnON7",
+                                          "name": "Screen header · light modal close bar · trailing text action · action label",
+                                          "fill": "#951DA5",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 15,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.333,
+                                          "content": "Edit"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "JwROg",
+                              "name": "Screen header · light modal close bar · 1 pt bottom hairline",
+                              "width": "fill_container",
+                              "height": 1,
+                              "fill": "#E9E9E9"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Y4iZyx",
+                              "name": "Screen header · light modal close bar · bottom space",
+                              "width": "fill_container",
+                              "height": 16
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gQaEt",
+                          "name": "Screen header · light collapsed root bar",
+                          "width": 402,
+                          "fill": "#F2F1F6",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "udfmP",
+                              "name": "Screen header · light collapsed root bar · bar",
+                              "width": "fill_container",
+                              "height": 44,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "YVupk",
+                                  "name": "Screen header · light collapsed root bar · leading space",
+                                  "width": 44,
+                                  "height": 44
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "j423s",
+                                  "name": "Screen header · light collapsed root bar · title slot",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Ko9wo",
+                                      "name": "Screen header · light collapsed root bar · bar title",
+                                      "fill": "#000000",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.294,
+                                      "content": "Today"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "tmSg1",
+                                  "name": "Screen header · light collapsed root bar · trailing control",
+                                  "width": 44,
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "yLcyK",
+                                      "name": "Screen header · light collapsed root bar · trailing control · elevated surface",
+                                      "width": 36,
+                                      "height": 36,
+                                      "effect": {
+                                        "type": "shadow",
+                                        "shadowType": "outer",
+                                        "color": "#0000001F",
+                                        "offset": {
+                                          "x": 0,
+                                          "y": 2
+                                        },
+                                        "blur": 8
+                                      },
+                                      "stroke": "#E9E9E9",
+                                      "strokeWidth": 1,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "aNJRs",
+                                          "name": "Screen header · light collapsed root bar · trailing control · glyph slot 20 (circle-user)",
+                                          "width": 20,
+                                          "height": 20,
+                                          "stroke": "#7E7E80",
+                                          "strokeWidth": 1,
+                                          "strokeDash": [
+                                            3,
+                                            3
+                                          ],
+                                          "cornerRadius": 2
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "sTdRt",
+                              "name": "Screen header · light collapsed root bar · 1 pt bottom hairline",
+                              "width": "fill_container",
+                              "height": 1,
+                              "fill": "#E9E9E9"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "TP5mX",
+                              "name": "Screen header · light collapsed root bar · bottom space",
+                              "width": "fill_container",
+                              "height": 16
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Me3kZ",
+                      "name": "Screen header specimens · dark",
+                      "width": 450,
+                      "fill": "#1C1C1E",
+                      "cornerRadius": 16,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "h8mJmH",
+                          "name": "Screen header · dark root large title",
+                          "width": "fill_container",
+                          "fill": "#1C1C1E",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "KzRkn",
+                              "name": "Screen header · dark root large title · bar",
+                              "width": "fill_container",
+                              "height": 44,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "l9uYZ",
+                                  "name": "Screen header · dark root large title · leading space",
+                                  "width": 44,
+                                  "height": 44
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "tABKM",
+                                  "name": "Screen header · dark root large title · center space",
+                                  "width": "fill_container",
+                                  "height": 44
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "K27lmk",
+                                  "name": "Screen header · dark root large title · trailing control",
+                                  "width": 44,
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "C71oZz",
+                                      "name": "Screen header · dark root large title · trailing control · elevated surface",
+                                      "width": 36,
+                                      "height": 36,
+                                      "stroke": "#414143",
+                                      "strokeWidth": 1,
+                                      "fill": "#2C2C2E",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "n0mU5m",
+                                          "name": "Screen header · dark root large title · trailing control · glyph slot 20 (circle-user)",
+                                          "width": 20,
+                                          "height": 20,
+                                          "stroke": "#8C8990",
+                                          "strokeWidth": 1,
+                                          "strokeDash": [
+                                            3,
+                                            3
+                                          ],
+                                          "cornerRadius": 2
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "vD3gd",
+                              "name": "Screen header · dark root large title · title block",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": [
+                                0,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "bLrgN",
+                                  "name": "Screen header · dark root large title · root title",
+                                  "width": "fill_container",
+                                  "fill": "#FFFFFF",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 34,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.206,
+                                  "content": "Today",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "naJVY",
+                                  "name": "Screen header · dark root large title · subtitle",
+                                  "width": "fill_container",
+                                  "fill": "#A2A1A6",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.333,
+                                  "content": "Tuesday · 12 December",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "h9sNi",
+                              "name": "Screen header · dark root large title · bottom space",
+                              "width": "fill_container",
+                              "height": 24
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ghSWO",
+                          "name": "Screen header · dark pushed back bar",
+                          "width": "fill_container",
+                          "fill": "#1C1C1E",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "MLF8h",
+                              "name": "Screen header · dark pushed back bar · bar",
+                              "width": "fill_container",
+                              "height": 44,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "R8d3EV",
+                                  "name": "Screen header · dark pushed back bar · back control",
+                                  "width": 44,
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "zQSxm",
+                                      "name": "Screen header · dark pushed back bar · back control · elevated surface",
+                                      "width": 36,
+                                      "height": 36,
+                                      "stroke": "#414143",
+                                      "strokeWidth": 1,
+                                      "fill": "#2C2C2E",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "uacZs",
+                                          "name": "Screen header · dark pushed back bar · back control · glyph slot 20 (chevron-left)",
+                                          "width": 20,
+                                          "height": 20,
+                                          "stroke": "#8C8990",
+                                          "strokeWidth": 1,
+                                          "strokeDash": [
+                                            3,
+                                            3
+                                          ],
+                                          "cornerRadius": 2
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Fx5ew",
+                                  "name": "Screen header · dark pushed back bar · title slot",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "dDSOG",
+                                      "name": "Screen header · dark pushed back bar · bar title",
+                                      "fill": "#FFFFFF",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.294,
+                                      "content": "Course detail"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "gvPk8",
+                                  "name": "Screen header · dark pushed back bar · trailing control",
+                                  "width": 44,
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "HlEWe",
+                                      "name": "Screen header · dark pushed back bar · trailing control · elevated surface",
+                                      "width": 36,
+                                      "height": 36,
+                                      "stroke": "#414143",
+                                      "strokeWidth": 1,
+                                      "fill": "#2C2C2E",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "nchrl",
+                                          "name": "Screen header · dark pushed back bar · trailing control · glyph slot 20 (ellipsis)",
+                                          "width": 20,
+                                          "height": 20,
+                                          "stroke": "#8C8990",
+                                          "strokeWidth": 1,
+                                          "strokeDash": [
+                                            3,
+                                            3
+                                          ],
+                                          "cornerRadius": 2
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "PQ3K5",
+                              "name": "Screen header · dark pushed back bar · 1 pt bottom hairline",
+                              "width": "fill_container",
+                              "height": 1,
+                              "fill": "#414143"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "y9Fdo",
+                              "name": "Screen header · dark pushed back bar · bottom space",
+                              "width": "fill_container",
+                              "height": 16
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZrpMw",
+                          "name": "Screen header · dark modal close bar",
+                          "width": "fill_container",
+                          "fill": "#1C1C1E",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "oAaes",
+                              "name": "Screen header · dark modal close bar · bar",
+                              "width": "fill_container",
+                              "height": 44,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "zA3cD",
+                                  "name": "Screen header · dark modal close bar · close control",
+                                  "width": 44,
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "SqXL9",
+                                      "name": "Screen header · dark modal close bar · close control · elevated surface",
+                                      "width": 36,
+                                      "height": 36,
+                                      "stroke": "#414143",
+                                      "strokeWidth": 1,
+                                      "fill": "#2C2C2E",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "p4LHmj",
+                                          "name": "Screen header · dark modal close bar · close control · glyph slot 20 (xmark)",
+                                          "width": 20,
+                                          "height": 20,
+                                          "stroke": "#8C8990",
+                                          "strokeWidth": 1,
+                                          "strokeDash": [
+                                            3,
+                                            3
+                                          ],
+                                          "cornerRadius": 2
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "aH1j2",
+                                  "name": "Screen header · dark modal close bar · title slot",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "dHrl9",
+                                      "name": "Screen header · dark modal close bar · bar title",
+                                      "fill": "#FFFFFF",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.294,
+                                      "content": "Confirm selection"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "cUlLH",
+                                  "name": "Screen header · dark modal close bar · trailing text action",
+                                  "width": 44,
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "s82bZm",
+                                      "name": "Screen header · dark modal close bar · trailing text action · elevated surface",
+                                      "width": 44,
+                                      "height": 36,
+                                      "stroke": "#414143",
+                                      "strokeWidth": 1,
+                                      "fill": "#2C2C2E",
+                                      "cornerRadius": 999,
+                                      "padding": [
+                                        0,
+                                        8
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "u2Wk7",
+                                          "name": "Screen header · dark modal close bar · trailing text action · action label",
+                                          "fill": "#E58FED",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 15,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.333,
+                                          "content": "Edit"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "V9Hbp",
+                              "name": "Screen header · dark modal close bar · 1 pt bottom hairline",
+                              "width": "fill_container",
+                              "height": 1,
+                              "fill": "#414143"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Xu7nu",
+                              "name": "Screen header · dark modal close bar · bottom space",
+                              "width": "fill_container",
+                              "height": 16
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "i8AUqk",
+                          "name": "Screen header · dark collapsed root bar",
+                          "width": "fill_container",
+                          "fill": "#1C1C1E",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Pr0Bu",
+                              "name": "Screen header · dark collapsed root bar · bar",
+                              "width": "fill_container",
+                              "height": 44,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "r9aeiS",
+                                  "name": "Screen header · dark collapsed root bar · leading space",
+                                  "width": 44,
+                                  "height": 44
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "T3UZRu",
+                                  "name": "Screen header · dark collapsed root bar · title slot",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "n1CbkN",
+                                      "name": "Screen header · dark collapsed root bar · bar title",
+                                      "fill": "#FFFFFF",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.294,
+                                      "content": "Today"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "SsAkC",
+                                  "name": "Screen header · dark collapsed root bar · trailing control",
+                                  "width": 44,
+                                  "height": 44,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "WQPcy",
+                                      "name": "Screen header · dark collapsed root bar · trailing control · elevated surface",
+                                      "width": 36,
+                                      "height": 36,
+                                      "stroke": "#414143",
+                                      "strokeWidth": 1,
+                                      "fill": "#2C2C2E",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "vuFmr",
+                                          "name": "Screen header · dark collapsed root bar · trailing control · glyph slot 20 (circle-user)",
+                                          "width": 20,
+                                          "height": 20,
+                                          "stroke": "#8C8990",
+                                          "strokeWidth": 1,
+                                          "strokeDash": [
+                                            3,
+                                            3
+                                          ],
+                                          "cornerRadius": 2
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "el39x",
+                              "name": "Screen header · dark collapsed root bar · 1 pt bottom hairline",
+                              "width": "fill_container",
+                              "height": 1,
+                              "fill": "#414143"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "J44wW7",
+                              "name": "Screen header · dark collapsed root bar · bottom space",
+                              "width": "fill_container",
+                              "height": 16
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aQghR",
+                  "name": "Screen header · values",
+                  "width": "fill_container",
+                  "fill": "#F2F1F6",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZSNjH",
+                      "name": "Screen header · values · heading",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "700",
+                      "lineHeight": 1.3,
+                      "content": "ANATOMY AND VALUES"
+                    },
+                    {
+                      "type": "text",
+                      "id": "N1GMRp",
+                      "name": "Screen header · values · line 1",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Bar: 44 pt high; 44 × 44 pt hit regions with 20 pt glyphs; 12 pt bar inset so the visible 36 pt control starts at the 16 pt screen inset.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kcRXt",
+                      "name": "Screen header · values · line 2",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Titles: root Large Title 34/41 regular, 16 pt inset, two lines max, optional Subhead 15/20 secondary subtitle. Bar title Headline 17/22 semibold centered, one line with ellipsis. Bar and titles stay flat on canvas #F2F1F6 / #1C1C1E.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "w2lNIW",
+                      "name": "Screen header · values · line 3",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Elevated action/button: 36 pt high surface inside the 44 pt hit region — 36 pt circle for one icon or 44 × 36 pill for one text action. Light fill #FFFFFF, 1 pt #E9E9E9 rim, shadow #0000001F offset 0 2 blur 8. Dark fill #2C2C2E, 1 pt #414143 rim, no shadow.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "j3eSa",
+                      "name": "Screen header · values · line 4",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Action content: 20 pt icon slot stroke #7E7E80 light / #8C8990 dark (4.05:1 on the elevated card fill); or Subhead 15/20 semibold accent label #951DA5 light 7.01:1 / #E58FED dark 6.29:1.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HMQWv",
+                      "name": "Screen header · values · line 5",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Separator: one full-width 1 pt bottom hairline #E9E9E9 / #414143 on pushed, modal and collapsed bars; none on the root large-title header. Decorative only.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Q4ntr",
+                      "name": "Screen header · values · line 6",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Spacing: 8 pt bar to root title, 4 pt title to subtitle, 24 pt header to first section, 16 pt screen edge inset.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "h1hoIH",
+                      "name": "Screen header · values · line 7",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Collapsed root: 44 pt pinned bar with canvas fill, centered bar title, trailing elevated action and bottom hairline.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mjebi",
+                  "name": "Screen header · rules",
+                  "width": "fill_container",
+                  "fill": "#F2F1F6",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "o9kc3",
+                      "name": "Screen header · rules · heading",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "700",
+                      "lineHeight": 1.3,
+                      "content": "USAGE RULES"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DtWEq",
+                      "name": "Screen header · rules · line 1",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "One header per screen, full width in flow at the top; it never floats over content or repeats in the body.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "C6D1e",
+                      "name": "Screen header · rules · line 2",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Root tab screens use the large-title form; pushed screens use the compact bar with a back control; modal sheets use the compact bar with a close control.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uUxi1",
+                      "name": "Screen header · rules · line 3",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "The bar shows the current screen's short title; the parent's name is never carried in the back control.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "L9sR3",
+                      "name": "Screen header · rules · line 4",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Leading slot holds only pop or dismiss; trailing slot holds at most one navigational action. Save, submit, delete and import never sit in the header.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Y54ar",
+                      "name": "Screen header · rules · line 5",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Elevation belongs to actions and buttons only — back, close, trailing icon or text action. The bar, compact title, root title and subtitle stay flat with no container, fill, blur or shadow.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "zKnLn",
+                      "name": "Screen header · rules · line 6",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Controls keep a 44 pt iOS / 48 dp Android hit region around a 20 pt glyph; spacing follows the 4 pt base ladder.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bwD5B",
+                      "name": "Screen header · rules · line 7",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Offline and error states keep the header working; the notice banner owns the state message directly below the header, never the header itself.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lNATS",
+                      "name": "Screen header · rules · line 8",
+                      "width": "fill_container",
+                      "fill": "#626264",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.38,
+                      "content": "Header action/button elevation is the only control-elevation exception in Foundations; body text actions remain containerless per Button set.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
               "id": "rAyuE",
               "name": "Button set",
               "width": "fill_container",
@@ -3937,7 +5359,7 @@
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Actions at large 48 and inline 32. One filled primary per view; secondary is tonal on light surfaces and outlined in dark; text actions have no container and are non-destructive only. Destructive confirmations use the filled danger button above Cancel.",
+                      "content": "Actions at large 48 and inline 32 in screen bodies. One filled primary per view; secondary is tonal on light surfaces and outlined in dark; body text actions have no container and are non-destructive only. Destructive confirmations use the filled danger button above Cancel. Screen header actions and buttons use the elevated Screen header control anatomy.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -4569,7 +5991,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Text action: no container, horizontal padding 12, label Headline 17/22 semibold, non-destructive accent ink #951DA5 light / #E58FED dark. Danger button: filled pill 48, horizontal padding 24, light fill #B42318 with #FFFFFF label 6.57:1; dark fill #FF9A90 with #000000 label 10.28:1. Never a danger text action.",
+                      "content": "Body text action: no container, horizontal padding 12, label Headline 17/22 semibold, non-destructive accent ink #951DA5 light / #E58FED dark. Danger button: filled pill 48, horizontal padding 24, light fill #B42318 with #FFFFFF label 6.57:1; dark fill #FF9A90 with #000000 label 10.28:1. Never a danger text action.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -4638,7 +6060,7 @@
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.38,
-                      "content": "Text action has no container and is non-destructive only; destructive confirmations use the filled danger button above Cancel."
+                      "content": "Body text action has no container and is non-destructive only; header actions and buttons follow the Screen header elevation anatomy. Destructive confirmations use the filled danger button above Cancel."
                     },
                     {
                       "type": "text",
